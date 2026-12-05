@@ -378,5 +378,20 @@ const items=[
     "aiGenerated": true,
     "id": 53,
     "img": "images/53.png"
+  },
+  {
+    "name": "フラワーレースハイソックス",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 10,
+    "color": "ホワイト",
+    "season": "秋",
+    "description": "繊細な花柄レースを全体にあしらった上品なホワイトハイソックス。プリーツスカートや厚底ストラップシューズと合わせて、クラシカルで大人かわいい足元に。",
+    "sizes": {},
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 54,
+    "img": "images/54.png"
   }
 ];
