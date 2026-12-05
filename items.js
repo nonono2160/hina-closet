@@ -763,5 +763,119 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 75,
+    "img": "images/75.png",
+    "bulkKey": "winter-snow-blue-ribbon-006-v1:cardigan",
+    "name": "スノーブルーパールカーディガン",
+    "cat": "トップス",
+    "sub": "カーディガン",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ブルーグレー",
+    "season": "冬",
+    "description": "スノーブルーパールカーディガン。冬の推し活コーデにおすすめ。寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 44,
+      "袖丈": 60
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 76,
+    "img": "images/76.png",
+    "bulkKey": "winter-snow-blue-ribbon-006-v1:blouse",
+    "name": "アイボリーボウタイブラウス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 20,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリーボウタイブラウス。冬の推し活コーデにおすすめ。寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 55,
+      "袖丈": 58
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 77,
+    "img": "images/77.png",
+    "bulkKey": "winter-snow-blue-ribbon-006-v1:skirt",
+    "name": "2段フリルミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 10,
+    "color": "ホワイト",
+    "season": "冬",
+    "description": "2段フリルミニスカート。冬の推し活コーデにおすすめ。寸法は仮想サイズです。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 40
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 78,
+    "img": "images/78.png",
+    "bulkKey": "winter-snow-blue-ribbon-006-v1:bag",
+    "name": "アイボリーキルティングハンドバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリーキルティングハンドバッグ。冬の推し活コーデにおすすめ。寸法は仮想サイズです。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 16
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 79,
+    "img": "images/79.png",
+    "bulkKey": "winter-snow-blue-ribbon-006-v1:boots",
+    "name": "アイボリー厚底ロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "両足",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリー厚底ロングブーツ。冬の推し活コーデにおすすめ。寸法は仮想サイズです。",
+    "sizes": {
+      "靴サイズ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 80,
+    "img": "images/80.png",
+    "bulkKey": "winter-snow-blue-ribbon-006-v1:hair",
+    "name": "パールファーヘアピンセット",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "頭",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "パールファーヘアピンセット。冬の推し活コーデにおすすめ。寸法は仮想サイズです。",
+    "sizes": {
+      "長さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

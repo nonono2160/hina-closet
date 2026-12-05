@@ -52,5 +52,20 @@
       73,
       74
     ]
+  },
+  {
+    "id": "bulk-winter-snow-blue-ribbon-006-v1",
+    "name": "冬のスノーブルーリボンコーデ",
+    "season": "冬",
+    "description": "淡い空色とアイボリーでまとめた、雪の日にも似合う大人かわいい推し活コーデ。",
+    "img": "images/coord-bulk-winter-snow-blue-ribbon-006-v1.png",
+    "itemIds": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ]
   }
 ]
