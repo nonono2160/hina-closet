@@ -877,5 +877,119 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 81,
+    "img": "images/81.png",
+    "bulkKey": "winter-navy-tweed-007-v1:jacket",
+    "name": "ネイビーツイードジャケット",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ネイビー",
+    "season": "冬",
+    "description": "ネイビーツイードジャケット。寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 36,
+      "着丈": 46,
+      "袖丈": 58
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 82,
+    "img": "images/82.png",
+    "bulkKey": "winter-navy-tweed-007-v1:blouse",
+    "name": "アイボリーリボンブラウス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 20,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリーリボンブラウス。寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 55,
+      "袖丈": 58
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 83,
+    "img": "images/83.png",
+    "bulkKey": "winter-navy-tweed-007-v1:skirt",
+    "name": "ネイビーチェックプリーツミニ",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 10,
+    "color": "ネイビー",
+    "season": "冬",
+    "description": "ネイビーチェックプリーツミニ。寸法は仮想サイズです。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 84,
+    "img": "images/84.png",
+    "bulkKey": "winter-navy-tweed-007-v1:beret",
+    "name": "リボン付きネイビーベレー帽",
+    "cat": "帽子",
+    "sub": "ベレー帽",
+    "position": "頭",
+    "layer": 10,
+    "color": "ネイビー",
+    "season": "冬",
+    "description": "リボン付きネイビーベレー帽。寸法は仮想サイズです。",
+    "sizes": {
+      "長さ": 26
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 85,
+    "img": "images/85.png",
+    "bulkKey": "winter-navy-tweed-007-v1:bag",
+    "name": "アイボリーキルティングチェーンバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリーキルティングチェーンバッグ。寸法は仮想サイズです。",
+    "sizes": {
+      "幅": 23,
+      "高さ": 17
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 86,
+    "img": "images/86.png",
+    "bulkKey": "winter-navy-tweed-007-v1:boots",
+    "name": "ブラックロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "両足",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "ブラックロングブーツ。寸法は仮想サイズです。",
+    "sizes": {
+      "靴サイズ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
