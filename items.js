@@ -305,5 +305,23 @@ const items=[
     "aiGenerated": true,
     "id": 49,
     "img": "images/49.png"
+  },
+  {
+    "name": "レース付きチェックプリーツスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "",
+    "layer": 10,
+    "color": "ベージュ×グレー",
+    "season": "秋",
+    "description": "パール調ボタンと裾のレースが上品なハイウエストチェックスカート。冬のフェミニンコーデやライブ参戦におすすめ。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 45
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 50,
+    "img": "images/50.png"
   }
 ];
