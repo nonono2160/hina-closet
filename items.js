@@ -517,5 +517,81 @@ const items=[
     "aiGenerated": true,
     "id": 61,
     "img": "images/61.png"
+  },
+  {
+    "id": 62,
+    "img": "images/62.png",
+    "bulkKey": "winter-sweet-ribbon-003-v1:tops",
+    "name": "リボンパールカーディガン",
+    "cat": "トップス",
+    "sub": "カーディガン",
+    "position": "上半身",
+    "layer": 20,
+    "color": "くすみピンク",
+    "season": "冬",
+    "description": "サテンリボンとパール調ボタンが華やかなケーブルニット。 寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 45,
+      "袖丈": 60
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 63,
+    "img": "images/63.png",
+    "bulkKey": "winter-sweet-ribbon-003-v1:skirt",
+    "name": "3段フリルミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "ふんわり重なるフリルとウエストリボンが可憐なミニスカート。 寸法は仮想サイズです。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 40
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 64,
+    "img": "images/64.png",
+    "bulkKey": "winter-sweet-ribbon-003-v1:bag",
+    "name": "キルティングチェーンバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右手",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "ゴールドチェーンとキルティングが上品なバッグ。 寸法は仮想サイズです。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 16
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 65,
+    "img": "images/65.png",
+    "bulkKey": "winter-sweet-ribbon-003-v1:boots",
+    "name": "アイボリーロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "両足",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "すっきりしたシルエットの膝丈ブーツ。 寸法は仮想サイズです。",
+    "sizes": {
+      "靴サイズ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
