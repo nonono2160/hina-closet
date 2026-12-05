@@ -463,5 +463,23 @@ const items=[
     "aiGenerated": true,
     "id": 58,
     "img": "images/58.png"
+  },
+  {
+    "name": "ゴールドロック付きクラシカルハンドバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "通年",
+    "description": "上品なシボ感のあるレザー調デザインに、ゴールドの留め具を合わせたクラシカルなハンドバッグ。ブラックワンピースやツイードジャケットと相性がよく、大人かわいい冬の推し活コーデにおすすめ。",
+    "sizes": {
+      "幅": 25,
+      "高さ": 19
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 59,
+    "img": "images/59.png"
   }
 ];
