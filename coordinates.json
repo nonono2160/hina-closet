@@ -115,5 +115,23 @@
       95,
       96
     ]
+  },
+  {
+    "id": "bulk-navy-cardigan-idol-20261206-07",
+    "name": "ネイビー襟付きカーデ・スクールフェミニンコーデ",
+    "season": "冬",
+    "description": "白襟付きのネイビーニットカーディガンにクリーム色のティアードミニスカート、レースソックス、厚底ローファーを合わせた＝LOVE風の上品でかわいい推し活コーデ。",
+    "img": "images/coord-bulk-navy-cardigan-idol-20261206-07.png",
+    "views": {
+      "none": "images/coord-bulk-navy-cardigan-idol-20261206-07-none.png",
+      "closed": "images/coord-bulk-navy-cardigan-idol-20261206-07-closed.png"
+    },
+    "itemIds": [
+      97,
+      98,
+      99,
+      100,
+      101
+    ]
   }
 ]
