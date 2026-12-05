@@ -96,5 +96,24 @@
       90,
       91
     ]
+  },
+  {
+    "id": "bulk-lavender-idol-20261206-01",
+    "name": "ラベンダー・アイドルフェミニンコーデ",
+    "season": "冬",
+    "description": "＝LOVE風の上品でかわいい推し活コーデ。ラベンダーチェックのツイードジャケット＆プリーツスカートに、アイボリーのフリルブラウス、リボンバッグ、ロングブーツを合わせた冬のフェミニンスタイル。",
+    "img": "images/coord-bulk-lavender-idol-20261206-01.png",
+    "views": {
+      "none": "images/coord-bulk-lavender-idol-20261206-01-none.png",
+      "open": "images/coord-bulk-lavender-idol-20261206-01-open.png",
+      "closed": "images/coord-bulk-lavender-idol-20261206-01-closed.png"
+    },
+    "itemIds": [
+      92,
+      93,
+      94,
+      95,
+      96
+    ]
   }
 ]
