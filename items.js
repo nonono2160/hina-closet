@@ -481,5 +481,22 @@ const items=[
     "aiGenerated": true,
     "id": 59,
     "img": "images/59.png"
+  },
+  {
+    "name": "ふんわりリブニットルーズソックス",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "",
+    "layer": 10,
+    "color": "オフホワイト",
+    "season": "冬",
+    "description": "ふんわりとしたニットの質感と、自然なくしゅくしゅ感がかわいいルーズソックス。厚底シューズやミニ丈ワンピースと合わせて、冬のガーリーコーデを楽しめます。",
+    "sizes": {
+      "長さ": 35
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 60,
+    "img": "images/60.png"
   }
 ];
