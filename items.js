@@ -393,5 +393,22 @@ const items=[
     "aiGenerated": true,
     "id": 54,
     "img": "images/54.png"
+  },
+  {
+    "name": "ゴールドバックル厚底ストラップシューズ",
+    "cat": "靴",
+    "sub": "パンプス",
+    "position": "足",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "通年",
+    "description": "丸みのあるトゥとゴールドバックルが魅力の厚底ストラップシューズ。レースソックスやミニスカートと相性がよく、クラシカルなガーリーコーデから韓国風ファッションまで幅広く楽しめます。",
+    "sizes": {
+      "靴サイズ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 55,
+    "img": "images/55.png"
   }
 ];
