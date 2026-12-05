@@ -446,5 +446,22 @@ const items=[
     "aiGenerated": true,
     "id": 57,
     "img": "images/57.png"
+  },
+  {
+    "name": "クリスタルビジューシルバークロスネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首",
+    "layer": 10,
+    "color": "シルバー",
+    "season": "通年",
+    "description": "繊細なシルバーチェーンに、きらめくクリスタル風ビジューをあしらったクロスネックレス。ブラックワンピースやレーストップスに合わせて、上品でクラシカルな雰囲気を演出します。",
+    "sizes": {
+      "チェーン長": 45
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 58,
+    "img": "images/58.png"
   }
 ];
