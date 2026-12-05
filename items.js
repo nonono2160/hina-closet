@@ -323,5 +323,24 @@ const items=[
     "aiGenerated": true,
     "id": 50,
     "img": "images/50.png"
+  },
+  {
+    "name": "レース切替ベロアフレアワンピース",
+    "cat": "ワンピース",
+    "sub": "ワンピース",
+    "position": "",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "繊細な花柄レースと上品なベロア素材を組み合わせた、大人かわいいブラックワンピース。ゴールドのバックルがアクセントに。冬のライブ参戦や特別なお出かけにおすすめ。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 85,
+      "ウエスト": 64
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 51,
+    "img": "images/51.png"
   }
 ];
