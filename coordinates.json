@@ -25,5 +25,18 @@
       64,
       65
     ]
+  },
+  {
+    "id": "bulk-winter-classical-black-004-v1",
+    "name": "冬のクラシカルブラックコーデ",
+    "season": "冬",
+    "description": "レースとリボンが上品な、大人かわいい冬のブラックコーデ。",
+    "img": "images/coord-bulk-winter-classical-black-004-v1.png",
+    "itemIds": [
+      66,
+      67,
+      68,
+      69
+    ]
   }
 ]

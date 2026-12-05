@@ -593,5 +593,81 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 66,
+    "img": "images/66.png",
+    "bulkKey": "winter-classical-black-004-v1:tops",
+    "name": "レースリボンベロアトップス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 20,
+    "color": "ブラック×ホワイト",
+    "season": "冬",
+    "description": "白いレースと大きなリボンが華やかなベロアトップス。 寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 44,
+      "袖丈": 58
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 67,
+    "img": "images/67.png",
+    "bulkKey": "winter-classical-black-004-v1:skirt",
+    "name": "ブラックティアードミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "三段フリルが華やかな黒のミニスカート。 寸法は仮想サイズです。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 40
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 68,
+    "img": "images/68.png",
+    "bulkKey": "winter-classical-black-004-v1:bag",
+    "name": "ブラックキルティングハンドバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "ゴールド金具が上品なキルティングバッグ。 寸法は仮想サイズです。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 19
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 69,
+    "img": "images/69.png",
+    "bulkKey": "winter-classical-black-004-v1:boots",
+    "name": "ブラックロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "両足",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "すっきりしたシルエットの黒いロングブーツ。 寸法は仮想サイズです。",
+    "sizes": {
+      "靴サイズ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
