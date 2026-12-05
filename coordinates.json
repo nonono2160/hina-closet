@@ -82,5 +82,19 @@
       85,
       86
     ]
+  },
+  {
+    "id": "bulk-winter-mocha-008",
+    "name": "冬のモカブラウンクラシカルコーデ",
+    "season": "冬",
+    "description": "モカブラウンとアイボリーの冬コーデ。 モデル基準身長160cm。",
+    "img": "images/coord-bulk-winter-mocha-008.png",
+    "itemIds": [
+      87,
+      88,
+      89,
+      90,
+      91
+    ]
   }
 ]

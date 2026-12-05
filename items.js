@@ -991,5 +991,101 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 87,
+    "img": "images/87.png",
+    "bulkKey": "winter-mocha-008:jacket",
+    "name": "モカブラウンショートジャケット",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 30,
+    "color": "モカブラウン",
+    "season": "冬",
+    "description": "モカブラウンショートジャケット。オリジナルAI生成素材。寸法は推定・仮想サイズ。",
+    "sizes": {
+      "肩幅": 37,
+      "着丈": 48,
+      "袖丈": 56
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 88,
+    "img": "images/88.png",
+    "bulkKey": "winter-mocha-008:blouse",
+    "name": "アイボリーリボンブラウス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 20,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリーリボンブラウス。オリジナルAI生成素材。寸法は推定・仮想サイズ。",
+    "sizes": {
+      "肩幅": 35,
+      "着丈": 56,
+      "袖丈": 57
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 89,
+    "img": "images/89.png",
+    "bulkKey": "winter-mocha-008:skirt",
+    "name": "ブラウンチェックプリーツスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 10,
+    "color": "ブラウン",
+    "season": "冬",
+    "description": "ブラウンチェックプリーツスカート。オリジナルAI生成素材。寸法は推定・仮想サイズ。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 43
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 90,
+    "img": "images/90.png",
+    "bulkKey": "winter-mocha-008:bag",
+    "name": "アイボリーキルティングバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 40,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "アイボリーキルティングバッグ。オリジナルAI生成素材。寸法は推定・仮想サイズ。",
+    "sizes": {
+      "幅": 28,
+      "高さ": 21
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 91,
+    "img": "images/91.png",
+    "bulkKey": "winter-mocha-008:boots",
+    "name": "ダークブラウンロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "両足",
+    "layer": 10,
+    "color": "ダークブラウン",
+    "season": "冬",
+    "description": "ダークブラウンロングブーツ。オリジナルAI生成素材。寸法は推定・仮想サイズ。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
