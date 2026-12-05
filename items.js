@@ -360,5 +360,23 @@ const items=[
     "aiGenerated": true,
     "id": 52,
     "img": "images/52.png"
+  },
+  {
+    "name": "ファーチャーム付きキルティングハンドバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "上品なキルティングデザインに、ふわふわのファーチャームとゴールドのリボンを添えたハンドバッグ。優しいアイボリーカラーで、冬の大人かわいい推し活コーデにぴったり。",
+    "sizes": {
+      "幅": 24,
+      "高さ": 18
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 53,
+    "img": "images/53.png"
   }
 ];
