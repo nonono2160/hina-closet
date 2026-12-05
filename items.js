@@ -410,5 +410,22 @@ const items=[
     "aiGenerated": true,
     "id": 55,
     "img": "images/55.png"
+  },
+  {
+    "name": "パールフラワー付きピンクリボンバレッタ",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "くすみピンク",
+    "season": "通年",
+    "description": "上品なくすみピンクのリボンに、パールとフラワービジューを添えたフェミニンなバレッタ。リボンニットと合わせれば、統一感のある大人かわいい推し活コーデに。",
+    "sizes": {
+      "長さ": 8
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 56,
+    "img": "images/56.png"
   }
 ];
