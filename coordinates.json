@@ -133,5 +133,24 @@
       100,
       101
     ]
+  },
+  {
+    "id": "bulk-hina-closet-royal-pink-20261206",
+    "name": "冬のロイヤルピンクリボンコーデ",
+    "season": "冬",
+    "description": "上品なアイドルフェミニン風の冬の推し活ファッション。くすみピンクのツイードジャケットとプリーツスカートに、アイボリーのリボン付きフリルブラウスを合わせたロイヤルなコーディネート。",
+    "img": "images/coord-bulk-hina-closet-royal-pink-20261206.png",
+    "views": {
+      "closed": "images/coord-bulk-hina-closet-royal-pink-20261206-closed.png",
+      "none": "images/coord-bulk-hina-closet-royal-pink-20261206-none.png",
+      "open": "images/coord-bulk-hina-closet-royal-pink-20261206-open.png"
+    },
+    "itemIds": [
+      102,
+      103,
+      104,
+      105,
+      106
+    ]
   }
 ]
