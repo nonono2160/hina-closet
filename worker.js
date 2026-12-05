@@ -8,7 +8,7 @@ if(p==="/api/admin/login"&&req.method==="POST"){let b;try{b=await req.json()}cat
 if(p==="/api/admin/logout"&&req.method==="POST")return json({ok:true},200,{"Set-Cookie":"hina_session=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0"});
 if(!await valid(req,env))return json({message:"ログインしてください"},401);
 if(p==="/api/admin/session"&&req.method==="GET")return json({ok:true});
-const path=p.slice("/api/admin/contents/".length);if(!p.startsWith("/api/admin/contents/")||!(/^(items\.js|images\/[0-9]+\.png)$/.test(path))||!["GET","PUT"].includes(req.method))return json({message:"Not allowed"},403);
+const path=p.slice("/api/admin/contents/".length);if(!p.startsWith("/api/admin/contents/")||!(/^(items\.js|coordinates\.json|images\/(?:[0-9]+|coord-[a-z0-9-]+)\.png)$/.test(path))||!["GET","PUT"].includes(req.method))return json({message:"Not allowed"},403);
 const opts={method:req.method,headers:{Authorization:"Bearer "+env.GITHUB_TOKEN,Accept:"application/vnd.github+json","Content-Type":"application/json","User-Agent":"HINA-CLOSET"}};
 if(req.method==="PUT"){let b;try{b=await req.json()}catch{return json({message:"Invalid request"},400)}if(typeof b.content!=="string"||b.content.length>16*1024*1024)return json({message:"Invalid content"},400);opts.body=JSON.stringify({message:"HINA CLOSET admin update "+path,content:b.content,branch:"main",...(typeof b.sha==="string"?{sha:b.sha}:{})})}
 const r=await fetch("https://api.github.com/repos/nonono2160/hina-closet/contents/"+path+(req.method==="GET"?"?ref=main":""),opts);return new Response(r.body,{status:r.status,headers:{"Content-Type":"application/json","Cache-Control":"no-store"}})
