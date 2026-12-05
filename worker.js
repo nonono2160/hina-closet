@@ -39,7 +39,7 @@ async function bulkCommit(req,env){
  }catch(e){return json({message:String(e.message)},502)}
 }
 
-export default {async fetch(req,env){const u=new URL(req.url),p=u.pathname;if(/^\/api\/(items|coordinates)(?:\/|$)/.test(p))return publicApi(req,env,u);if(!p.startsWith("/api/admin/"))return env.ASSETS.fetch(req);if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({message:"管理者設定が未完了です"},503);if(req.method!=="GET"&&req.headers.get("Origin")!==u.origin)return json({message:"Invalid origin"},403);
+export default {async fetch(req,env){const u=new URL(req.url),p=u.pathname;if(/^\/api\/(items|coordinates)(?:\/|$)/.test(p))return publicApi(req,env,u);if(!p.startsWith("/api/admin/"))return env.ASSETS.fetch(req);if(!env.ADMIN_PASSWORD||!env.SESSION_SECRET||!env.GITHUB_TOKEN)return json({message:"管理者設定が未完了です"},503);if(req.method==="PUT"&&u.hostname!=="hina-closet.nonono2160.workers.dev")return json({message:"Preview: writing disabled"},403);if(req.method!=="GET"&&req.headers.get("Origin")!==u.origin)return json({message:"Invalid origin"},403);
 if(p==="/api/admin/login"&&req.method==="POST"){let b;try{b=await req.json()}catch{return json({message:"Invalid request"},400)}if(!equal(b.password,env.ADMIN_PASSWORD))return json({message:"パスワードが違います"},401);const exp=String(Date.now()+7*86400000);return json({ok:true},200,{"Set-Cookie":"hina_session="+exp+"."+await sign(env,exp)+"; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=604800"})}
 if(p==="/api/admin/logout"&&req.method==="POST")return json({ok:true},200,{"Set-Cookie":"hina_session=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0"});
 if(!await valid(req,env))return json({message:"ログインしてください"},401);
