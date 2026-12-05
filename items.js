@@ -669,5 +669,99 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 70,
+    "img": "images/70.png",
+    "bulkKey": "winter-classical-milktea-005-v1:tops",
+    "name": "肩開きリボンタートルニット",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 20,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "肩開きとサテンリボンが可憐なタートルニット。 寸法は仮想サイズです。",
+    "sizes": {
+      "肩幅": 32,
+      "着丈": 45,
+      "袖丈": 60
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 71,
+    "img": "images/71.png",
+    "bulkKey": "winter-classical-milktea-005-v1:skirt",
+    "name": "チェックプリーツミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 10,
+    "color": "グレーブラウン",
+    "season": "冬",
+    "description": "ゴールド調ボタン付きのクラシカルなチェックスカート。 寸法は仮想サイズです。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 72,
+    "img": "images/72.png",
+    "bulkKey": "winter-classical-milktea-005-v1:bag",
+    "name": "アイボリーキルティングバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 10,
+    "color": "アイボリー",
+    "season": "冬",
+    "description": "上品なキルティングとゴールド調金具のハンドバッグ。 寸法は仮想サイズです。",
+    "sizes": {
+      "幅": 24,
+      "高さ": 17
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 73,
+    "img": "images/73.png",
+    "bulkKey": "winter-classical-milktea-005-v1:boots",
+    "name": "ダークブラウンロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "両足",
+    "layer": 10,
+    "color": "ダークブラウン",
+    "season": "冬",
+    "description": "落ち着いたブラウンの膝丈ブーツ。 寸法は仮想サイズです。",
+    "sizes": {
+      "靴サイズ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 74,
+    "img": "images/74.png",
+    "bulkKey": "winter-classical-milktea-005-v1:ribbon",
+    "name": "ブラックリボンヘアアクセサリー",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "クラシカルな黒のリボン。 寸法は仮想サイズです。",
+    "sizes": {
+      "長さ": 15
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
