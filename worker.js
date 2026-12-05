@@ -1,5 +1,5 @@
 const enc=new TextEncoder();
-const json=(v,status=200,headers={})=>new Response(JSON.stringify(v),{status,headers:{"Content-Type":"application/json","Cache-Control":"no-store",...headers}});
+const json=(v,status=200,headers={})=>new Response(JSON.stringify(v),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store",...headers}});
 async function sign(env,v){const k=await crypto.subtle.importKey("raw",enc.encode(env.SESSION_SECRET),{name:"HMAC",hash:"SHA-256"},false,["sign"]);return Array.from(new Uint8Array(await crypto.subtle.sign("HMAC",k,enc.encode(v))),x=>x.toString(16).padStart(2,"0")).join("")}
 function equal(a,b){if(typeof a!=="string"||typeof b!=="string"||a.length!==b.length)return false;let n=0;for(let i=0;i<a.length;i++)n|=a.charCodeAt(i)^b.charCodeAt(i);return n===0}
 async function valid(req,env){const v=(req.headers.get("Cookie")||"").match(/(?:^|;\s*)hina_session=([^;]+)/)?.[1];if(!v)return false;const [exp,sig]=v.split(".");return Number(exp)>Date.now()&&equal(sig,await sign(env,exp))}
