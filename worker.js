@@ -44,7 +44,7 @@ if(p==="/api/admin/login"&&req.method==="POST"){let b;try{b=await req.json()}cat
 if(p==="/api/admin/logout"&&req.method==="POST")return json({ok:true},200,{"Set-Cookie":"hina_session=; Path=/; HttpOnly; Secure; SameSite=Strict; Max-Age=0"});
 if(!await valid(req,env))return json({message:"ログインしてください"},401);
 if(p==="/api/admin/session"&&req.method==="GET")return json({ok:true});
-if(p==="/api/admin/bulk-commit"&&req.method==="POST")return bulkCommit(req,env);
+if(p==="/api/admin/bulk-commit"&&req.method==="POST"){if(u.hostname!=="hina-closet.nonono2160.workers.dev")return json({message:"Preview: publishing disabled"},403);return bulkCommit(req,env)}
 if(p==="/api/admin/bulk-base"&&req.method==="GET"){const r=await fetch("https://api.github.com/repos/nonono2160/hina-closet/git/ref/heads/main",{headers:{Authorization:"Bearer "+env.GITHUB_TOKEN,"User-Agent":"HINA-CLOSET",Accept:"application/vnd.github+json"}});return new Response(r.body,{status:r.status,headers:{"Content-Type":"application/json","Cache-Control":"no-store"}})}
 const path=p.slice("/api/admin/contents/".length);if(!p.startsWith("/api/admin/contents/")||!(/^(items\.js|coordinates\.json|images\/(?:[0-9]+|coord-[a-z0-9-]+)\.png)$/.test(path))||!["GET","PUT"].includes(req.method))return json({message:"Not allowed"},403);
 const opts={method:req.method,headers:{Authorization:"Bearer "+env.GITHUB_TOKEN,Accept:"application/vnd.github+json","Content-Type":"application/json","User-Agent":"HINA-CLOSET"}};
