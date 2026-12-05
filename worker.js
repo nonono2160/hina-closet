@@ -13,7 +13,7 @@ async function publicApi(req,env,u){
  try{
  const raw=await asset("/items.js");
  const all=JSON.parse(raw.trim().replace(/^const\s+items\s*=\s*/,"").replace(/;\s*$/,""));
- const items=all.filter(x=>x.published!==false&&x.active!==false&&Number.isSafeInteger(x.id)).map(x=>({id:x.id,name:x.name,cat:x.cat,sub:x.sub||"",img:image(x.img),position:x.position||"",layer:x.layer??null,color:x.color||"",season:x.season||"",description:x.description||"",sizes:x.sizes||{},sizeType:x.sizeType||"推定・仮想サイズ",aiGenerated:true,updatedAt:x.updatedAt||null}));
+ const items=all.filter(x=>x.published!==false&&x.active!==false&&Number.isSafeInteger(x.id)).map(x=>({id:x.id,name:x.name,cat:x.cat,sub:x.sub||"",img:image(x.img),position:x.position||"",layer:x.layer??null,color:x.color||"",season:x.season||"",description:x.description||"",sizes:x.sizes||{},sizeType:x.sizeType||"推定・仮想サイズ",aiGenerated:true,updatedAt:x.updatedAt||null,...(x.variants?.open?.img?{variants:{open:{img:image(x.variants.open.img)}}}:{})}));
  const ids=new Set(items.map(x=>x.id));
  const kind=match[1];let list=items;
  if(kind==="coordinates"){list=JSON.parse(await asset("/coordinates.json")).filter(x=>x.published!==false).map(x=>({id:String(x.id),name:x.name,season:x.season||"",description:x.description||"",img:image(x.img),itemIds:x.itemIds.filter(id=>ids.has(id)),unavailableItemIds:x.itemIds.filter(id=>!ids.has(id))}))}
@@ -29,7 +29,7 @@ async function bulkCommit(req,env){
  try{
  const b=await req.json();if(!Array.isArray(b.files)||b.files.length<2||b.files.length>23||typeof b.base!=="string")return json({message:"Invalid package"},400);
  const seen=new Set();let total=0;
- for(const f of b.files){if(!/^(items\.js|coordinates\.json|images\/(?:[0-9]+|coord-bulk-[a-z0-9-]+)\.png)$/.test(f.path)||seen.has(f.path)||typeof f.content!=="string"||f.content.length>12*1024*1024||(total+=f.content.length)>64*1024*1024)return json({message:"Invalid file"},400);seen.add(f.path)}
+ for(const f of b.files){if(!/^(items\.js|coordinates\.json|images\/(?:[0-9]+(?:-open)?|coord-bulk-[a-z0-9-]+)\.png)$/.test(f.path)||seen.has(f.path)||typeof f.content!=="string"||f.content.length>12*1024*1024||(total+=f.content.length)>64*1024*1024)return json({message:"Invalid file"},400);seen.add(f.path)}
  if(!seen.has("items.js")||!seen.has("coordinates.json"))return json({message:"Missing catalog"},400);
  const ref=await gh("git/ref/heads/main");if(ref.object.sha!==b.base)return json({message:"Catalog changed; retry"},409);
  const parent=await gh("git/commits/"+b.base),tree=[];
@@ -46,7 +46,7 @@ if(!await valid(req,env))return json({message:"ログインしてください"},
 if(p==="/api/admin/session"&&req.method==="GET")return json({ok:true});
 if(p==="/api/admin/bulk-commit"&&req.method==="POST"){if(u.hostname!=="hina-closet.nonono2160.workers.dev")return json({message:"Preview: publishing disabled"},403);return bulkCommit(req,env)}
 if(p==="/api/admin/bulk-base"&&req.method==="GET"){const r=await fetch("https://api.github.com/repos/nonono2160/hina-closet/git/ref/heads/main",{headers:{Authorization:"Bearer "+env.GITHUB_TOKEN,"User-Agent":"HINA-CLOSET",Accept:"application/vnd.github+json"}});return new Response(r.body,{status:r.status,headers:{"Content-Type":"application/json","Cache-Control":"no-store"}})}
-const path=p.slice("/api/admin/contents/".length);if(!p.startsWith("/api/admin/contents/")||!(/^(items\.js|coordinates\.json|images\/(?:[0-9]+|coord-[a-z0-9-]+)\.png)$/.test(path))||!["GET","PUT"].includes(req.method))return json({message:"Not allowed"},403);
+const path=p.slice("/api/admin/contents/".length);if(!p.startsWith("/api/admin/contents/")||!(/^(items\.js|coordinates\.json|images\/(?:[0-9]+(?:-open)?|coord-[a-z0-9-]+)\.png)$/.test(path))||!["GET","PUT"].includes(req.method))return json({message:"Not allowed"},403);
 const opts={method:req.method,headers:{Authorization:"Bearer "+env.GITHUB_TOKEN,Accept:"application/vnd.github+json","Content-Type":"application/json","User-Agent":"HINA-CLOSET"}};
 if(req.method==="PUT"){let b;try{b=await req.json()}catch{return json({message:"Invalid request"},400)}if(typeof b.content!=="string"||b.content.length>16*1024*1024)return json({message:"Invalid content"},400);opts.body=JSON.stringify({message:"HINA CLOSET admin update "+path,content:b.content,branch:"main",...(typeof b.sha==="string"?{sha:b.sha}:{})})}
 const r=await fetch("https://api.github.com/repos/nonono2160/hina-closet/contents/"+path+(req.method==="GET"?"?ref=main":""),opts);return new Response(r.body,{status:r.status,headers:{"Content-Type":"application/json","Cache-Control":"no-store"}})
