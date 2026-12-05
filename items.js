@@ -342,5 +342,23 @@ const items=[
     "aiGenerated": true,
     "id": 51,
     "img": "images/51.png"
+  },
+  {
+    "name": "パールボタン付きチェックプリーツスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "",
+    "layer": 10,
+    "color": "グレー",
+    "season": "冬",
+    "description": "落ち着いたグレーのチェック柄に、ゴールド縁のパールボタンをあしらった上品なプリーツスカート。ふんわり広がるシルエットで、リボンニットや冬の推し活コーデにおすすめ。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true,
+    "id": 52,
+    "img": "images/52.png"
   }
 ];
