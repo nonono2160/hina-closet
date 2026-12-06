@@ -218,5 +218,26 @@
       129,
       130
     ]
+  },
+  {
+    "id": "bulk-lavender-floral-stage-20261206",
+    "name": "ラベンダーフローラルステージ衣装",
+    "season": "通年",
+    "description": "花モチーフが華やかに咲き誇る、エレガントな本格アイドルステージ衣装。ラベンダーの花柄レースワンピースに、オフショルフリルスリーブ、大きなリボンブローチ、花コサージュのヘッドドレスとウエストリボンを合わせました。",
+    "img": "images/coord-bulk-lavender-floral-stage-20261206.png",
+    "views": {
+      "closed": "images/coord-bulk-lavender-floral-stage-20261206-closed.png"
+    },
+    "itemIds": [
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ]
   }
 ]
