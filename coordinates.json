@@ -173,5 +173,27 @@
       112,
       113
     ]
+  },
+  {
+    "id": "bulk-idol-tweed-frill-20261206",
+    "name": "アイドルツイードフリルコーデ",
+    "season": "春",
+    "description": "上品なツイードとフリルが映える、ステージにもぴったりなアイドルコーデ。ホワイト×ライトブルーのツイードジャケットに、アイボリーのフリルブラウスとリボンテープ付きティアードスカートを合わせ、胸元の大きなリボンブローチで仕上げました。",
+    "img": "images/coord-bulk-idol-tweed-frill-20261206.png",
+    "views": {
+      "none": "images/coord-bulk-idol-tweed-frill-20261206-none.png",
+      "open": "images/coord-bulk-idol-tweed-frill-20261206-open.png",
+      "closed": "images/coord-bulk-idol-tweed-frill-20261206-closed.png"
+    },
+    "itemIds": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121
+    ]
   }
 ]
