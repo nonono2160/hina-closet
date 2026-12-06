@@ -304,5 +304,26 @@
       160,
       161
     ]
+  },
+  {
+    "id": "bulk-mens-street-casual-20261207",
+    "gender": "men",
+    "name": "ストリートカジュアル",
+    "season": "秋",
+    "description": "ジップジャケットとカーゴパンツでまとめた、クールなストリートスタイル。白Tシャツとシルバーチェーン、厚底ブーツで、シンプルながら都会的でおしゃれなメンズコーデです。",
+    "img": "images/coord-bulk-mens-street-casual-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-street-casual-20261207-none.png",
+      "open": "images/coord-bulk-mens-street-casual-20261207-open.png",
+      "closed": "images/coord-bulk-mens-street-casual-20261207-closed.png"
+    },
+    "itemIds": [
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ]
   }
 ]
