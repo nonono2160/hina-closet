@@ -239,5 +239,28 @@
       138,
       139
     ]
+  },
+  {
+    "id": "bulk-rouge-classical-stage-20261206",
+    "name": "ルージュクラシカルステージ衣装",
+    "season": "通年",
+    "description": "深紅とゴールドが映える、クラシカルなアイドルステージ衣装。ベルベットのステージジャケットとベスト、フリルブラウス、ティアードスカートに、大きなリボンブローチとヘッドリボンを合わせました。",
+    "img": "images/coord-bulk-rouge-classical-stage-20261206.png",
+    "views": {
+      "none": "images/coord-bulk-rouge-classical-stage-20261206-none.png",
+      "open": "images/coord-bulk-rouge-classical-stage-20261206-open.png",
+      "closed": "images/coord-bulk-rouge-classical-stage-20261206-closed.png"
+    },
+    "itemIds": [
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148
+    ]
   }
 ]
