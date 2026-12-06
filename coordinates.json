@@ -284,5 +284,25 @@
       155,
       156
     ]
+  },
+  {
+    "id": "bulk-mens-kireime-casual-20261207",
+    "gender": "men",
+    "name": "きれいめカジュアル",
+    "season": "春",
+    "description": "清潔感のあるクリーム色カーディガンを主役に、白シャツとチャコールのタックワイドパンツ、白スニーカー、ネイビートートバッグを合わせた上品なきれいめカジュアル。ライブやお出かけにもおすすめです。",
+    "img": "images/coord-bulk-mens-kireime-casual-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-kireime-casual-20261207-none.png",
+      "open": "images/coord-bulk-mens-kireime-casual-20261207-open.png",
+      "closed": "images/coord-bulk-mens-kireime-casual-20261207-closed.png"
+    },
+    "itemIds": [
+      157,
+      158,
+      159,
+      160,
+      161
+    ]
   }
 ]
