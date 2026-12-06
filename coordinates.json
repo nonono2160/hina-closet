@@ -152,5 +152,26 @@
       105,
       106
     ]
+  },
+  {
+    "id": "bulk-black-girly-idol-20261206",
+    "name": "ブラックガーリーアイドルコーデ",
+    "season": "冬",
+    "description": "レースとフリルで上品な甘さをプラスした、大人かわいいアイドル風コーデ。ブラックレースの肩開きトップスに袖なしツイードジャケットを重ね、フリルミニスカートとロングブーツでまとめました。",
+    "img": "images/coord-bulk-black-girly-idol-20261206.png",
+    "views": {
+      "closed": "images/coord-bulk-black-girly-idol-20261206-closed.png",
+      "none": "images/coord-bulk-black-girly-idol-20261206-none.png",
+      "open": "images/coord-bulk-black-girly-idol-20261206-open.png"
+    },
+    "itemIds": [
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ]
   }
 ]
