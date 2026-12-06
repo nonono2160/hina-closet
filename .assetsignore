@@ -1,0 +1,7 @@
+.git/
+.git/**
+.github/
+node_modules/
+.wrangler/
+.env*
+.dev.vars*
