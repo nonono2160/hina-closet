@@ -195,5 +195,28 @@
       120,
       121
     ]
+  },
+  {
+    "id": "bulk-skyblue-royal-stage-20261206",
+    "name": "スカイブルーロイヤルステージ衣装",
+    "season": "通年",
+    "description": "爽やかなスカイブルーとゴールドが輝く、本格アイドルステージ衣装。ツイードのステージジャケットとダブルベスト、フリルブラウス、ティアードスカートに、大きなリボンブローチとチェーンベルトを合わせました。",
+    "img": "images/coord-bulk-skyblue-royal-stage-20261206.png",
+    "views": {
+      "none": "images/coord-bulk-skyblue-royal-stage-20261206-none.png",
+      "open": "images/coord-bulk-skyblue-royal-stage-20261206-open.png",
+      "closed": "images/coord-bulk-skyblue-royal-stage-20261206-closed.png"
+    },
+    "itemIds": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ]
   }
 ]
