@@ -486,5 +486,26 @@
       213,
       214
     ]
+  },
+  {
+    "id": "bulk-mens-tweed-style-20261207",
+    "gender": "men",
+    "name": "ツイードスタイル",
+    "season": "冬",
+    "description": "ツイードジャケットが主役のラグジュアリーで上品な冬のコーデ。デートやお出かけ、推し活にもおすすめです。",
+    "img": "images/coord-bulk-mens-tweed-style-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-tweed-style-20261207-none.png",
+      "open": "images/coord-bulk-mens-tweed-style-20261207-open.png",
+      "closed": "images/coord-bulk-mens-tweed-style-20261207-closed.png"
+    },
+    "itemIds": [
+      215,
+      216,
+      217,
+      218,
+      219,
+      220
+    ]
   }
 ]
