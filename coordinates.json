@@ -623,5 +623,25 @@
       249,
       250
     ]
+  },
+  {
+    "id": "bulk-winter-casual-duffle-coat-20261208",
+    "gender": "women",
+    "name": "冬のカジュアルコーデ（ダッフルコート）",
+    "season": "冬",
+    "description": "キャメルのダッフルコートにアイボリーのケーブルニットとインディゴのスキニーデニムを合わせた、あたたかくて可愛い冬の定番カジュアルスタイル。ブラウンのショルダーバッグを斜め掛けし、足元はレースアップブーツで。",
+    "img": "images/coord-bulk-winter-casual-duffle-coat-20261208.png",
+    "views": {
+      "closed": "images/coord-bulk-winter-casual-duffle-coat-20261208-closed.png",
+      "open": "images/coord-bulk-winter-casual-duffle-coat-20261208-open.png",
+      "none": "images/coord-bulk-winter-casual-duffle-coat-20261208-none.png"
+    },
+    "itemIds": [
+      251,
+      252,
+      253,
+      254,
+      255
+    ]
   }
 ]
