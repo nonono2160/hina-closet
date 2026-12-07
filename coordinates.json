@@ -812,5 +812,26 @@
       301,
       302
     ]
+  },
+  {
+    "id": "bulk-korean-casual-20261208",
+    "gender": "women",
+    "name": "韓国カジュアルコーデ",
+    "season": "春",
+    "description": "クロップド丈のカーディガンでスタイルアップを叶える、トレンド感のある春の韓国カジュアルコーデ。ハイウエストのワイドデニムと厚底ローファー、ミニショルダーバッグでシンプルにまとめました。",
+    "img": "images/coord-bulk-korean-casual-20261208.png",
+    "catalog": "images/catalog-bulk-korean-casual-20261208.jpg",
+    "views": {
+      "none": "images/coord-bulk-korean-casual-20261208-none.png",
+      "open": "images/coord-bulk-korean-casual-20261208-open.png",
+      "closed": "images/coord-bulk-korean-casual-20261208-closed.png"
+    },
+    "itemIds": [
+      303,
+      304,
+      305,
+      306,
+      307
+    ]
   }
 ]
