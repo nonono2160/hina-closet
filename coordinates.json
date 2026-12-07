@@ -546,5 +546,25 @@
       230,
       231
     ]
+  },
+  {
+    "id": "bulk-winter-kireime-daily-20261208",
+    "gender": "women",
+    "name": "冬のきれいめデイリーコーデ",
+    "season": "冬",
+    "description": "やさしいピンクを主役にした、上品で女性らしい冬のコーデ。淡ピンクのケーブルカーディガンにリボンブラウスとネイビーのフレアスカートを合わせ、通勤・通学・お出かけにもおすすめです。",
+    "img": "images/coord-bulk-winter-kireime-daily-20261208.png",
+    "views": {
+      "none": "images/coord-bulk-winter-kireime-daily-20261208-none.png",
+      "open": "images/coord-bulk-winter-kireime-daily-20261208-open.png",
+      "closed": "images/coord-bulk-winter-kireime-daily-20261208-closed.png"
+    },
+    "itemIds": [
+      232,
+      233,
+      234,
+      235,
+      236
+    ]
   }
 ]
