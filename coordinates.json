@@ -893,5 +893,26 @@
       322,
       323
     ]
+  },
+  {
+    "id": "bulk-vintage-mix-casual-20261208",
+    "gender": "women",
+    "name": "古着ミックスカジュアルコーデ",
+    "season": "秋",
+    "description": "チェックシャツをラフに羽織った古着テイストのカジュアルスタイル。シンプルな白Tシャツとライトブルーデニム、巾着バッグの斜め掛けでこなれ感のあるバランスに仕上げました。",
+    "img": "images/coord-bulk-vintage-mix-casual-20261208.png",
+    "catalog": "images/catalog-bulk-vintage-mix-casual-20261208.jpg",
+    "views": {
+      "none": "images/coord-bulk-vintage-mix-casual-20261208-none.png",
+      "open": "images/coord-bulk-vintage-mix-casual-20261208-open.png",
+      "closed": "images/coord-bulk-vintage-mix-casual-20261208-closed.png"
+    },
+    "itemIds": [
+      324,
+      325,
+      326,
+      327,
+      328
+    ]
   }
 ]
