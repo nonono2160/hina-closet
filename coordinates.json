@@ -833,5 +833,24 @@
       306,
       307
     ]
+  },
+  {
+    "id": "bulk-frill-blouse-girly-20261208",
+    "gender": "women",
+    "name": "フリルブラウスのガーリーコーデ",
+    "season": "春",
+    "description": "フリルブラウスとプリーツミニで甘さたっぷりのガーリースタイル。ハイソックス×ストラップシューズでクラシカルに、キルティングミニバッグで春のお出かけや推し活にもぴったりです。",
+    "img": "images/coord-bulk-frill-blouse-girly-20261208.png",
+    "catalog": "images/catalog-bulk-frill-blouse-girly-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-frill-blouse-girly-20261208-closed.png"
+    },
+    "itemIds": [
+      308,
+      309,
+      310,
+      311,
+      312
+    ]
   }
 ]
