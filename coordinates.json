@@ -403,5 +403,29 @@
       188,
       189
     ]
+  },
+  {
+    "id": "bulk-mens-stage-idol-20261207",
+    "gender": "men",
+    "name": "ステージ風アイドル",
+    "season": "通年",
+    "description": "華やかな金刺繍と肩章が映える、ステージ風のアイドルコーデ。白×ロイヤルブルーのジャケットに刺繍サッシュとチェーンブローチを合わせ、ライブやイベント、写真撮影にもおすすめの特別感のあるスタイルです。",
+    "img": "images/coord-bulk-mens-stage-idol-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-stage-idol-20261207-none.png",
+      "open": "images/coord-bulk-mens-stage-idol-20261207-open.png",
+      "closed": "images/coord-bulk-mens-stage-idol-20261207-closed.png"
+    },
+    "itemIds": [
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198
+    ]
   }
 ]
