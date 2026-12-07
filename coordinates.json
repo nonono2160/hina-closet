@@ -427,5 +427,23 @@
       197,
       198
     ]
+  },
+  {
+    "id": "bulk-mens-pale-color-casual-20261207",
+    "gender": "men",
+    "name": "淡色カジュアル",
+    "season": "秋",
+    "description": "アイボリーとベージュのやわらかな配色が上品で、リラックス感のある大人の淡色コーデ。通学・カフェ・お出かけまで幅広く活躍します。",
+    "img": "images/coord-bulk-mens-pale-color-casual-20261207.png",
+    "views": {
+      "closed": "images/coord-bulk-mens-pale-color-casual-20261207-closed.png"
+    },
+    "itemIds": [
+      199,
+      200,
+      201,
+      202,
+      203
+    ]
   }
 ]
