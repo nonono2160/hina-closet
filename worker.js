@@ -28,9 +28,9 @@ async function bulkCommit(req,env){
  const headers={Authorization:"Bearer "+env.GITHUB_TOKEN,Accept:"application/vnd.github+json","Content-Type":"application/json","User-Agent":"HINA-CLOSET"};
  async function gh(path,method="GET",body){const r=await fetch("https://api.github.com/repos/nonono2160/hina-closet/"+path,{method,headers,...(body?{body:JSON.stringify(body)}:{})});if(!r.ok)throw Error("GitHub "+r.status);return r.json()}
  try{
- const b=await req.json();if(!Array.isArray(b.files)||b.files.length<2||b.files.length>23||typeof b.base!=="string")return json({message:"Invalid package"},400);
+ const b=await req.json();if(!Array.isArray(b.files)||b.files.length<2||b.files.length>48||typeof b.base!=="string")return json({message:"Invalid package"},400);
  const seen=new Set();let total=0;
- for(const f of b.files){if(!/^(items\.js|coordinates\.json|images\/(?:[0-9]+(?:-open)?|coord-bulk-[a-z0-9-]+)\.png)$/.test(f.path)||seen.has(f.path)||(f.path.startsWith("images/")&&typeof f.sha==="string"&&/^[a-f0-9]{40}$/.test(f.sha)?false:typeof f.content!=="string"||f.content.length>12*1024*1024||(total+=f.content.length)>64*1024*1024))return json({message:"Invalid file"},400);seen.add(f.path)}
+ for(const f of b.files){if(!/^(items\.js|coordinates\.json|images\/(?:[0-9]+(?:-open)?|coord-bulk-[a-z0-9-]+)\.png|images\/catalog-[a-z0-9-]+\.jpg)$/.test(f.path)||seen.has(f.path)||(f.path.startsWith("images/")&&typeof f.sha==="string"&&/^[a-f0-9]{40}$/.test(f.sha)?false:typeof f.content!=="string"||f.content.length>12*1024*1024||(total+=f.content.length)>64*1024*1024))return json({message:"Invalid file"},400);seen.add(f.path)}
  if(!seen.has("items.js")||!seen.has("coordinates.json"))return json({message:"Missing catalog"},400);
  const ref=await gh("git/ref/heads/main");if(ref.object.sha!==b.base)return json({message:"Catalog changed; retry"},409);
  const parent=await gh("git/commits/"+b.base),tree=[];
