@@ -325,5 +325,23 @@
       166,
       167
     ]
+  },
+  {
+    "id": "bulk-mens-street-casual-004-20261207",
+    "gender": "men",
+    "name": "ストリートカジュアル",
+    "season": "秋",
+    "description": "グレーのプルオーバーパーカーとブラックのワイドカーゴパンツを合わせた、ラフで動きやすいストリートコーデ。無地のブラックキャップとリュックでアクティブな印象に仕上げ、ホワイト×ブラックのチャンキースニーカーで足元にボリュームを添えました。",
+    "img": "images/coord-bulk-mens-street-casual-004-20261207.png",
+    "views": {
+      "closed": "images/coord-bulk-mens-street-casual-004-20261207-closed.png"
+    },
+    "itemIds": [
+      168,
+      169,
+      170,
+      171,
+      172
+    ]
   }
 ]
