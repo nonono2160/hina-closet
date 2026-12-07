@@ -445,5 +445,26 @@
       202,
       203
     ]
+  },
+  {
+    "id": "bulk-mens-leather-mode-20261207",
+    "gender": "men",
+    "name": "レザーモード",
+    "season": "冬",
+    "description": "レザージャケット×グレーニットで、洗練されたモードな冬スタイル。シンプルながら存在感のある大人のカジュアルコーデです。",
+    "img": "images/coord-bulk-mens-leather-mode-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-leather-mode-20261207-none.png",
+      "open": "images/coord-bulk-mens-leather-mode-20261207-open.png",
+      "closed": "images/coord-bulk-mens-leather-mode-20261207-closed.png"
+    },
+    "itemIds": [
+      204,
+      205,
+      206,
+      207,
+      208,
+      209
+    ]
   }
 ]
