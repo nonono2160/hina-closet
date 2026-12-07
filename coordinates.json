@@ -873,5 +873,25 @@
       316,
       317
     ]
+  },
+  {
+    "id": "bulk-street-cargo-20261208",
+    "gender": "women",
+    "name": "ストリートカーゴコーデ",
+    "season": "春",
+    "description": "オーバーサイズのグラフィックTシャツとワイドカーゴパンツでラフに決めた春のストリートスタイル。厚底スニーカーと斜め掛けバッグ、シルバーアクセサリーでアクティブに仕上げました。",
+    "img": "images/coord-bulk-street-cargo-20261208.png",
+    "catalog": "images/catalog-bulk-street-cargo-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-street-cargo-20261208-closed.png"
+    },
+    "itemIds": [
+      318,
+      319,
+      320,
+      321,
+      322,
+      323
+    ]
   }
 ]
