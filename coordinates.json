@@ -364,5 +364,26 @@
       177,
       178
     ]
+  },
+  {
+    "id": "bulk-mens-monotone-mode-20261207",
+    "gender": "men",
+    "name": "モノトーンモード",
+    "season": "秋",
+    "description": "柄シャツをアクセントにしたモノトーンのモードスタイル。ブラックのオーバーサイズブレザーとワイドパンツに、パンツチェーンやトートバッグを合わせ、大人っぽく都会的な印象に仕上げています。",
+    "img": "images/coord-bulk-mens-monotone-mode-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-monotone-mode-20261207-none.png",
+      "open": "images/coord-bulk-mens-monotone-mode-20261207-open.png",
+      "closed": "images/coord-bulk-mens-monotone-mode-20261207-closed.png"
+    },
+    "itemIds": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      184
+    ]
   }
 ]
