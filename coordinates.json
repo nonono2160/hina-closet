@@ -727,5 +727,27 @@
       276,
       277
     ]
+  },
+  {
+    "id": "bulk-sporty-casual-20261208",
+    "gender": "women",
+    "name": "スポーティーカジュアル",
+    "season": "冬",
+    "description": "トラックジャケットでトレンド感たっぷりのカジュアルコーデ。ネイビーのジャケットにホワイトのショートトップスとカーキのカーゴロングスカートを合わせ、ラインソックスとスニーカーでスポーティーに仕上げました。動きやすくてデイリーにもおすすめです。",
+    "img": "images/coord-bulk-sporty-casual-20261208.png",
+    "catalog": "images/catalog-bulk-sporty-casual-20261208.jpg",
+    "views": {
+      "none": "images/coord-bulk-sporty-casual-20261208-none.png",
+      "open": "images/coord-bulk-sporty-casual-20261208-open.png",
+      "closed": "images/coord-bulk-sporty-casual-20261208-closed.png"
+    },
+    "itemIds": [
+      278,
+      279,
+      280,
+      281,
+      282,
+      283
+    ]
   }
 ]
