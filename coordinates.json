@@ -603,5 +603,25 @@
       244,
       245
     ]
+  },
+  {
+    "id": "bulk-winter-casual-lightblue-cardigan-20261208",
+    "gender": "women",
+    "name": "冬のカジュアルコーデ（ライトブルーカーディガン）",
+    "season": "冬",
+    "description": "ふわっと可愛いライトブルーカーディガンを主役にした冬のデイリーコーデ。ホワイトのハイネックニットとライトブルーデニムで爽やかにまとめ、ホワイトのショルダーバッグとスニーカーで軽やかに仕上げました。",
+    "img": "images/coord-bulk-winter-casual-lightblue-cardigan-20261208.png",
+    "views": {
+      "none": "images/coord-bulk-winter-casual-lightblue-cardigan-20261208-none.png",
+      "open": "images/coord-bulk-winter-casual-lightblue-cardigan-20261208-open.png",
+      "closed": "images/coord-bulk-winter-casual-lightblue-cardigan-20261208-closed.png"
+    },
+    "itemIds": [
+      246,
+      247,
+      248,
+      249,
+      250
+    ]
   }
 ]
