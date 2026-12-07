@@ -528,5 +528,23 @@
       225,
       226
     ]
+  },
+  {
+    "id": "bulk-winter-kireime-date-20261208",
+    "gender": "women",
+    "name": "冬のきれいめデートコーデ",
+    "season": "冬",
+    "description": "上品なボルドーニットとブラックのプリーツスカートで、大人かわいい冬のデートスタイル。落ち着いたボルドーが季節感のある優しい印象に仕上げます。",
+    "img": "images/coord-bulk-winter-kireime-date-20261208.png",
+    "views": {
+      "closed": "images/coord-bulk-winter-kireime-date-20261208-closed.png"
+    },
+    "itemIds": [
+      227,
+      228,
+      229,
+      230,
+      231
+    ]
   }
 ]
