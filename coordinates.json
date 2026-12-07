@@ -687,5 +687,24 @@
       266,
       267
     ]
+  },
+  {
+    "id": "bulk-y2k-street-20261208",
+    "gender": "women",
+    "name": "Y2Kストリートコーデ",
+    "season": "冬",
+    "description": "オーバーサイズのパーカー×チェックプリーツミニスカートで、ラフにかわいい冬のストリートスタイル。ルーズソックスと厚底スニーカーでY2Kテイストに仕上げました。",
+    "img": "images/coord-bulk-y2k-street-20261208.png",
+    "catalog": "images/catalog-bulk-y2k-street-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-y2k-street-20261208-closed.png"
+    },
+    "itemIds": [
+      268,
+      269,
+      270,
+      271,
+      272
+    ]
   }
 ]
