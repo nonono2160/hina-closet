@@ -665,5 +665,27 @@
       260,
       261
     ]
+  },
+  {
+    "id": "bulk-boa-jacket-casual-girly-20261208",
+    "gender": "women",
+    "name": "ボアジャケットのカジュアルガーリーコーデ",
+    "season": "冬",
+    "description": "アイボリーのフード付きボアジャケットにグレーのロゴスウェットとブラウンチェックのプリーツミニスカートを合わせた、冬のカジュアルガーリースタイル。ホワイトのルーズソックスとブラックのハイカットスニーカー、ブラックリュックを背負って。",
+    "img": "images/coord-bulk-boa-jacket-casual-girly-20261208.png",
+    "catalog": "images/catalog-bulk-boa-jacket-casual-girly-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-boa-jacket-casual-girly-20261208-closed.png",
+      "open": "images/coord-bulk-boa-jacket-casual-girly-20261208-open.png",
+      "none": "images/coord-bulk-boa-jacket-casual-girly-20261208-none.png"
+    },
+    "itemIds": [
+      262,
+      263,
+      264,
+      265,
+      266,
+      267
+    ]
   }
 ]
