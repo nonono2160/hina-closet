@@ -507,5 +507,26 @@
       219,
       220
     ]
+  },
+  {
+    "id": "bulk-mens-fluffy-knit-20261207",
+    "gender": "men",
+    "name": "ふんわりニット",
+    "season": "冬",
+    "description": "ふんわりとした質感のカーディガンがやさしい印象をつくる冬のカジュアルコーデ。カフェやお出かけ、デートにもおすすめです。",
+    "img": "images/coord-bulk-mens-fluffy-knit-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-fluffy-knit-20261207-none.png",
+      "open": "images/coord-bulk-mens-fluffy-knit-20261207-open.png",
+      "closed": "images/coord-bulk-mens-fluffy-knit-20261207-closed.png"
+    },
+    "itemIds": [
+      221,
+      222,
+      223,
+      224,
+      225,
+      226
+    ]
   }
 ]
