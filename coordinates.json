@@ -466,5 +466,25 @@
       208,
       209
     ]
+  },
+  {
+    "id": "bulk-mens-long-coat-style-20261207",
+    "gender": "men",
+    "name": "ロングコートスタイル",
+    "season": "冬",
+    "description": "上質なウールのロングコートが主役の、大人のきれいめ冬コーデ。通学・お出かけ・デートにもおすすめです。",
+    "img": "images/coord-bulk-mens-long-coat-style-20261207.png",
+    "views": {
+      "none": "images/coord-bulk-mens-long-coat-style-20261207-none.png",
+      "open": "images/coord-bulk-mens-long-coat-style-20261207-open.png",
+      "closed": "images/coord-bulk-mens-long-coat-style-20261207-closed.png"
+    },
+    "itemIds": [
+      210,
+      211,
+      212,
+      213,
+      214
+    ]
   }
 ]
