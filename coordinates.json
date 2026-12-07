@@ -706,5 +706,26 @@
       271,
       272
     ]
+  },
+  {
+    "id": "bulk-monotone-girly-20261208",
+    "gender": "women",
+    "name": "モノトーンガーリーコーデ",
+    "season": "冬",
+    "description": "オーバーサイズのジャケットでトレンド感をプラスした、モノトーンの冬コーデ。ホワイトのタートルネックニットとグレーのプリーツスカートに、ロングブーツとチェーン付きショルダーバッグを合わせてすっきりと仕上げました。",
+    "img": "images/coord-bulk-monotone-girly-20261208.png",
+    "catalog": "images/catalog-bulk-monotone-girly-20261208.jpg",
+    "views": {
+      "none": "images/coord-bulk-monotone-girly-20261208-none.png",
+      "open": "images/coord-bulk-monotone-girly-20261208-open.png",
+      "closed": "images/coord-bulk-monotone-girly-20261208-closed.png"
+    },
+    "itemIds": [
+      273,
+      274,
+      275,
+      276,
+      277
+    ]
   }
 ]
