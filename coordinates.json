@@ -852,5 +852,26 @@
       311,
       312
     ]
+  },
+  {
+    "id": "bulk-sporty-nylon-20261208",
+    "gender": "women",
+    "name": "スポーティーナイロンコーデ",
+    "season": "秋",
+    "description": "ナイロンブルゾン×ライン入りトラックパンツで動きやすく、今っぽいスポーティーなストリートスタイル。ウエストバッグの腰巻きとスニーカーでアクティブに仕上げました。",
+    "img": "images/coord-bulk-sporty-nylon-20261208.png",
+    "catalog": "images/catalog-bulk-sporty-nylon-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-sporty-nylon-20261208-closed.png",
+      "open": "images/coord-bulk-sporty-nylon-20261208-open.png",
+      "none": "images/coord-bulk-sporty-nylon-20261208-none.png"
+    },
+    "itemIds": [
+      313,
+      314,
+      315,
+      316,
+      317
+    ]
   }
 ]
