@@ -583,5 +583,25 @@
       239,
       240
     ]
+  },
+  {
+    "id": "bulk-kireime-short-coat-20261208",
+    "gender": "women",
+    "name": "きれいめショートコート",
+    "season": "冬",
+    "description": "ショートコートでバランスよく仕上げた、ガーリーで上品な冬のデートコーデ。ホワイトのタートルネックニットとグレーチェックのミニスカートに、ロングブーツとハンドバッグを合わせました。",
+    "img": "images/coord-bulk-kireime-short-coat-20261208.png",
+    "views": {
+      "none": "images/coord-bulk-kireime-short-coat-20261208-none.png",
+      "open": "images/coord-bulk-kireime-short-coat-20261208-open.png",
+      "closed": "images/coord-bulk-kireime-short-coat-20261208-closed.png"
+    },
+    "itemIds": [
+      241,
+      242,
+      243,
+      244,
+      245
+    ]
   }
 ]
