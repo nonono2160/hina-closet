@@ -749,5 +749,26 @@
       282,
       283
     ]
+  },
+  {
+    "id": "bulk-korean-street-20261208",
+    "gender": "women",
+    "name": "韓国ストリートコーデ",
+    "season": "冬",
+    "description": "ショート丈ダウンでスタイルアップ。ワイドカーゴを合わせた、トレンド感のある韓国ストリートコーデ。アイボリーのクロップドニットとホワイトバッグがモノトーンに抜け感を添えます。",
+    "img": "images/coord-bulk-korean-street-20261208.png",
+    "catalog": "images/catalog-bulk-korean-street-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-korean-street-20261208-closed.png",
+      "open": "images/coord-bulk-korean-street-20261208-open.png",
+      "none": "images/coord-bulk-korean-street-20261208-none.png"
+    },
+    "itemIds": [
+      284,
+      285,
+      286,
+      287,
+      288
+    ]
   }
 ]
