@@ -566,5 +566,22 @@
       235,
       236
     ]
+  },
+  {
+    "id": "bulk-soft-knit-feminine-20261208",
+    "gender": "women",
+    "name": "やわらかニットの上品フェミニンコーデ",
+    "season": "冬",
+    "description": "やさしいアイボリーとベージュでまとめた、あたたかく女性らしい冬のきれいめカジュアル。ハイネックニットとプリーツミディスカートに、ブラウンのショートブーツで足元を引き締めた上品フェミニンコーデです。",
+    "img": "images/coord-bulk-soft-knit-feminine-20261208.png",
+    "views": {
+      "closed": "images/coord-bulk-soft-knit-feminine-20261208-closed.png"
+    },
+    "itemIds": [
+      237,
+      238,
+      239,
+      240
+    ]
   }
 ]
