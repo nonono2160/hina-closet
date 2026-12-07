@@ -643,5 +643,27 @@
       254,
       255
     ]
+  },
+  {
+    "id": "bulk-vintage-mix-street-20261208",
+    "gender": "women",
+    "name": "古着ミックスストリートコーデ",
+    "season": "冬",
+    "description": "フェイクレザーのオーバーサイズブルゾンにボーダーニットと白Tシャツを重ね、ダメージワイドデニムと厚底ローファーで仕上げた古着ミックスのストリートスタイル。冬のカジュアルコーデです。",
+    "img": "images/coord-bulk-vintage-mix-street-20261208.png",
+    "catalog": "images/catalog-bulk-vintage-mix-street-20261208.jpg",
+    "views": {
+      "none": "images/coord-bulk-vintage-mix-street-20261208-none.png",
+      "open": "images/coord-bulk-vintage-mix-street-20261208-open.png",
+      "closed": "images/coord-bulk-vintage-mix-street-20261208-closed.png"
+    },
+    "itemIds": [
+      256,
+      257,
+      258,
+      259,
+      260,
+      261
+    ]
   }
 ]
