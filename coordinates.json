@@ -385,5 +385,23 @@
       183,
       184
     ]
+  },
+  {
+    "id": "bulk-mens-yasashige-casual-20261207",
+    "gender": "men",
+    "name": "やさしげカジュアル",
+    "season": "春",
+    "description": "爽やかなブルーニットが主役の、やさしい印象のカジュアルコーデ。白シャツの襟元と裾を覗かせ、アイボリーのワイドパンツと白スニーカー、ネイビートートバッグを合わせました。通学・お出かけ・推し活にもおすすめです。",
+    "img": "images/coord-bulk-mens-yasashige-casual-20261207.png",
+    "views": {
+      "closed": "images/coord-bulk-mens-yasashige-casual-20261207-closed.png"
+    },
+    "itemIds": [
+      185,
+      186,
+      187,
+      188,
+      189
+    ]
   }
 ]
