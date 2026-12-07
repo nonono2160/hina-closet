@@ -790,5 +790,27 @@
       293,
       294
     ]
+  },
+  {
+    "id": "bulk-y2k-mesh-layered-20261208",
+    "gender": "women",
+    "name": "Y2Kメッシュレイヤードコーデ",
+    "season": "夏",
+    "description": "透け感のあるグレーメッシュトップスにブラックキャミソールを重ね、ローライズミニスカートとアイレットベルトで仕上げた夏のY2Kスタイル。ルーズソックスと厚底スニーカー、シルバーのチェーンバッグとレイヤードネックレスでトレンド感をプラスしました。",
+    "img": "images/coord-bulk-y2k-mesh-layered-20261208.png",
+    "catalog": "images/catalog-bulk-y2k-mesh-layered-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-y2k-mesh-layered-20261208-closed.png"
+    },
+    "itemIds": [
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302
+    ]
   }
 ]
