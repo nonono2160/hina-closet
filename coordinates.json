@@ -956,5 +956,26 @@
       339,
       340
     ]
+  },
+  {
+    "id": "bulk-winter-hanayaka-feminine-20261209",
+    "gender": "women",
+    "name": "冬の華やかフェミニンコーデ",
+    "season": "冬",
+    "description": "やわらかなアイボリーの丸襟ジャケットに、ダスティローズの花柄ロングスカートを合わせた上品な冬のフェミニンコーデ。クリームのハイネックニットとモカのショートブーツで大人かわいくまとめました。",
+    "img": "images/coord-bulk-winter-hanayaka-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-winter-hanayaka-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-hanayaka-feminine-20261209-closed.png",
+      "open": "images/coord-bulk-winter-hanayaka-feminine-20261209-open.png",
+      "none": "images/coord-bulk-winter-hanayaka-feminine-20261209-none.png"
+    },
+    "itemIds": [
+      341,
+      342,
+      343,
+      344,
+      345
+    ]
   }
 ]
