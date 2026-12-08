@@ -1020,5 +1020,28 @@
       355,
       356
     ]
+  },
+  {
+    "id": "bulk-winter-hanayaka-tweed-20261209",
+    "gender": "women",
+    "name": "冬の華やかフェミニンコーデ（ツイードジャケット）",
+    "season": "冬",
+    "description": "アイボリーのツイードジャケットにリボンフリルブラウスとピンクベージュの花柄フレアロングスカートを合わせた、華やかで上品な冬のフェミニンコーデ。アイボリーのバッグとショートブーツ、パールのピアスで大人かわいくまとめました。ファーマフラーは首元のアクセントとして登録しています。",
+    "img": "images/coord-bulk-winter-hanayaka-tweed-20261209.png",
+    "catalog": "images/catalog-bulk-winter-hanayaka-tweed-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-hanayaka-tweed-20261209-closed.png",
+      "open": "images/coord-bulk-winter-hanayaka-tweed-20261209-open.png",
+      "none": "images/coord-bulk-winter-hanayaka-tweed-20261209-none.png"
+    },
+    "itemIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363
+    ]
   }
 ]
