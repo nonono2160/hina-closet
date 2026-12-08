@@ -1152,5 +1152,26 @@
       395,
       396
     ]
+  },
+  {
+    "id": "bulk-idol-tweed-ribbon-20261206",
+    "gender": "women",
+    "name": "アイドルツイードリボンコーデ",
+    "season": "冬",
+    "description": "ツイードジャケットと大きめリボンが映える、アイドル風の上品かわいい推し活コーデ。ピンクツイードのノーカラージャケットに、アイボリーのフリルブラウスとティアードスカートを合わせました。",
+    "img": "images/coord-bulk-idol-tweed-ribbon-20261206.png",
+    "views": {
+      "closed": "images/coord-bulk-idol-tweed-ribbon-20261206-closed.png",
+      "none": "images/coord-bulk-idol-tweed-ribbon-20261206-none.png",
+      "open": "images/coord-bulk-idol-tweed-ribbon-20261206-open.png"
+    },
+    "itemIds": [
+      397,
+      398,
+      399,
+      400,
+      401,
+      402
+    ]
   }
 ]
