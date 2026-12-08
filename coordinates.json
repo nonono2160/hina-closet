@@ -1043,5 +1043,28 @@
       362,
       363
     ]
+  },
+  {
+    "id": "bulk-long-coat-knit-dress-20261209",
+    "gender": "women",
+    "name": "上品ロングコートのニットワンピコーデ",
+    "season": "冬",
+    "description": "モカのベルト付きロングコートにアイボリーのニットワンピースを合わせた、大人かわいい上品な冬のフェミニンコーデ。チェックストールやベレー帽で季節感のある仕上がりになります。",
+    "img": "images/coord-bulk-long-coat-knit-dress-20261209.png",
+    "catalog": "images/catalog-bulk-long-coat-knit-dress-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-long-coat-knit-dress-20261209-closed.png",
+      "open": "images/coord-bulk-long-coat-knit-dress-20261209-open.png",
+      "none": "images/coord-bulk-long-coat-knit-dress-20261209-none.png"
+    },
+    "itemIds": [
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370
+    ]
   }
 ]
