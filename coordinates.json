@@ -1108,5 +1108,25 @@
       381,
       382
     ]
+  },
+  {
+    "id": "bulk-bordeaux-knit-winter-20261209",
+    "gender": "women",
+    "name": "ボルドーニットの上品冬コーデ",
+    "season": "冬",
+    "description": "ボルドーのフリルニットにチェック柄プリーツスカートを合わせた、上品で華やかな冬のフェミニンコーデ。リボンバレッタで後ろ姿までかわいく仕上げました。",
+    "img": "images/coord-bulk-bordeaux-knit-winter-20261209.png",
+    "catalog": "images/catalog-bulk-bordeaux-knit-winter-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-bordeaux-knit-winter-20261209-closed.png"
+    },
+    "itemIds": [
+      383,
+      384,
+      385,
+      386,
+      387,
+      388
+    ]
   }
 ]
