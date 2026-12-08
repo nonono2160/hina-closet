@@ -977,5 +977,25 @@
       344,
       345
     ]
+  },
+  {
+    "id": "bulk-fluffy-knit-feminine-20261209",
+    "gender": "women",
+    "name": "ふんわりニットの上品フェミニンコーデ",
+    "season": "冬",
+    "description": "ふんわりとしたペールブルーのニットカーディガンに、艶やかなアイボリーサテンロングスカートを合わせた、やさしく上品な冬のフェミニンコーデ。アイボリーのショルダーバッグとパンプスで統一感のある大人かわいいスタイルにまとめました。",
+    "img": "images/coord-bulk-fluffy-knit-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-fluffy-knit-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-fluffy-knit-feminine-20261209-closed.png",
+      "open": "images/coord-bulk-fluffy-knit-feminine-20261209-open.png",
+      "none": "images/coord-bulk-fluffy-knit-feminine-20261209-none.png"
+    },
+    "itemIds": [
+      346,
+      347,
+      348,
+      349
+    ]
   }
 ]
