@@ -997,5 +997,28 @@
       348,
       349
     ]
+  },
+  {
+    "id": "bulk-winter-dress-style-20261209",
+    "gender": "women",
+    "name": "冬のドレススタイルコーデ",
+    "season": "冬",
+    "description": "ふわふわのアイボリーのショートファージャケットに、ブラックのベロアワンピースを合わせた冬のドレススタイル。パールのピアスとシルバーのネックレス、アイボリーのハンドバッグで特別なお出かけやイベントにもぴったりの華やかなコーデです。",
+    "img": "images/coord-bulk-winter-dress-style-20261209.png",
+    "catalog": "images/catalog-bulk-winter-dress-style-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-dress-style-20261209-closed.png",
+      "open": "images/coord-bulk-winter-dress-style-20261209-open.png",
+      "none": "images/coord-bulk-winter-dress-style-20261209-none.png"
+    },
+    "itemIds": [
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356
+    ]
   }
 ]
