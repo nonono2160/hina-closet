@@ -1128,5 +1128,29 @@
       387,
       388
     ]
+  },
+  {
+    "id": "bulk-y2k-down-jacket-20261209",
+    "gender": "women",
+    "name": "Y2Kダウンジャケットコーデ",
+    "season": "冬",
+    "description": "アイボリーのショートダウンにバタフライ柄クロップドニットとデニムプリーツスカートを合わせたY2Kストリートコーデ。シルバーバッグと星チャーム、ルーズソックスでトレンド感たっぷりに仕上げました。",
+    "img": "images/coord-bulk-y2k-down-jacket-20261209.png",
+    "catalog": "images/catalog-bulk-y2k-down-jacket-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-y2k-down-jacket-20261209-closed.png",
+      "open": "images/coord-bulk-y2k-down-jacket-20261209-open.png",
+      "none": "images/coord-bulk-y2k-down-jacket-20261209-none.png"
+    },
+    "itemIds": [
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      396
+    ]
   }
 ]
