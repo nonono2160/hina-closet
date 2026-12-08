@@ -1066,5 +1066,25 @@
       369,
       370
     ]
+  },
+  {
+    "id": "bulk-winter-johin-feminine-20261209",
+    "gender": "women",
+    "name": "冬の上品フェミニンコーデ",
+    "season": "冬",
+    "description": "ライトブルーの肩リボンニットにアイボリーのサテンロングスカートを合わせた、やわらかく上品な冬のフェミニンコーデ。アイボリーのマフラーで季節感と華やかさをプラスしました。",
+    "img": "images/coord-bulk-winter-johin-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-winter-johin-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-johin-feminine-20261209-closed.png"
+    },
+    "itemIds": [
+      371,
+      372,
+      373,
+      374,
+      375,
+      376
+    ]
   }
 ]
