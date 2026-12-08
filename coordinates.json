@@ -914,5 +914,25 @@
       327,
       328
     ]
+  },
+  {
+    "id": "bulk-casual-street-20261208",
+    "gender": "women",
+    "name": "カジュアルストリートコーデ",
+    "season": "冬",
+    "description": "ロゴスウェットでつくる定番のストリートカジュアルコーデ。チェックのプリーツスカートで甘さをプラスし、ゆるっとしたシルエットが今っぽいバランスに。ルーズソックスと厚底スニーカー、ホーボーバッグでトレンド感を仕上げました。",
+    "img": "images/coord-bulk-casual-street-20261208.png",
+    "catalog": "images/catalog-bulk-casual-street-20261208.jpg",
+    "views": {
+      "closed": "images/coord-bulk-casual-street-20261208-closed.png"
+    },
+    "itemIds": [
+      329,
+      330,
+      331,
+      332,
+      333,
+      334
+    ]
   }
 ]
