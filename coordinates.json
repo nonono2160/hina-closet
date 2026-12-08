@@ -1086,5 +1086,27 @@
       375,
       376
     ]
+  },
+  {
+    "id": "bulk-tweed-johin-girly-20261209",
+    "gender": "women",
+    "name": "ツイードで魅せる上品ガーリーコーデ",
+    "season": "冬",
+    "description": "ツイードのセットアップで上品な華やかさを。ボウタイブラウスでフェミニンに仕上げた冬のガーリーコーデです。アイボリーのハンドバッグとブラックのロングブーツ、パールのピアスでまとめました。",
+    "img": "images/coord-bulk-tweed-johin-girly-20261209.png",
+    "catalog": "images/catalog-bulk-tweed-johin-girly-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-tweed-johin-girly-20261209-closed.png",
+      "open": "images/coord-bulk-tweed-johin-girly-20261209-open.png",
+      "none": "images/coord-bulk-tweed-johin-girly-20261209-none.png"
+    },
+    "itemIds": [
+      377,
+      378,
+      379,
+      380,
+      381,
+      382
+    ]
   }
 ]
