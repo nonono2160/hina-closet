@@ -934,5 +934,27 @@
       333,
       334
     ]
+  },
+  {
+    "id": "bulk-denim-casual-20261208",
+    "gender": "women",
+    "name": "デニムカジュアルコーデ",
+    "season": "冬",
+    "description": "デニムジャケットとワイドデニムパンツのセットアップ風コーデに、白ロゴパーカーを合わせた冬のストリートカジュアル。黒バックパックの片肩掛けと厚底スニーカーでこなれた雰囲気に仕上げました。",
+    "img": "images/coord-bulk-denim-casual-20261208.png",
+    "catalog": "images/catalog-bulk-denim-casual-20261208.jpg",
+    "views": {
+      "none": "images/coord-bulk-denim-casual-20261208-none.png",
+      "open": "images/coord-bulk-denim-casual-20261208-open.png",
+      "closed": "images/coord-bulk-denim-casual-20261208-closed.png"
+    },
+    "itemIds": [
+      335,
+      336,
+      337,
+      338,
+      339,
+      340
+    ]
   }
 ]
