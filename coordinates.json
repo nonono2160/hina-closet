@@ -1309,5 +1309,28 @@
       443,
       444
     ]
+  },
+  {
+    "id": "bulk-winter-white-20261209",
+    "gender": "women",
+    "name": "冬のホワイトコーデ",
+    "season": "冬",
+    "description": "全身を白とアイボリーで統一した、冬のオールホワイトコーデ。ふわふわのフード付きファーブルゾンとリブニットカーディガン、プリーツミニスカートに、レッグウォーマーと厚底スニーカーを合わせて防寒しながら大人かわいく仕上げました。",
+    "img": "images/coord-bulk-winter-white-20261209.png",
+    "catalog": "images/catalog-bulk-winter-white-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-white-20261209-closed.png",
+      "open": "images/coord-bulk-winter-white-20261209-open.png",
+      "none": "images/coord-bulk-winter-white-20261209-none.png"
+    },
+    "itemIds": [
+      445,
+      446,
+      447,
+      448,
+      449,
+      450,
+      451
+    ]
   }
 ]
