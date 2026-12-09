@@ -1173,5 +1173,28 @@
       401,
       402
     ]
+  },
+  {
+    "id": "bulk-classical-otona-girly-20261209",
+    "gender": "women",
+    "name": "クラシカル大人ガーリーコーデ",
+    "season": "冬",
+    "description": "シックな千鳥格子ワンピースにチャコールのロングコートを合わせた、クラシカルで大人かわいい冬コーデ。ラベンダーグレーの大判マフラーで顔まわりを華やかに演出します。",
+    "img": "images/coord-bulk-classical-otona-girly-20261209.png",
+    "catalog": "images/catalog-bulk-classical-otona-girly-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-classical-otona-girly-20261209-closed.png",
+      "open": "images/coord-bulk-classical-otona-girly-20261209-open.png",
+      "none": "images/coord-bulk-classical-otona-girly-20261209-none.png"
+    },
+    "itemIds": [
+      403,
+      404,
+      405,
+      406,
+      407,
+      408,
+      409
+    ]
   }
 ]
