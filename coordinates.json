@@ -1484,5 +1484,27 @@
       492,
       493
     ]
+  },
+  {
+    "id": "bulk-classical-maid-20261209",
+    "gender": "women",
+    "name": "クラシカルメイドコーデ",
+    "season": "冬",
+    "description": "王道のメイドスタイルを冬仕様に。ブラックのロングワンピースにフリルたっぷりの白エプロンを重ね、レースカチューシャとリボンタイで顔まわりを華やかに。足元は黒タイツとストラップシューズでレトロかわいくまとめたクラシカルなコーデです。",
+    "img": "images/coord-bulk-classical-maid-20261209.png",
+    "catalog": "images/catalog-bulk-classical-maid-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-classical-maid-20261209-closed.png"
+    },
+    "itemIds": [
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500,
+      501
+    ]
   }
 ]
