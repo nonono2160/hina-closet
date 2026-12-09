@@ -1571,5 +1571,27 @@
       519,
       520
     ]
+  },
+  {
+    "id": "bulk-chocolat-ribbon-feminine-20261210",
+    "gender": "women",
+    "name": "ショコラリボンフェミニン",
+    "season": "冬",
+    "description": "深みのあるダークブラウンのファーコートに、ウエストリボン付きのアイボリーのニットワンピースを合わせた冬のフェミニンスタイル。ダークブラウンのタイツとショートブーツで上品に引き締め、アイボリーのハンドバッグを左手持ちで軽やかに仕上げました。",
+    "img": "images/coord-bulk-chocolat-ribbon-feminine-20261210.png",
+    "catalog": "images/catalog-bulk-chocolat-ribbon-feminine-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-chocolat-ribbon-feminine-20261210-closed.png",
+      "open": "images/coord-bulk-chocolat-ribbon-feminine-20261210-open.png",
+      "none": "images/coord-bulk-chocolat-ribbon-feminine-20261210-none.png"
+    },
+    "itemIds": [
+      521,
+      522,
+      523,
+      524,
+      525,
+      526
+    ]
   }
 ]
