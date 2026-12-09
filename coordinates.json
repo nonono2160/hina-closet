@@ -1286,5 +1286,28 @@
       436,
       437
     ]
+  },
+  {
+    "id": "bulk-quilting-winter-20261209",
+    "gender": "women",
+    "name": "キルティング冬コーデ",
+    "season": "冬",
+    "description": "アイボリーのショートキルティングブルゾンにブラックハイネックニットとブラウン系レオパードプリーツミニを合わせた冬のストリートカジュアルコーデ。キルティングバッグと厚底ロングブーツ、黒タイツでトレンド感たっぷりに仕上げました。",
+    "img": "images/coord-bulk-quilting-winter-20261209.png",
+    "catalog": "images/catalog-bulk-quilting-winter-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-quilting-winter-20261209-closed.png",
+      "open": "images/coord-bulk-quilting-winter-20261209-open.png",
+      "none": "images/coord-bulk-quilting-winter-20261209-none.png"
+    },
+    "itemIds": [
+      438,
+      439,
+      440,
+      441,
+      442,
+      443,
+      444
+    ]
   }
 ]
