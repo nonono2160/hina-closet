@@ -1378,5 +1378,27 @@
       464,
       465
     ]
+  },
+  {
+    "id": "bulk-fuwahana-tweed-20261209",
+    "gender": "women",
+    "name": "ふわ華ツイードコーデ",
+    "season": "冬",
+    "description": "ふわふわのアイボリーファージャケットにタートルニットとミックスツイードのプリーツスカートを合わせた、上品であたたかい冬のフェミニンコーデ。ワントーンでまとめて華やかさと大人っぽさを両立しました。",
+    "img": "images/coord-bulk-fuwahana-tweed-20261209.png",
+    "catalog": "images/catalog-bulk-fuwahana-tweed-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-fuwahana-tweed-20261209-closed.png",
+      "open": "images/coord-bulk-fuwahana-tweed-20261209-open.png",
+      "none": "images/coord-bulk-fuwahana-tweed-20261209-none.png"
+    },
+    "itemIds": [
+      466,
+      467,
+      468,
+      469,
+      470,
+      471
+    ]
   }
 ]
