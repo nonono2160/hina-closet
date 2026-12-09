@@ -1239,5 +1239,28 @@
       421,
       422
     ]
+  },
+  {
+    "id": "bulk-hanayaka-tweed-feminine-20261209",
+    "gender": "women",
+    "name": "華やかツイードフェミニンコーデ",
+    "season": "冬",
+    "description": "上品なアイボリーミックスのツイードジャケットにオフホワイトのハイネックリブニットとモカブラウンのプリーツロングスカートを合わせた、きれいめフェミニンコーデ。ベージュの2WAYハンドバッグとライトブラウンのショートブーツ、パールのピアスとネックレスで華やかにまとめました。オフィスやお食事会にもおすすめの冬のスタイルです。",
+    "img": "images/coord-bulk-hanayaka-tweed-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-hanayaka-tweed-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hanayaka-tweed-feminine-20261209-closed.png",
+      "open": "images/coord-bulk-hanayaka-tweed-feminine-20261209-open.png",
+      "none": "images/coord-bulk-hanayaka-tweed-feminine-20261209-none.png"
+    },
+    "itemIds": [
+      423,
+      424,
+      425,
+      426,
+      427,
+      428,
+      429
+    ]
   }
 ]
