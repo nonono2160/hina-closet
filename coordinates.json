@@ -1355,5 +1355,28 @@
       457,
       458
     ]
+  },
+  {
+    "id": "bulk-camo-street-20261209",
+    "gender": "women",
+    "name": "迷彩ストリートコーデ",
+    "season": "冬",
+    "description": "迷彩プリーツミニに黒のファー付きダウンブルゾンとダークグレーのクロップドパーカーを合わせた冬のストリートコーデ。レッグウォーマーと厚底スニーカー、首掛けヘッドホンで遊び心をプラスしました。",
+    "img": "images/coord-bulk-camo-street-20261209.png",
+    "catalog": "images/catalog-bulk-camo-street-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-camo-street-20261209-closed.png",
+      "open": "images/coord-bulk-camo-street-20261209-open.png",
+      "none": "images/coord-bulk-camo-street-20261209-none.png"
+    },
+    "itemIds": [
+      459,
+      460,
+      461,
+      462,
+      463,
+      464,
+      465
+    ]
   }
 ]
