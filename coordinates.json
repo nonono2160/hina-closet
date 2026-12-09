@@ -1527,5 +1527,26 @@
       507,
       508
     ]
+  },
+  {
+    "id": "bulk-mocha-brown-knit-dress-b-20261210",
+    "gender": "women",
+    "name": "モカブラウンのニットワンピコーデ",
+    "season": "冬",
+    "description": "ベルトなしのキャメルロングコートにモカブラウンのニットワンピースを合わせた、落ち着いた冬のフェミニンコーデ。チェック柄マフラーで顔まわりに温かみを添え、ダークブラウンのロングブーツとショルダーバッグで同系色にまとめました。",
+    "img": "images/coord-bulk-mocha-brown-knit-dress-b-20261210.png",
+    "catalog": "images/catalog-bulk-mocha-brown-knit-dress-b-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-mocha-brown-knit-dress-b-20261210-closed.png",
+      "open": "images/coord-bulk-mocha-brown-knit-dress-b-20261210-open.png",
+      "none": "images/coord-bulk-mocha-brown-knit-dress-b-20261210-none.png"
+    },
+    "itemIds": [
+      509,
+      510,
+      511,
+      512,
+      513
+    ]
   }
 ]
