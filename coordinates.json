@@ -1548,5 +1548,28 @@
       512,
       513
     ]
+  },
+  {
+    "id": "bulk-otona-kawaii-mouton-b-20261210",
+    "gender": "women",
+    "name": "大人かわいいムートンコーデ",
+    "season": "冬",
+    "description": "やわらかく上質なトープブラウンのムートンコートにアイボリーのハイネックニットを合わせ、黒のショートパンツとロングブーツでメリハリのある大人コーデに。バッグはブラウンでやさしい抜け感がポイントです。",
+    "img": "images/coord-bulk-otona-kawaii-mouton-b-20261210.png",
+    "catalog": "images/catalog-bulk-otona-kawaii-mouton-b-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-otona-kawaii-mouton-b-20261210-closed.png",
+      "open": "images/coord-bulk-otona-kawaii-mouton-b-20261210-open.png",
+      "none": "images/coord-bulk-otona-kawaii-mouton-b-20261210-none.png"
+    },
+    "itemIds": [
+      514,
+      515,
+      516,
+      517,
+      518,
+      519,
+      520
+    ]
   }
 ]
