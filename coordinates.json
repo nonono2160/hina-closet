@@ -1462,5 +1462,27 @@
       486,
       487
     ]
+  },
+  {
+    "id": "bulk-fuwamoko-short-coat-feminine-20261209",
+    "gender": "women",
+    "name": "ふわもこショートコートの冬フェミニンコーデ",
+    "season": "冬",
+    "description": "ふわふわのファー襟・ファー袖口ショートコートにアイボリーのリブハイネックニットとツイードプリーツスカートを合わせた冬のフェミニンコーデ。アイボリーのハンドバッグとロングブーツで上品にまとめました。",
+    "img": "images/coord-bulk-fuwamoko-short-coat-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-fuwamoko-short-coat-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-fuwamoko-short-coat-feminine-20261209-closed.png",
+      "open": "images/coord-bulk-fuwamoko-short-coat-feminine-20261209-open.png",
+      "none": "images/coord-bulk-fuwamoko-short-coat-feminine-20261209-none.png"
+    },
+    "itemIds": [
+      488,
+      489,
+      490,
+      491,
+      492,
+      493
+    ]
   }
 ]
