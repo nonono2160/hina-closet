@@ -1262,5 +1262,29 @@
       428,
       429
     ]
+  },
+  {
+    "id": "bulk-winter-blue-seiso-20261209",
+    "gender": "women",
+    "name": "清楚な冬のウィンターブルーコーデ",
+    "season": "冬",
+    "description": "アイスブルーのダッフルコートにアイボリーのケーブルタートルニットとサテンプリーツスカートを合わせた、透明感のある清楚な冬のフェミニンコーデ。アイボリーのトートバッグを両手で持ち、ベージュのショートブーツ、パールのピアス、ライトブルーのヘアリボンでまとめました。アイボリーのマフラーは首元のアクセントとして登録しています。",
+    "img": "images/coord-bulk-winter-blue-seiso-20261209.png",
+    "catalog": "images/catalog-bulk-winter-blue-seiso-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-blue-seiso-20261209-closed.png",
+      "open": "images/coord-bulk-winter-blue-seiso-20261209-open.png",
+      "none": "images/coord-bulk-winter-blue-seiso-20261209-none.png"
+    },
+    "itemIds": [
+      430,
+      431,
+      432,
+      433,
+      434,
+      435,
+      436,
+      437
+    ]
   }
 ]
