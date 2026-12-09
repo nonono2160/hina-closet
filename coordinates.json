@@ -1219,5 +1219,25 @@
       415,
       416
     ]
+  },
+  {
+    "id": "bulk-fluffy-pale-feminine-20261209",
+    "gender": "women",
+    "name": "ふんわり淡色フェミニンコーデ",
+    "season": "冬",
+    "description": "ふわふわのピンクベージュシャギーニットと揺れるアイボリーのチュールロングスカートで作る、淡色フェミニンコーデ。マフラーを合わせて、冬ならではの愛されスタイルに。",
+    "img": "images/coord-bulk-fluffy-pale-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-fluffy-pale-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-fluffy-pale-feminine-20261209-closed.png"
+    },
+    "itemIds": [
+      417,
+      418,
+      419,
+      420,
+      421,
+      422
+    ]
   }
 ]
