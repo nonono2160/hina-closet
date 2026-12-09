@@ -1196,5 +1196,28 @@
       408,
       409
     ]
+  },
+  {
+    "id": "bulk-winter-milktea-20261209",
+    "gender": "women",
+    "name": "冬の上品ミルクティーコーデ",
+    "season": "冬",
+    "description": "ふわふわのアイボリーボアジャケットとモカブラウンのマーメイドスカートで、上品で大人かわいい冬のフェミニンコーデ。淡いミルクティートーンで統一し、レース襟ニットとキルティングバッグ、パールピアスとベロアリボンで特別な日のお出かけにぴったりの華やかさに仕上げました。",
+    "img": "images/coord-bulk-winter-milktea-20261209.png",
+    "catalog": "images/catalog-bulk-winter-milktea-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-milktea-20261209-closed.png",
+      "open": "images/coord-bulk-winter-milktea-20261209-open.png",
+      "none": "images/coord-bulk-winter-milktea-20261209-none.png"
+    },
+    "itemIds": [
+      410,
+      411,
+      412,
+      413,
+      414,
+      415,
+      416
+    ]
   }
 ]
