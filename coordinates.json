@@ -1422,5 +1422,27 @@
       476,
       477
     ]
+  },
+  {
+    "id": "bulk-winter-feminine-tweed-20261209",
+    "gender": "women",
+    "name": "冬のフェミニンツイードコーデ",
+    "season": "冬",
+    "description": "ふわっとしたアイボリーのショートファーコートとライトグレーのツイードフレアスカートで上品な冬のフェミニンスタイル。ワントーンのやわらかな配色で大人かわいいコーデに仕上げました。",
+    "img": "images/coord-bulk-winter-feminine-tweed-20261209.png",
+    "catalog": "images/catalog-bulk-winter-feminine-tweed-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-feminine-tweed-20261209-closed.png",
+      "open": "images/coord-bulk-winter-feminine-tweed-20261209-open.png",
+      "none": "images/coord-bulk-winter-feminine-tweed-20261209-none.png"
+    },
+    "itemIds": [
+      478,
+      479,
+      480,
+      481,
+      482,
+      483
+    ]
   }
 ]
