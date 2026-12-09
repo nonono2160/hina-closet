@@ -1506,5 +1506,26 @@
       500,
       501
     ]
+  },
+  {
+    "id": "bulk-koakuma-witch-20261209",
+    "gender": "women",
+    "name": "小悪魔ウィッチコーデ",
+    "season": "秋",
+    "description": "黒ベロア×パープルリボンの魔女風ミニドレスにとんがり帽子とコウモリ小物を合わせた、ハロウィンや秋イベントに映えるダークで可愛い小悪魔魔女スタイル。厚底ブーツで辛口に引き締めました。",
+    "img": "images/coord-bulk-koakuma-witch-20261209.png",
+    "catalog": "images/catalog-bulk-koakuma-witch-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-koakuma-witch-20261209-closed.png"
+    },
+    "itemIds": [
+      502,
+      503,
+      504,
+      505,
+      506,
+      507,
+      508
+    ]
   }
 ]
