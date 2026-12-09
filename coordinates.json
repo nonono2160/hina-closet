@@ -1444,5 +1444,23 @@
       482,
       483
     ]
+  },
+  {
+    "id": "bulk-ruffle-knit-winter-feminine-20261209",
+    "gender": "women",
+    "name": "ラッフルニットの冬フェミニンコーデ",
+    "season": "冬",
+    "description": "アイボリーのラッフルオフショルニットにチェックのツイードミニスカートを合わせ、アイボリーのロングブーツとハンドバッグでワントーンにまとめた冬のフェミニンコーデ。顔まわりのフリルで華やかさと上品な甘さを両立しました。",
+    "img": "images/coord-bulk-ruffle-knit-winter-feminine-20261209.png",
+    "catalog": "images/catalog-bulk-ruffle-knit-winter-feminine-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-ruffle-knit-winter-feminine-20261209-closed.png"
+    },
+    "itemIds": [
+      484,
+      485,
+      486,
+      487
+    ]
   }
 ]
