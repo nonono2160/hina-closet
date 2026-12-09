@@ -1400,5 +1400,27 @@
       470,
       471
     ]
+  },
+  {
+    "id": "bulk-fuwamoko-short-coat-winter-20261209",
+    "gender": "women",
+    "name": "ふわもこショートコートの上品ウィンターコーデ",
+    "season": "冬",
+    "description": "ふわふわのアイボリーファーショートコートにレースハイネックニットとブラウン系チェックのフレアスカートを合わせた、冬らしく上品でフェミニンなコーデ。柔らかな素材感で女性らしさを引き立てます。",
+    "img": "images/coord-bulk-fuwamoko-short-coat-winter-20261209.png",
+    "catalog": "images/catalog-bulk-fuwamoko-short-coat-winter-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-fuwamoko-short-coat-winter-20261209-closed.png",
+      "open": "images/coord-bulk-fuwamoko-short-coat-winter-20261209-open.png",
+      "none": "images/coord-bulk-fuwamoko-short-coat-winter-20261209-none.png"
+    },
+    "itemIds": [
+      472,
+      473,
+      474,
+      475,
+      476,
+      477
+    ]
   }
 ]
