@@ -1332,5 +1332,28 @@
       450,
       451
     ]
+  },
+  {
+    "id": "bulk-mokomoko-boa-20261209",
+    "gender": "women",
+    "name": "もこもこボアコーデ",
+    "season": "冬",
+    "description": "もこもこのキャメルボアブルゾンに黒のリブニットワンピースを合わせた、冬のカジュアルコーデ。レオパード柄ミニバッグとダークブラウンのニーハイブーツで辛口に引き締め、ゴールドアクセサリーとシルバーヘアピンで華やかさを添えました。",
+    "img": "images/coord-bulk-mokomoko-boa-20261209.png",
+    "catalog": "images/catalog-bulk-mokomoko-boa-20261209.jpg",
+    "views": {
+      "closed": "images/coord-bulk-mokomoko-boa-20261209-closed.png",
+      "open": "images/coord-bulk-mokomoko-boa-20261209-open.png",
+      "none": "images/coord-bulk-mokomoko-boa-20261209-none.png"
+    },
+    "itemIds": [
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458
+    ]
   }
 ]
