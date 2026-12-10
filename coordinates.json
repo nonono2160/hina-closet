@@ -1747,5 +1747,26 @@
       569,
       570
     ]
+  },
+  {
+    "id": "bulk-denim-jacket-casual-20261210",
+    "gender": "women",
+    "name": "デニムジャケットカジュアルコーデ",
+    "season": "春",
+    "description": "ライトブルーのデニムジャケットを主役に、ストライプシャツとプリーツスカートで抜け感と甘さを楽しむ春のカジュアルスタイル。",
+    "img": "images/coord-bulk-denim-jacket-casual-20261210.png",
+    "catalog": "images/catalog-bulk-denim-jacket-casual-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-denim-jacket-casual-20261210-closed.png",
+      "open": "images/coord-bulk-denim-jacket-casual-20261210-open.png",
+      "none": "images/coord-bulk-denim-jacket-casual-20261210-none.png"
+    },
+    "itemIds": [
+      571,
+      572,
+      573,
+      574,
+      575
+    ]
   }
 ]
