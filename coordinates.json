@@ -1899,5 +1899,27 @@
       611,
       612
     ]
+  },
+  {
+    "id": "bulk-euro-work-style-20261210",
+    "gender": "women",
+    "name": "ユーロワークスタイル",
+    "season": "秋",
+    "description": "色褪せたユーロワークジャケットに、チェック柄ウールスカートを合わせたフレンチ古着ワークスタイル。",
+    "img": "images/coord-bulk-euro-work-style-20261210.png",
+    "catalog": "images/catalog-bulk-euro-work-style-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-euro-work-style-20261210-closed.png",
+      "open": "images/coord-bulk-euro-work-style-20261210-open.png",
+      "none": "images/coord-bulk-euro-work-style-20261210-none.png"
+    },
+    "itemIds": [
+      613,
+      614,
+      615,
+      616,
+      617,
+      618
+    ]
   }
 ]
