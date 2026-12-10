@@ -1921,5 +1921,25 @@
       617,
       618
     ]
+  },
+  {
+    "id": "bulk-oversize-knit-20261210",
+    "gender": "women",
+    "name": "オーバーサイズニット",
+    "season": "秋",
+    "description": "ざっくりとした古着アランニットにデニムシャツを重ね、深緑のコーデュロイスカートを合わせたぬくもり感溢れる秋の古着コーデ。",
+    "img": "images/coord-bulk-oversize-knit-20261210.png",
+    "catalog": "images/catalog-bulk-oversize-knit-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-oversize-knit-20261210-closed.png"
+    },
+    "itemIds": [
+      619,
+      620,
+      621,
+      622,
+      623,
+      624
+    ]
   }
 ]
