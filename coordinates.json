@@ -1985,5 +1985,27 @@
       635,
       636
     ]
+  },
+  {
+    "id": "bulk-amekaji-boyish-20261210",
+    "gender": "women",
+    "name": "アメカジボーイッシュ",
+    "season": "秋",
+    "description": "ヴィンテージ風スタジアムジャンパーとカレッジスウェットに、コーデュロイロングスカートを合わせたアメカジ古着スタイル。ローファーと斜め掛けバッグでボーイッシュにまとめました。",
+    "img": "images/coord-bulk-amekaji-boyish-20261210.png",
+    "catalog": "images/catalog-bulk-amekaji-boyish-20261210.jpg",
+    "views": {
+      "none": "images/coord-bulk-amekaji-boyish-20261210-none.png",
+      "open": "images/coord-bulk-amekaji-boyish-20261210-open.png",
+      "closed": "images/coord-bulk-amekaji-boyish-20261210-closed.png"
+    },
+    "itemIds": [
+      637,
+      638,
+      639,
+      640,
+      641,
+      642
+    ]
   }
 ]
