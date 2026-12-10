@@ -1877,5 +1877,27 @@
       605,
       606
     ]
+  },
+  {
+    "id": "bulk-vintage-retro-20261210",
+    "gender": "women",
+    "name": "ヴィンテージレトロ",
+    "season": "秋",
+    "description": "古着のハンティングジャケットにレトロ柄ニットを合わせた、味わい深いヴィンテージ古着コーデ。デニムマキシスカートとレザーシューズでカジュアルに引き締め、サッチェルバッグは右肩掛けでナチュラルにまとめました。",
+    "img": "images/coord-bulk-vintage-retro-20261210.png",
+    "catalog": "images/catalog-bulk-vintage-retro-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-vintage-retro-20261210-closed.png",
+      "open": "images/coord-bulk-vintage-retro-20261210-open.png",
+      "none": "images/coord-bulk-vintage-retro-20261210-none.png"
+    },
+    "itemIds": [
+      607,
+      608,
+      609,
+      610,
+      611,
+      612
+    ]
   }
 ]
