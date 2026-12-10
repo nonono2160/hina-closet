@@ -1790,5 +1790,27 @@
       580,
       581
     ]
+  },
+  {
+    "id": "bulk-oil-jacket-20261210",
+    "gender": "women",
+    "name": "オイルジャケット",
+    "season": "秋",
+    "description": "風合い豊かなヴィンテージオイルジャケットに、タータンチェック柄ウールスカートを合わせたブリティッシュ古着スタイル。",
+    "img": "images/coord-bulk-oil-jacket-20261210.png",
+    "catalog": "images/catalog-bulk-oil-jacket-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-oil-jacket-20261210-closed.png",
+      "open": "images/coord-bulk-oil-jacket-20261210-open.png",
+      "none": "images/coord-bulk-oil-jacket-20261210-none.png"
+    },
+    "itemIds": [
+      582,
+      583,
+      584,
+      585,
+      586,
+      587
+    ]
   }
 ]
