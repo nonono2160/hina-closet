@@ -1662,5 +1662,27 @@
       546,
       547
     ]
+  },
+  {
+    "id": "bulk-milktea-tweed-20261210",
+    "gender": "women",
+    "name": "ミルクティーツイードコーデ",
+    "season": "冬",
+    "description": "上品なベージュツイードにサテンスカートを合わせた、大人フェミニンなミルクティートーンの冬スタイル。アイボリーのリブニットとショートブーツで明るくまとめ、ライトブラウンのショルダーバッグを左肩掛けでこなれ感を添えました。",
+    "img": "images/coord-bulk-milktea-tweed-20261210.png",
+    "catalog": "images/catalog-bulk-milktea-tweed-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-milktea-tweed-20261210-closed.png",
+      "open": "images/coord-bulk-milktea-tweed-20261210-open.png",
+      "none": "images/coord-bulk-milktea-tweed-20261210-none.png"
+    },
+    "itemIds": [
+      548,
+      549,
+      550,
+      551,
+      552,
+      553
+    ]
   }
 ]
