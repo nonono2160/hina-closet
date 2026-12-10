@@ -1639,5 +1639,28 @@
       539,
       540
     ]
+  },
+  {
+    "id": "bulk-wine-red-otona-feminine-20261210",
+    "gender": "women",
+    "name": "ワインレッド大人フェミニン",
+    "season": "冬",
+    "description": "深みのあるワインレッドのロングコートを主役に、フリルとプリーツで上品に仕上げた冬の大人フェミニンスタイル。",
+    "img": "images/coord-bulk-wine-red-otona-feminine-20261210.png",
+    "catalog": "images/catalog-bulk-wine-red-otona-feminine-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-wine-red-otona-feminine-20261210-closed.png",
+      "open": "images/coord-bulk-wine-red-otona-feminine-20261210-open.png",
+      "none": "images/coord-bulk-wine-red-otona-feminine-20261210-none.png"
+    },
+    "itemIds": [
+      541,
+      542,
+      543,
+      544,
+      545,
+      546,
+      547
+    ]
   }
 ]
