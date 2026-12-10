@@ -1941,5 +1941,27 @@
       623,
       624
     ]
+  },
+  {
+    "id": "bulk-tyrolean-folklore-20261210",
+    "gender": "women",
+    "name": "チロリアンフォークロア",
+    "season": "秋",
+    "description": "刺繍入りのヴィンテージ風チロルカーディガンにフォークロア柄スカートを合わせた、温もりあふれる古着スタイル。",
+    "img": "images/coord-bulk-tyrolean-folklore-20261210.png",
+    "catalog": "images/catalog-bulk-tyrolean-folklore-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-tyrolean-folklore-20261210-closed.png",
+      "open": "images/coord-bulk-tyrolean-folklore-20261210-open.png",
+      "none": "images/coord-bulk-tyrolean-folklore-20261210-none.png"
+    },
+    "itemIds": [
+      625,
+      626,
+      627,
+      628,
+      629,
+      630
+    ]
   }
 ]
