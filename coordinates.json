@@ -1726,5 +1726,26 @@
       564,
       565
     ]
+  },
+  {
+    "id": "bulk-cropped-bomber-20261210",
+    "gender": "women",
+    "name": "クロップドボンバーコーデ",
+    "season": "春",
+    "description": "軽やかなクロップドボンバージャケットを主役にした、シンプルで洗練された春のカジュアルコーデ。白Tシャツとブラックのワイドパンツで縦のラインをすっきり見せ、ベージュのトートバッグで抜け感と実用性をプラスしました。バッグは右肩掛けです。",
+    "img": "images/coord-bulk-cropped-bomber-20261210.png",
+    "catalog": "images/catalog-bulk-cropped-bomber-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cropped-bomber-20261210-closed.png",
+      "open": "images/coord-bulk-cropped-bomber-20261210-open.png",
+      "none": "images/coord-bulk-cropped-bomber-20261210-none.png"
+    },
+    "itemIds": [
+      566,
+      567,
+      568,
+      569,
+      570
+    ]
   }
 ]
