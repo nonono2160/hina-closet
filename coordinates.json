@@ -1812,5 +1812,25 @@
       586,
       587
     ]
+  },
+  {
+    "id": "bulk-nordic-knit-20261210",
+    "gender": "women",
+    "name": "ノルディックニット",
+    "season": "冬",
+    "description": "伝統的な柄が愛らしいヴィンテージ風ノルディックニットに、デニムシャツの襟を覗かせてコーデュロイスカートを合わせた、冬の温もり古着スタイル。",
+    "img": "images/coord-bulk-nordic-knit-20261210.png",
+    "catalog": "images/catalog-bulk-nordic-knit-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-nordic-knit-20261210-closed.png"
+    },
+    "itemIds": [
+      588,
+      589,
+      590,
+      591,
+      592,
+      593
+    ]
   }
 ]
