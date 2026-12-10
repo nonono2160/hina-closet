@@ -1593,5 +1593,28 @@
       525,
       526
     ]
+  },
+  {
+    "id": "bulk-pure-ice-winter-20261210",
+    "gender": "women",
+    "name": "ピュアアイス冬コーデ",
+    "season": "冬",
+    "description": "淡いアイスブルーのベルト付きウールコートにオフホワイトのタートルニットとライトグレーのフレアスカートを合わせた、透明感あふれる冬のフェミニンコーデ。ホワイトタイツとショートブーツ、右肩に掛けるライトグレーのハンドバッグとシルバーイヤリングで淡色トーンにまとめました。",
+    "img": "images/coord-bulk-pure-ice-winter-20261210.png",
+    "catalog": "images/catalog-bulk-pure-ice-winter-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pure-ice-winter-20261210-closed.png",
+      "open": "images/coord-bulk-pure-ice-winter-20261210-open.png",
+      "none": "images/coord-bulk-pure-ice-winter-20261210-none.png"
+    },
+    "itemIds": [
+      527,
+      528,
+      529,
+      530,
+      531,
+      532,
+      533
+    ]
   }
 ]
