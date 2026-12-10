@@ -1616,5 +1616,28 @@
       532,
       533
     ]
+  },
+  {
+    "id": "bulk-snow-white-girly-20261210",
+    "gender": "women",
+    "name": "スノーホワイトガーリー",
+    "season": "冬",
+    "description": "ふわふわの白ファーボレロと淡いブルーのリボン襟ニットを合わせた、冬に映える透明感のあるフェミニンスタイル。白のフリルミニと白タイツ、白のストラップシューズで軽やかに仕上げました。バッグは左手持ちです。",
+    "img": "images/coord-bulk-snow-white-girly-20261210.png",
+    "catalog": "images/catalog-bulk-snow-white-girly-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-snow-white-girly-20261210-closed.png",
+      "open": "images/coord-bulk-snow-white-girly-20261210-open.png",
+      "none": "images/coord-bulk-snow-white-girly-20261210-none.png"
+    },
+    "itemIds": [
+      534,
+      535,
+      536,
+      537,
+      538,
+      539,
+      540
+    ]
   }
 ]
