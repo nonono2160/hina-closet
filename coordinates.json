@@ -2028,5 +2028,24 @@
       646,
       647
     ]
+  },
+  {
+    "id": "bulk-cropped-hoodie-miniskirt-20261210",
+    "gender": "women",
+    "name": "クロップドフーディーミニスカコーデ",
+    "season": "春",
+    "description": "コンパクトな丈感のホワイトフーディーとブラックミニスカートのバランスでスタイルアップを叶える、春のカジュアルコーデ。白ソックスとショートブーツ、斜め掛けバッグで動きのある仕上がりです。",
+    "img": "images/coord-bulk-cropped-hoodie-miniskirt-20261210.png",
+    "catalog": "images/catalog-bulk-cropped-hoodie-miniskirt-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cropped-hoodie-miniskirt-20261210-closed.png"
+    },
+    "itemIds": [
+      648,
+      649,
+      650,
+      651,
+      652
+    ]
   }
 ]
