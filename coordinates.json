@@ -2047,5 +2047,23 @@
       651,
       652
     ]
+  },
+  {
+    "id": "bulk-oversize-sweat-20261210",
+    "gender": "women",
+    "name": "オーバーサイズスウェットコーデ",
+    "season": "秋",
+    "description": "ゆるっとしたグレーのオーバーサイズスウェットを主役に、ブラックのスキニーパンツで全体を引き締めた秋のカジュアルスタイル。ホワイト厚底スニーカーとキルティングチェーンバッグで、程よく甘さをプラスした抜け感のあるコーデです。",
+    "img": "images/coord-bulk-oversize-sweat-20261210.png",
+    "catalog": "images/catalog-bulk-oversize-sweat-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-oversize-sweat-20261210-closed.png"
+    },
+    "itemIds": [
+      653,
+      654,
+      655,
+      656
+    ]
   }
 ]
