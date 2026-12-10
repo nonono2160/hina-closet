@@ -1684,5 +1684,28 @@
       552,
       553
     ]
+  },
+  {
+    "id": "bulk-lavender-knit-winter-20261210",
+    "gender": "women",
+    "name": "ラベンダーニット冬コーデ",
+    "season": "冬",
+    "description": "淡いラベンダーのケーブルニットに白プリーツを合わせ、ライトグレーのウールロングコートと白ロングブーツで縦長に仕上げた、大人かわいく華やかな真冬のフェミニンスタイル。クリームのベレー帽とベージュのトートバッグで上品にまとめました。",
+    "img": "images/coord-bulk-lavender-knit-winter-20261210.png",
+    "catalog": "images/catalog-bulk-lavender-knit-winter-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-knit-winter-20261210-closed.png",
+      "open": "images/coord-bulk-lavender-knit-winter-20261210-open.png",
+      "none": "images/coord-bulk-lavender-knit-winter-20261210-none.png"
+    },
+    "itemIds": [
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      560
+    ]
   }
 ]
