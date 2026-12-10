@@ -1768,5 +1768,27 @@
       574,
       575
     ]
+  },
+  {
+    "id": "bulk-military-liner-20261210",
+    "gender": "women",
+    "name": "ミリタリーライナー",
+    "season": "秋",
+    "description": "古着のキルティングライナーにカレッジスウェットを合わせた、軽快でこなれたミリタリー古着コーデ。コーデュロイロングスカートとチロリアンシューズで女性らしくまとめ、キャンバスサッチェルは右肩掛けでカジュアルに仕上げました。",
+    "img": "images/coord-bulk-military-liner-20261210.png",
+    "catalog": "images/catalog-bulk-military-liner-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-military-liner-20261210-closed.png",
+      "open": "images/coord-bulk-military-liner-20261210-open.png",
+      "none": "images/coord-bulk-military-liner-20261210-none.png"
+    },
+    "itemIds": [
+      576,
+      577,
+      578,
+      579,
+      580,
+      581
+    ]
   }
 ]
