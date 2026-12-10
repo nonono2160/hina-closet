@@ -1963,5 +1963,27 @@
       629,
       630
     ]
+  },
+  {
+    "id": "bulk-grunge-check-20261210",
+    "gender": "women",
+    "name": "グランジチェック",
+    "season": "秋",
+    "description": "オーバーサイズの古着風ネルシャツにグラフィックTシャツとデニムフレアスカートを合わせた、こなれ感のあるグランジ古着スタイル。ブラックのワークブーツとブラウンのレザーショルダーバッグで大人カジュアルにまとめました。",
+    "img": "images/coord-bulk-grunge-check-20261210.png",
+    "catalog": "images/catalog-bulk-grunge-check-20261210.jpg",
+    "views": {
+      "none": "images/coord-bulk-grunge-check-20261210-none.png",
+      "open": "images/coord-bulk-grunge-check-20261210-open.png",
+      "closed": "images/coord-bulk-grunge-check-20261210-closed.png"
+    },
+    "itemIds": [
+      631,
+      632,
+      633,
+      634,
+      635,
+      636
+    ]
   }
 ]
