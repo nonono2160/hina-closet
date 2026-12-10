@@ -1707,5 +1707,24 @@
       559,
       560
     ]
+  },
+  {
+    "id": "bulk-oversize-hoodie-20261210",
+    "gender": "women",
+    "name": "オーバーサイズフーディーコーデ",
+    "season": "春",
+    "description": "ブラックのオーバーサイズフーディーにデニムミニスカートを合わせた、ラフなのにきちんと感のある春のカジュアルコーデ。シルバーのミニショルダーバッグを斜め掛けし、白ソックスと厚底スニーカーでバランスよく仕上げました。",
+    "img": "images/coord-bulk-oversize-hoodie-20261210.png",
+    "catalog": "images/catalog-bulk-oversize-hoodie-20261210.jpg",
+    "views": {
+      "closed": "images/coord-bulk-oversize-hoodie-20261210-closed.png"
+    },
+    "itemIds": [
+      561,
+      562,
+      563,
+      564,
+      565
+    ]
   }
 ]
