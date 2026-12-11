@@ -2396,5 +2396,27 @@
       774,
       775
     ]
+  },
+  {
+    "id": "bulk-bordeaux-bell-sleeve-tiered-mini-20261211",
+    "gender": "women",
+    "name": "ボルドーベルスリーブ×ティアードミニ",
+    "season": "秋",
+    "description": "深みボルドーのベルスリーブオフショルニットに黒ティアードミニ、網タイツとアイボリーのレッグウォーマーで足元に抜け感をプラスした秋のY2Kサブカルスタイル。厚底ローファーとワンショルダーバッグ、レザーカチューシャとクロスネックレスで甘辛に仕上げます。",
+    "img": "images/coord-bulk-bordeaux-bell-sleeve-tiered-mini-20261211.png",
+    "catalog": "images/catalog-bulk-bordeaux-bell-sleeve-tiered-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-bordeaux-bell-sleeve-tiered-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      776,
+      777,
+      778,
+      779,
+      780,
+      781,
+      782,
+      783
+    ]
   }
 ]
