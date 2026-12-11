@@ -2548,5 +2548,28 @@
       826,
       827
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-10-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ10",
+    "season": "秋",
+    "description": "ピンクとブラックの甘辛ミックスで地雷系らしい世界観に。オーバーサイズジャケットと厚底ブーツでエッジを効かせ、フリルブラウスとフリルロングスカートで甘さを添えた、秋のガーリー・地雷系スタイル。バッグはモデル左肩掛けです。",
+    "img": "images/coord-bulk-pink-black-jirai-10-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-10-20261211.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-black-jirai-10-20261211-none.png",
+      "open": "images/coord-bulk-pink-black-jirai-10-20261211-open.png",
+      "closed": "images/coord-bulk-pink-black-jirai-10-20261211-closed.png"
+    },
+    "itemIds": [
+      828,
+      829,
+      830,
+      831,
+      832,
+      833,
+      834
+    ]
   }
 ]
