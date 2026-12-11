@@ -2374,5 +2374,27 @@
       768,
       769
     ]
+  },
+  {
+    "id": "bulk-fur-outer-asym-knit-denim-shorts-20261211",
+    "gender": "women",
+    "name": "ファーアウター×アシメニット×デニムショート",
+    "season": "冬",
+    "description": "ボリューム感あるファーアウターにアシメニットとデニムを合わせた、こなれ感抜群のY2Kストリート。ミニボトム×アイボリーブーツの抜け感ギャップと、揺れる長いタイがポイントです。バッグは右手に提げて持ちます。",
+    "img": "images/coord-bulk-fur-outer-asym-knit-denim-shorts-20261211.png",
+    "catalog": "images/catalog-bulk-fur-outer-asym-knit-denim-shorts-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-fur-outer-asym-knit-denim-shorts-20261211-closed.png",
+      "open": "images/coord-bulk-fur-outer-asym-knit-denim-shorts-20261211-open.png",
+      "none": "images/coord-bulk-fur-outer-asym-knit-denim-shorts-20261211-none.png"
+    },
+    "itemIds": [
+      770,
+      771,
+      772,
+      773,
+      774,
+      775
+    ]
   }
 ]
