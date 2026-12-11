@@ -3019,5 +3019,23 @@
       979,
       980
     ]
+  },
+  {
+    "id": "bulk-layered-knit-20261212",
+    "gender": "women",
+    "name": "レイヤードニットコーデ",
+    "season": "冬",
+    "description": "黒のレイヤードニットにブラウンのミニスカートを合わせ、白のレッグウォーマーと黒スニーカーで足元に抜け感を出した冬のカジュアルコーデ。クリームの襟元と裾が顔まわりを明るく見せます。バッグなしのコーデです。",
+    "img": "images/coord-bulk-layered-knit-20261212.png",
+    "catalog": "images/catalog-bulk-layered-knit-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-layered-knit-20261212-closed.png"
+    },
+    "itemIds": [
+      981,
+      982,
+      983,
+      984
+    ]
   }
 ]
