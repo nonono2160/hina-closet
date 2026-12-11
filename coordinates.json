@@ -2996,5 +2996,28 @@
       970,
       971
     ]
+  },
+  {
+    "id": "bulk-monotone-kawaii-20261212",
+    "gender": "women",
+    "name": "モノトーンかわいいコーデ",
+    "season": "秋",
+    "description": "白フリルブラウスに黒リボンタイと黒フリルミニスカートを合わせた、秋のガーリースタイル。白ソックスの黒リボンと黒厚底シューズで足元を締め、十字モチーフの白ハートバッグを右肩から斜め掛けしました。",
+    "img": "images/coord-bulk-monotone-kawaii-20261212.png",
+    "catalog": "images/catalog-bulk-monotone-kawaii-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-monotone-kawaii-20261212-closed.png"
+    },
+    "itemIds": [
+      972,
+      973,
+      974,
+      975,
+      976,
+      977,
+      978,
+      979,
+      980
+    ]
   }
 ]
