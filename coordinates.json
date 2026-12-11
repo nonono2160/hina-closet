@@ -2875,5 +2875,25 @@
       933,
       934
     ]
+  },
+  {
+    "id": "bulk-ribbon-check-miniskirt-20261212",
+    "gender": "women",
+    "name": "リボンチェックミニスカコーデ",
+    "season": "秋",
+    "description": "黒長袖ブラウスにグレーの大きなリボンブローチを合わせ、黒白チェックのプリーツミニスカートでまとめたモノトーンガーリースタイル。黒ソックスと厚底レースアップブーツで足元を引き締め、ピンクのリボンヘアクリップが差し色です。バッグは合わせていません。季節は秋、系統はガーリーです。",
+    "img": "images/coord-bulk-ribbon-check-miniskirt-20261212.png",
+    "catalog": "images/catalog-bulk-ribbon-check-miniskirt-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-ribbon-check-miniskirt-20261212-closed.png"
+    },
+    "itemIds": [
+      935,
+      936,
+      937,
+      938,
+      939,
+      940
+    ]
   }
 ]
