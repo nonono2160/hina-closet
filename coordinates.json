@@ -2914,5 +2914,25 @@
       944,
       945
     ]
+  },
+  {
+    "id": "bulk-white-ribbon-girly-20261212",
+    "gender": "women",
+    "name": "ホワイトリボンガーリーコーデ",
+    "season": "秋",
+    "description": "白ブラウス×黒ミニスカートのモノトーンに、胸元の大きな黒リボンと白ニーソックスの黒リボンをリンクさせた秋のガーリースタイル。白バッグの十字モチーフと厚底シューズで甘さの中に程よい辛さをプラスしました。バッグは両手で体の正面に持ちます。",
+    "img": "images/coord-bulk-white-ribbon-girly-20261212.png",
+    "catalog": "images/catalog-bulk-white-ribbon-girly-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-ribbon-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      946,
+      947,
+      948,
+      949,
+      950,
+      951
+    ]
   }
 ]
