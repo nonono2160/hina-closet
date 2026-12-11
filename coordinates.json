@@ -2746,5 +2746,28 @@
       890,
       891
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-18-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ18",
+    "season": "秋",
+    "description": "ピンク×ブラックのチェック柄で甘さとダークさを両立した秋の地雷系コーデ。シアー袖ブラウスに黒リボンブローチとレースチョーカー、サイドレースアップの黒ミニスカート、黒タイツとピンク厚底ブーツ、リボンハートのピンクバッグで統一しました。",
+    "img": "images/coord-bulk-pink-black-jirai-18-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-18-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-black-jirai-18-20261211-closed.png"
+    },
+    "itemIds": [
+      892,
+      893,
+      894,
+      895,
+      896,
+      897,
+      898,
+      899,
+      900
+    ]
   }
 ]
