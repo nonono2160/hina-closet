@@ -2442,5 +2442,26 @@
       790,
       791
     ]
+  },
+  {
+    "id": "bulk-sporty-offshoulder-pleats-mini-20261211",
+    "gender": "women",
+    "name": "スポーティオフショル×プリーツミニ",
+    "season": "秋",
+    "description": "スポーティな「23」オフショルニットにグレーのプリーツミニを合わせた韓国ストリート＆Y2Kスタイル。ビーニーとロングブーツでエッジを効かせ、チェーンショルダーバッグはモデル左肩掛けです。",
+    "img": "images/coord-bulk-sporty-offshoulder-pleats-mini-20261211.png",
+    "catalog": "images/catalog-bulk-sporty-offshoulder-pleats-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-sporty-offshoulder-pleats-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      792,
+      793,
+      794,
+      795,
+      796,
+      797,
+      798
+    ]
   }
 ]
