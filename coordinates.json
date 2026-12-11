@@ -2238,5 +2238,26 @@
       716,
       717
     ]
+  },
+  {
+    "id": "bulk-big-frill-collar-dress-20261211",
+    "gender": "women",
+    "name": "ビッグフリル襟ワンピース",
+    "season": "秋",
+    "description": "大きな白レースフリル襟と黒ベルベットリボンが存在感を放つ黒ワンピースの、秋のガーリースタイル。黒のニーハイソックスと厚底ストラップシューズでドーリーなシルエットを引き締め、キルティングミニバッグに白いぬいぐるみチャームを添えました。",
+    "img": "images/coord-bulk-big-frill-collar-dress-20261211.png",
+    "catalog": "images/catalog-bulk-big-frill-collar-dress-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-big-frill-collar-dress-20261211-closed.png"
+    },
+    "itemIds": [
+      718,
+      719,
+      720,
+      721,
+      722,
+      723,
+      724
+    ]
   }
 ]
