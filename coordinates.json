@@ -2590,5 +2590,29 @@
       838,
       839
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-8-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ8",
+    "season": "秋",
+    "description": "ピンク×ブラックの甘辛バランスで地雷系らしい甘さの中に強さをプラス。シアーキャミソールの上にレースブラウスを重ね、リボンブローチで首元をアクセントに。レース＆リボン付きカーディガンは開けても閉じても着られ、ティアードロングスカートと厚底ブーツで縦のシルエットをすっきり見せます。ハートバッグはモデル右肩斜め掛けです。",
+    "img": "images/coord-bulk-pink-black-jirai-8-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-8-20261211.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-black-jirai-8-20261211-none.png",
+      "open": "images/coord-bulk-pink-black-jirai-8-20261211-open.png",
+      "closed": "images/coord-bulk-pink-black-jirai-8-20261211-closed.png"
+    },
+    "itemIds": [
+      840,
+      841,
+      842,
+      843,
+      844,
+      845,
+      846,
+      847
+    ]
   }
 ]
