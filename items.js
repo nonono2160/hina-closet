@@ -25669,5 +25669,308 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 760,
+    "img": "images/760.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:cropped-turtle-bolero",
+    "gender": "women",
+    "name": "ブラックのクロップドタートルボレロ",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 35,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "タートルネックと長袖、胸元の細いカットアウトが特徴のクロップドボレロニット。キャミソールと重ねて着用します。想定素材：アクリル・ナイロン混リブニット。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "肩幅": 38,
+      "着丈": 28,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 36.1,
+        "着丈": 26.6,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 38,
+        "着丈": 28,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 39.9,
+        "着丈": 29.4,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 41.8,
+        "着丈": 30.8,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 761,
+    "img": "images/761.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:rib-camisole",
+    "gender": "women",
+    "name": "ブラックの袖なしリブキャミソール",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "袖なし・ノースリーブの細ストラップリブキャミソール。ボレロのカットアウトから見せて着用します。想定素材：綿・ポリウレタン混リブ。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "肩幅": 30,
+      "着丈": 35
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 28.5,
+        "着丈": 33.2
+      },
+      "M": {
+        "肩幅": 30,
+        "着丈": 35
+      },
+      "L": {
+        "肩幅": 31.5,
+        "着丈": 36.8
+      },
+      "LL": {
+        "肩幅": 33,
+        "着丈": 38.5
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 762,
+    "img": "images/762.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:denim-short-pants",
+    "gender": "women",
+    "name": "ブラックのデニムショートパンツ",
+    "cat": "パンツ",
+    "sub": "ショート",
+    "position": "腰",
+    "layer": 25,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ウォッシュ加工と裾のほつれ、ダメージ風の擦れ表現を施したデニムショートパンツ。ベルトは別商品です。想定素材：綿デニム。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "ウエスト": 68,
+      "股下": 7,
+      "総丈": 32
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 64.6,
+        "股下": 6.6,
+        "総丈": 30.4
+      },
+      "M": {
+        "ウエスト": 68,
+        "股下": 7,
+        "総丈": 32
+      },
+      "L": {
+        "ウエスト": 71.4,
+        "股下": 7.4,
+        "総丈": 33.6
+      },
+      "LL": {
+        "ウエスト": 74.8,
+        "股下": 7.7,
+        "総丈": 35.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 763,
+    "img": "images/763.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:studs-belt",
+    "gender": "women",
+    "name": "ブラックのスタッズベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "腰",
+    "layer": 45,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "2列のシルバーアイレットとスクエアバックルが効いた太ベルト。ショートパンツとは別商品として登録します。想定素材：合成皮革、合金。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 4,
+      "全長": 95
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 764,
+    "img": "images/764.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:buckle-long-boots",
+    "gender": "women",
+    "name": "ダークボルドーのバックルロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ダークボルドー",
+    "season": "秋",
+    "description": "多重バックルストラップと厚底ラグソールが主役の膝下丈ロングブーツ。ヒール高5cm。想定素材：合成皮革、合成底。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22,
+        "ヒール高": 5
+      },
+      "22.5": {
+        "靴サイズ": 22.5,
+        "ヒール高": 5
+      },
+      "23.0": {
+        "靴サイズ": 23,
+        "ヒール高": 5
+      },
+      "23.5": {
+        "靴サイズ": 23.5,
+        "ヒール高": 5
+      },
+      "24.0": {
+        "靴サイズ": 24,
+        "ヒール高": 5
+      },
+      "24.5": {
+        "靴サイズ": 24.5,
+        "ヒール高": 5
+      },
+      "25.0": {
+        "靴サイズ": 25,
+        "ヒール高": 5
+      },
+      "25.5": {
+        "靴サイズ": 25.5,
+        "ヒール高": 5
+      },
+      "26.0": {
+        "靴サイズ": 26,
+        "ヒール高": 5
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 765,
+    "img": "images/765.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:rib-knit-beanie",
+    "gender": "women",
+    "name": "ダークレッドのリブニットビーニー",
+    "cat": "帽子",
+    "sub": "ハット",
+    "position": "頭",
+    "layer": 80,
+    "color": "ダークレッド",
+    "season": "秋",
+    "description": "折り返しカフスのリブニットビーニー。タグやロゴはありません。サングラスを上に乗せて着用します。想定素材：アクリルニット。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 20
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 766,
+    "img": "images/766.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:studs-shoulder-bag",
+    "gender": "women",
+    "name": "ブラックのスタッズショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "左肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "スタッズとフロントバックルが効いた小型ショルダーバッグ。モデル左肩に掛けて着用します。ロゴはありません。想定素材：合成皮革、合金。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 19,
+      "高さ": 13,
+      "マチ": 6,
+      "持ち手の長さ": 55
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 767,
+    "img": "images/767.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:cross-chain-necklace",
+    "gender": "women",
+    "name": "シルバーのクロスチェーンネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首",
+    "layer": 85,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "小さいクロスと大きいクロスを重ねた2連チェーンネックレス。想定素材：合金。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "全長": 45
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 768,
+    "img": "images/768.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:leg-harness-belt",
+    "gender": "women",
+    "name": "ブラックのレッグハーネスベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "脚",
+    "layer": 50,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "シルバーリングと縦ストラップ付きの太もも用ハーネスベルト。モデル左脚に着用します。想定素材：合成皮革、合金。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 2,
+      "全長": 48
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 769,
+    "img": "images/769.png",
+    "bulkKey": "cropped-bolero-studs-shorts-boots-20261211:oval-sunglasses",
+    "gender": "women",
+    "name": "ブラックのオーバルサングラス",
+    "cat": "メガネ",
+    "sub": "サングラス",
+    "position": "頭",
+    "layer": 90,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "オーバルレンズのブラックサングラス。ビーニーの上に乗せて着用します。ロゴはありません。想定素材：樹脂。寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 14,
+      "高さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

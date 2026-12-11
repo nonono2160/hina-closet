@@ -2350,5 +2350,29 @@
       758,
       759
     ]
+  },
+  {
+    "id": "bulk-cropped-bolero-studs-shorts-boots-20261211",
+    "gender": "women",
+    "name": "クロップドボレロ×スタッズショート×ロングブーツ",
+    "season": "秋",
+    "description": "黒のクロップドボレロとショートボトムに、ボルドーの多重バックルブーツを効かせたY2Kパンクストリート。バッグは左肩、サングラスはビーニー上に着用します。",
+    "img": "images/coord-bulk-cropped-bolero-studs-shorts-boots-20261211.png",
+    "catalog": "images/catalog-bulk-cropped-bolero-studs-shorts-boots-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cropped-bolero-studs-shorts-boots-20261211-closed.png"
+    },
+    "itemIds": [
+      760,
+      761,
+      762,
+      763,
+      764,
+      765,
+      766,
+      767,
+      768,
+      769
+    ]
   }
 ]
