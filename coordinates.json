@@ -2934,5 +2934,24 @@
       950,
       951
     ]
+  },
+  {
+    "id": "bulk-black-check-girly-20261212",
+    "gender": "women",
+    "name": "ブラックチェックガーリーコーデ",
+    "season": "秋",
+    "description": "胸元カットアウトの黒リブニットに黒チェックのミニスカートを合わせた秋のガーリーコーデ。黒ソックスと厚底ローファーで足元を引き締め、キルティングチェーンショルダーはモデル本人の左肩掛け。系統：ガーリー。",
+    "img": "images/coord-bulk-black-check-girly-20261212.png",
+    "catalog": "images/catalog-bulk-black-check-girly-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-check-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      952,
+      953,
+      954,
+      955,
+      956
+    ]
   }
 ]
