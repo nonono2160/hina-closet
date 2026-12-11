@@ -2281,5 +2281,27 @@
       731,
       732
     ]
+  },
+  {
+    "id": "bulk-ribbon-blouse-highwaist-frill-mini-20261211",
+    "gender": "women",
+    "name": "リボンブラウス×ハイウエストフリルミニ",
+    "season": "春",
+    "description": "大きな黒リボンブローチを付けた白フリルブラウスに、ベルト装飾の黒フリルミニを合わせた春のガーリースタイル。白レースソックスと黒厚底シューズ、黒ファーミニバッグで甘辛に仕上げました。",
+    "img": "images/coord-bulk-ribbon-blouse-highwaist-frill-mini-20261211.png",
+    "catalog": "images/catalog-bulk-ribbon-blouse-highwaist-frill-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-ribbon-blouse-highwaist-frill-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      733,
+      734,
+      735,
+      736,
+      737,
+      738,
+      739,
+      740
+    ]
   }
 ]
