@@ -2108,5 +2108,26 @@
       670,
       671
     ]
+  },
+  {
+    "id": "bulk-offshoulder-check-long-dress-20261211",
+    "gender": "women",
+    "name": "オフショルブラウス×チェックロングワンピ",
+    "season": "秋",
+    "description": "オフショルニットにクラシカルなチェックキャミワンピを重ねた、大人ガーリーなロングシルエット。縦長ラインに厚底パンプスを合わせ、キルティングバッグは右肩掛けで上品に。",
+    "img": "images/coord-bulk-offshoulder-check-long-dress-20261211.png",
+    "catalog": "images/catalog-bulk-offshoulder-check-long-dress-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-offshoulder-check-long-dress-20261211-closed.png"
+    },
+    "itemIds": [
+      672,
+      673,
+      674,
+      675,
+      676,
+      677,
+      678
+    ]
   }
 ]
