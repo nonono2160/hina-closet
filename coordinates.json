@@ -2303,5 +2303,26 @@
       739,
       740
     ]
+  },
+  {
+    "id": "bulk-black-frill-sailor-dress-20261211",
+    "gender": "women",
+    "name": "黒フリルセーラーワンピース",
+    "season": "春",
+    "description": "大きな白レース襟と胸元リボンが映える黒のフリルセーラーワンピースに、白レースソックスと厚底ストラップシューズを合わせた春のガーリースタイル。キルティングミニバッグに白くまぬいぐるみチャームを添え、リボンツインテールで完成させます。",
+    "img": "images/coord-bulk-black-frill-sailor-dress-20261211.png",
+    "catalog": "images/catalog-bulk-black-frill-sailor-dress-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-frill-sailor-dress-20261211-closed.png"
+    },
+    "itemIds": [
+      741,
+      742,
+      743,
+      744,
+      745,
+      746,
+      747
+    ]
   }
 ]
