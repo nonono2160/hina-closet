@@ -2656,5 +2656,29 @@
       860,
       861
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-4-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ4",
+    "season": "秋",
+    "description": "淡ピンクのフリルブラウスとレッグウォーマーの甘さに、黒ロングカーディガン、ベルト付きプリーツミニ、厚底ブーツとチェーン小物の辛さを重ねた甘辛MIXの地雷系コーデ。バッグはモデル右肩掛けです。",
+    "img": "images/coord-bulk-pink-black-jirai-4-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-4-20261211.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-black-jirai-4-20261211-none.png",
+      "open": "images/coord-bulk-pink-black-jirai-4-20261211-open.png",
+      "closed": "images/coord-bulk-pink-black-jirai-4-20261211-closed.png"
+    },
+    "itemIds": [
+      862,
+      863,
+      864,
+      865,
+      866,
+      867,
+      868,
+      869
+    ]
   }
 ]
