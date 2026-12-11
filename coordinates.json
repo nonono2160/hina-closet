@@ -2792,5 +2792,26 @@
       906,
       907
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-16-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ16",
+    "season": "秋",
+    "description": "ピンクと黒の甘辛バランスで地雷系らしいコーデに。ピンクレース襟のブラックブラウスに大きなピンクリボンタイを合わせ、レース裾のロングスカートで上品に。黒タイツとピンクのレースアップブーツで足元まで統一感を出し、リボン＆ハートのバッグはモデル左肩掛け、黒レースのヘアリボンで甘さを重ねた大人っぽい仕上がりです。",
+    "img": "images/coord-bulk-pink-black-jirai-16-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-16-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-black-jirai-16-20261211-closed.png"
+    },
+    "itemIds": [
+      908,
+      909,
+      910,
+      911,
+      912,
+      913,
+      914
+    ]
   }
 ]
