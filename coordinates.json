@@ -2065,5 +2065,27 @@
       655,
       656
     ]
+  },
+  {
+    "id": "bulk-monotone-check-frill-tiered-mini-20261211",
+    "gender": "women",
+    "name": "モノトーンチェック×フリルティアードミニ",
+    "season": "秋",
+    "description": "甘いモノトーンチェックのフリルブラウスに黒のティアードミニを合わせた、秋のガーリースタイル。黒のニーハイソックスと厚底ストラップシューズで脚長効果を狙い、キルティングバッグに白いぬいぐるみチャームを添えました。",
+    "img": "images/coord-bulk-monotone-check-frill-tiered-mini-20261211.png",
+    "catalog": "images/catalog-bulk-monotone-check-frill-tiered-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-monotone-check-frill-tiered-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      657,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664
+    ]
   }
 ]
