@@ -2701,5 +2701,29 @@
       875,
       876
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-20-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ20",
+    "season": "冬",
+    "description": "ピンクの甘さと黒のダークさをバランスよくミックスした冬のガーリー・地雷系スタイル。シンプルな黒ロングコートで縦ラインをすっきり見せてスタイルアップし、フリルブラウスやリボン・レースで地雷系らしい世界観をプラス。バッグはモデル左肩掛けです。",
+    "img": "images/coord-bulk-pink-black-jirai-20-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-20-20261211.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-black-jirai-20-20261211-none.png",
+      "open": "images/coord-bulk-pink-black-jirai-20-20261211-open.png",
+      "closed": "images/coord-bulk-pink-black-jirai-20-20261211-closed.png"
+    },
+    "itemIds": [
+      877,
+      878,
+      879,
+      880,
+      881,
+      882,
+      883,
+      884
+    ]
   }
 ]
