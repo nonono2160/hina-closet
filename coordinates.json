@@ -2216,5 +2216,27 @@
       708,
       709
     ]
+  },
+  {
+    "id": "bulk-sheer-frill-cape-blouse-mini-20261211",
+    "gender": "women",
+    "name": "シアーフリルケープ付ブラウス×フリルミニ",
+    "season": "秋",
+    "description": "シアーな白フリルケープが可憐に揺れる黒ブラウスに、ベルト装飾の黒フリルミニを合わせた秋のガーリースタイル。黒のニーハイソックスと厚底ストラップシューズ、ファーヘアクリップと白いぬいぐるみチャームでモノトーンに甘さを添えました。",
+    "img": "images/coord-bulk-sheer-frill-cape-blouse-mini-20261211.png",
+    "catalog": "images/catalog-bulk-sheer-frill-cape-blouse-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-sheer-frill-cape-blouse-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      710,
+      711,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717
+    ]
   }
 ]
