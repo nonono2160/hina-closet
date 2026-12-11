@@ -2194,5 +2194,27 @@
       700,
       701
     ]
+  },
+  {
+    "id": "bulk-jirai-subcul-zip-hoodie-dress-20261211",
+    "gender": "women",
+    "name": "地雷系サブカルジップパーカーワンピ",
+    "season": "秋",
+    "description": "レースアップとチェーンが映えるオーバーサイズのジップパーカーワンピを1枚で着る、秋のガーリーな地雷系サブカルスタイル。黒のニーハイソックスと厚底シューズでルーズさと美脚バランスを両立し、チェーンミニショルダーを斜め掛けしました。",
+    "img": "images/coord-bulk-jirai-subcul-zip-hoodie-dress-20261211.png",
+    "catalog": "images/catalog-bulk-jirai-subcul-zip-hoodie-dress-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-jirai-subcul-zip-hoodie-dress-20261211-closed.png"
+    },
+    "itemIds": [
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709
+    ]
   }
 ]
