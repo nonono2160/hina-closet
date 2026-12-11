@@ -3062,5 +3062,29 @@
       992,
       993
     ]
+  },
+  {
+    "id": "bulk-midwinter-brown-pink-girly-20261212",
+    "gender": "women",
+    "name": "真冬ブラウン×ピンクガーリーコーデ",
+    "season": "冬",
+    "description": "ライトブラウンのウールロングコートにピンクブラウスとリボンタイ、ダスティピンクのプリーツミニを合わせ、ブラウン厚手タイツと厚底ブーツで温かく仕上げた真冬のガーリーコーデ。キルティングバッグはモデル右肩斜め掛け、リボンチャームはバッグ本体に装着。系統：ガーリー。モデル基準160cm・靴23.5cm。参考画像の商品リスト表記とメイン写真が食い違う箇所はメイン写真の実物を優先し、ベレー帽・レッグウォーマー・ハート型バッグ等メイン写真にないものは登録していません。髪のリボンはスタイリングです。",
+    "img": "images/coord-bulk-midwinter-brown-pink-girly-20261212.png",
+    "catalog": "images/catalog-bulk-midwinter-brown-pink-girly-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-midwinter-brown-pink-girly-20261212-none.png",
+      "open": "images/coord-bulk-midwinter-brown-pink-girly-20261212-open.png",
+      "closed": "images/coord-bulk-midwinter-brown-pink-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      994,
+      995,
+      996,
+      997,
+      998,
+      999,
+      1000,
+      1001
+    ]
   }
 ]
