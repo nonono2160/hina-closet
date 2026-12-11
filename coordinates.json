@@ -2259,5 +2259,27 @@
       723,
       724
     ]
+  },
+  {
+    "id": "bulk-frill-long-blouse-tiered-mini-20261211",
+    "gender": "women",
+    "name": "フリル長袖ブラウス×ティアードミニ",
+    "season": "秋",
+    "description": "繊細なレースフリルの長袖ブラウスに黒のティアードフリルミニを合わせた、秋のガーリースタイル。白のニーハイソックスと黒の厚底ストラップシューズで対比を効かせ、キルティングバッグに白いぬいぐるみチャームを添えました。",
+    "img": "images/coord-bulk-frill-long-blouse-tiered-mini-20261211.png",
+    "catalog": "images/catalog-bulk-frill-long-blouse-tiered-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-frill-long-blouse-tiered-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      725,
+      726,
+      727,
+      728,
+      729,
+      730,
+      731,
+      732
+    ]
   }
 ]
