@@ -3037,5 +3037,30 @@
       983,
       984
     ]
+  },
+  {
+    "id": "bulk-winter-blue-puffer-20261212",
+    "gender": "women",
+    "name": "真冬ブルーパファーガーリーコーデ",
+    "season": "冬",
+    "description": "ダスティブルーのフード付きパファーダウンにアイボリーケーブルニットとツイードリボンタイ、デニムミニスカートを合わせた真冬のガーリーコーデ。グレージュリブタイツと白レッグウォーマー、白厚底ブーツで防寒し、白ハートバッグは右肩から斜め掛けです。",
+    "img": "images/coord-bulk-winter-blue-puffer-20261212.png",
+    "catalog": "images/catalog-bulk-winter-blue-puffer-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-blue-puffer-20261212-closed.png",
+      "open": "images/coord-bulk-winter-blue-puffer-20261212-open.png",
+      "none": "images/coord-bulk-winter-blue-puffer-20261212-none.png"
+    },
+    "itemIds": [
+      985,
+      986,
+      987,
+      988,
+      989,
+      990,
+      991,
+      992,
+      993
+    ]
   }
 ]
