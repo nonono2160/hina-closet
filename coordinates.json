@@ -2418,5 +2418,29 @@
       782,
       783
     ]
+  },
+  {
+    "id": "bulk-leather-blouson-pleats-mini-20261211",
+    "gender": "women",
+    "name": "レザーブルゾン×プリーツミニ",
+    "season": "秋",
+    "description": "辛口なクロップドレザーブルゾンに白T×黒プリーツミニを合わせた、エッジの効いた韓国ガールズストリート。シルバーのクロスネックレスとスタッズバッグ、厚底×ハイソックスで重めに仕上げました。バッグはモデル右手持ちです。",
+    "img": "images/coord-bulk-leather-blouson-pleats-mini-20261211.png",
+    "catalog": "images/catalog-bulk-leather-blouson-pleats-mini-20261211.jpg",
+    "views": {
+      "none": "images/coord-bulk-leather-blouson-pleats-mini-20261211-none.png",
+      "open": "images/coord-bulk-leather-blouson-pleats-mini-20261211-open.png",
+      "closed": "images/coord-bulk-leather-blouson-pleats-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      784,
+      785,
+      786,
+      787,
+      788,
+      789,
+      790,
+      791
+    ]
   }
 ]
