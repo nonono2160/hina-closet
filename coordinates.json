@@ -2173,5 +2173,26 @@
       693,
       694
     ]
+  },
+  {
+    "id": "bulk-lace-collar-check-docking-mini-dress-20261211",
+    "gender": "women",
+    "name": "レースカラー×チェックドッキングミニワンピ",
+    "season": "秋",
+    "description": "大きなレース襟とベロアリボン、チェック柄ティアードスカートをドッキングしたミニワンピースに、ニーハイソックスと厚底ストラップシューズを合わせた秋のガーリーコーデ。キルティングミニバッグは右肩斜め掛けで、ホワイトのぬいぐるみチャームがアクセントです。",
+    "img": "images/coord-bulk-lace-collar-check-docking-mini-dress-20261211.png",
+    "catalog": "images/catalog-bulk-lace-collar-check-docking-mini-dress-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lace-collar-check-docking-mini-dress-20261211-closed.png"
+    },
+    "itemIds": [
+      695,
+      696,
+      697,
+      698,
+      699,
+      700,
+      701
+    ]
   }
 ]
