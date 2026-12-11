@@ -2571,5 +2571,24 @@
       833,
       834
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-9-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ9",
+    "season": "秋",
+    "description": "ピンクのハートやリボンを散りばめた、甘くもダークな地雷系コーデ。オーバーサイズトップスでゆるっと可愛く、プリーツミニスカートと厚底ブーツでスタイルアップ。白レッグウォーマーとチェーンバッグの斜め掛けで、甘さと病みかわいいさのバランスを意識した秋のガーリースタイルです。",
+    "img": "images/coord-bulk-pink-black-jirai-9-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-9-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-black-jirai-9-20261211-closed.png"
+    },
+    "itemIds": [
+      835,
+      836,
+      837,
+      838,
+      839
+    ]
   }
 ]
