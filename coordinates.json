@@ -3086,5 +3086,28 @@
       1000,
       1001
     ]
+  },
+  {
+    "id": "bulk-winter-check-short-coat-girly-20261212",
+    "gender": "women",
+    "name": "真冬チェックショートコートガーリーコーデ",
+    "season": "冬",
+    "description": "黒白チェックのショートコートに白ブラウスと大きなリボンタイ、黒プリーツミニスカートを合わせた真冬のガーリーコーデ。黒タイツと厚底ブーツで防寒し、チェック柄ハンドバッグはモデルが両手で持つ着こなし。系統：ガーリー。",
+    "img": "images/coord-bulk-winter-check-short-coat-girly-20261212.png",
+    "catalog": "images/catalog-bulk-winter-check-short-coat-girly-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-winter-check-short-coat-girly-20261212-closed.png",
+      "open": "images/coord-bulk-winter-check-short-coat-girly-20261212-open.png",
+      "none": "images/coord-bulk-winter-check-short-coat-girly-20261212-none.png"
+    },
+    "itemIds": [
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008
+    ]
   }
 ]
