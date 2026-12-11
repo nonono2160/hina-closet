@@ -2854,5 +2854,26 @@
       926,
       927
     ]
+  },
+  {
+    "id": "bulk-cream-knit-girly-20261212",
+    "gender": "women",
+    "name": "クリームニットガーリーコーデ",
+    "season": "冬",
+    "description": "クリームのチャンキーニットに黒リボンブローチと黒プリーツミニを合わせ、黒ソックス×厚底ブーツで締めた冬のガーリーコーデ。キルティングバッグはモデル左肩掛け、ぬいぐるみチャームはバッグ本体に装着。系統：ガーリー。",
+    "img": "images/coord-bulk-cream-knit-girly-20261212.png",
+    "catalog": "images/catalog-bulk-cream-knit-girly-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cream-knit-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      928,
+      929,
+      930,
+      931,
+      932,
+      933,
+      934
+    ]
   }
 ]
