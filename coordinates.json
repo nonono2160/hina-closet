@@ -2463,5 +2463,25 @@
       797,
       798
     ]
+  },
+  {
+    "id": "bulk-snow-princess-idol-costume-20261211",
+    "gender": "women",
+    "name": "純白スノープリンセス・アイドル衣装",
+    "season": "冬",
+    "description": "きらめく雪の結晶と純白のフリルをまとう、冬のアイドル衣装コーデ。オフショルダーの純白トップスと2段チュールミニスカートに、フェザー付き白ブーツ、ティアラ風リボンヘッドドレス、フリルリストバンド、スノーフレークイヤリングを合わせ、お姫様のような透明感を演出します。バッグは合わせず、両手は空けて踊れるステージ仕様です。",
+    "img": "images/coord-bulk-snow-princess-idol-costume-20261211.png",
+    "catalog": "images/catalog-bulk-snow-princess-idol-costume-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-snow-princess-idol-costume-20261211-closed.png"
+    },
+    "itemIds": [
+      799,
+      800,
+      801,
+      802,
+      803,
+      804
+    ]
   }
 ]
