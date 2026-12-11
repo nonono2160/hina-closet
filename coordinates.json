@@ -2895,5 +2895,24 @@
       939,
       940
     ]
+  },
+  {
+    "id": "bulk-check-overall-20261212",
+    "gender": "women",
+    "name": "チェックオーバーオールコーデ",
+    "season": "秋",
+    "description": "黒白チェックの袖なしオーバーオールに白ブラウスを重ね、白ルーズソックスと白スニーカー、小さな白バッグでまとめた秋の大人かわいいコーデ。",
+    "img": "images/coord-bulk-check-overall-20261212.png",
+    "catalog": "images/catalog-bulk-check-overall-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-check-overall-20261212-closed.png"
+    },
+    "itemIds": [
+      941,
+      942,
+      943,
+      944,
+      945
+    ]
   }
 ]
