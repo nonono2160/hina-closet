@@ -25319,5 +25319,355 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 748,
+    "img": "images/748.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:v-neck-knit-vest",
+    "gender": "women",
+    "name": "袖なしVネックニットベスト",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 35,
+    "color": "ブラック×ホワイト",
+    "season": "秋",
+    "description": "袖なし（ノースリーブ）のオーバーサイズVネックニットベスト。白の二重ライン入りVネックとリブ編みがポイントで、白シャツとのレイヤードに最適。想定素材：アクリル・ウール混ニット。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "肩幅": 44,
+      "着丈": 68
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 41.8,
+        "着丈": 64.6
+      },
+      "M": {
+        "肩幅": 44,
+        "着丈": 68
+      },
+      "L": {
+        "肩幅": 46.2,
+        "着丈": 71.4
+      },
+      "LL": {
+        "肩幅": 48.4,
+        "着丈": 74.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 749,
+    "img": "images/749.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:oversize-white-shirt",
+    "gender": "women",
+    "name": "オーバーサイズ白シャツ",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ホワイト",
+    "season": "秋",
+    "description": "ゆったりしたオーバーサイズの白シャツ。襟と袖、裾をベストから出して抜け感を作るレイヤード用。想定素材：綿・ポリエステル混ブロード。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "肩幅": 48,
+      "着丈": 72,
+      "袖丈": 56
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 45.6,
+        "着丈": 68.4,
+        "袖丈": 53.2
+      },
+      "M": {
+        "肩幅": 48,
+        "着丈": 72,
+        "袖丈": 56
+      },
+      "L": {
+        "肩幅": 50.4,
+        "着丈": 75.6,
+        "袖丈": 58.8
+      },
+      "LL": {
+        "肩幅": 52.8,
+        "着丈": 79.2,
+        "袖丈": 61.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 750,
+    "img": "images/750.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:pleats-mini-skirt",
+    "gender": "women",
+    "name": "プリーツミニスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 20,
+    "color": "ダークブラウン",
+    "season": "秋",
+    "description": "ダークブラウンのプリーツミニスカート。均一なプリーツでY2Kストリートにきちんと感をプラス。想定素材：ポリエステル混ツイル。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 39
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 37
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 39
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 41
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 42.9
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 751,
+    "img": "images/751.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:volume-leg-warmers",
+    "gender": "women",
+    "name": "ボリュームレッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 15,
+    "color": "アイボリー",
+    "season": "秋",
+    "description": "アイボリーのボリュームレッグウォーマー。つま先・かかとのない筒形状で、足首にくしゅっと溜めて履くタイプ（ルーズソックスとは別形状）。想定素材：アクリル混リブニット。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "総丈": 48
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 45.6
+      },
+      "M": {
+        "総丈": 48
+      },
+      "L": {
+        "総丈": 50.4
+      },
+      "LL": {
+        "総丈": 52.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 752,
+    "img": "images/752.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:platform-strap-shoes",
+    "gender": "women",
+    "name": "厚底ストラップシューズ",
+    "cat": "靴",
+    "sub": "パンプス",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "丸いつま先と甲ストラップの厚底シューズ。ヒール高6cmのプラットフォームでスタイルアップ。想定素材：合成皮革、合成底。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 6
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22,
+        "ヒール高": 6
+      },
+      "22.5": {
+        "靴サイズ": 22.5,
+        "ヒール高": 6
+      },
+      "23.0": {
+        "靴サイズ": 23,
+        "ヒール高": 6
+      },
+      "23.5": {
+        "靴サイズ": 23.5,
+        "ヒール高": 6
+      },
+      "24.0": {
+        "靴サイズ": 24,
+        "ヒール高": 6
+      },
+      "24.5": {
+        "靴サイズ": 24.5,
+        "ヒール高": 6
+      },
+      "25.0": {
+        "靴サイズ": 25,
+        "ヒール高": 6
+      },
+      "25.5": {
+        "靴サイズ": 25.5,
+        "ヒール高": 6
+      },
+      "26.0": {
+        "靴サイズ": 26,
+        "ヒール高": 6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 753,
+    "img": "images/753.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:nylon-mini-shoulder",
+    "gender": "women",
+    "name": "ナイロンミニショルダー",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "左肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "キルティング加工のナイロンミニショルダーバッグ。ロゴやエンブレムのないプレーンな前面で、モデル左肩に掛けて着用。想定素材：ナイロン。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 20,
+      "高さ": 14,
+      "マチ": 7,
+      "持ち手の長さ": 55
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 754,
+    "img": "images/754.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:clear-date-glasses",
+    "gender": "women",
+    "name": "クリア伊達メガネ",
+    "cat": "メガネ",
+    "sub": "メガネ",
+    "position": "顔",
+    "layer": 80,
+    "color": "クリア",
+    "season": "秋",
+    "description": "クリアフレームの伊達メガネ。個性派Y2Kアレンジのアクセントに。想定素材：アセテート、プラスチックレンズ。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 14,
+      "高さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 755,
+    "img": "images/755.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:knit-beanie",
+    "gender": "women",
+    "name": "ニットビーニー",
+    "cat": "帽子",
+    "sub": "ハット",
+    "position": "頭",
+    "layer": 85,
+    "color": "アイボリー",
+    "season": "秋",
+    "description": "アイボリーのリブニットビーニー。小さな星モチーフ付きでストリート感をプラス。想定素材：アクリル混ニット。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "頭周り": 56,
+      "高さ": 22
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 756,
+    "img": "images/756.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:star-can-badge-brooch",
+    "gender": "women",
+    "name": "缶バッジ・星ブローチセット",
+    "cat": "その他",
+    "sub": "ブローチ",
+    "position": "胸元",
+    "layer": 60,
+    "color": "シルバー×マルチカラー",
+    "season": "秋",
+    "description": "星ブローチと星・ハートの缶バッジのセット。ベストの胸元に付けてカスタム感を演出。想定素材：合金、ブリキ。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 5,
+      "高さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 757,
+    "img": "images/757.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:beads-necklace",
+    "gender": "women",
+    "name": "ビーズネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首",
+    "layer": 65,
+    "color": "マルチカラー",
+    "season": "秋",
+    "description": "パステルカラーのビーズネックレス。小さな星チャーム付き。想定素材：アクリルビーズ、合金。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "長さ": 40
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 758,
+    "img": "images/758.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:star-hairpin",
+    "gender": "women",
+    "name": "星ヘアピン",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "髪",
+    "layer": 86,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "シルバーの星型ヘアピン2本セット。想定素材：合金。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "長さ": 7
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 759,
+    "img": "images/759.png",
+    "bulkKey": "layered-knit-vest-pleats-mini-20261211:plush-charm",
+    "gender": "women",
+    "name": "ぬいぐるみチャーム",
+    "cat": "ファッション小物",
+    "sub": "ぬいぐるみチャーム",
+    "position": "バッグ本体",
+    "layer": 75,
+    "color": "ベージュ×パステル",
+    "season": "秋",
+    "description": "汎用デザインのくまぬいぐるみチャーム。パステルビーズストラップ付きでバッグ本体に装着。既存キャラクター風のデザインではありません。想定素材：ポリエステル、アクリルビーズ。 寸法は設計値で実測値ではありません。",
+    "sizes": {
+      "幅": 9,
+      "高さ": 14
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

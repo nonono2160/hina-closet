@@ -2324,5 +2324,31 @@
       746,
       747
     ]
+  },
+  {
+    "id": "bulk-layered-knit-vest-pleats-mini-20261211",
+    "gender": "women",
+    "name": "レイヤードニットベスト×プリーツミニ×レッグウォーマー",
+    "season": "秋",
+    "description": "オーバーサイズのニットベストと白シャツの重ね着にプリーツミニと白レッグウォーマーを合わせた、王道Y2Kストリートコーデ。伊達メガネや缶バッジ、ビーズアクセサリーで個性派にアレンジ。バッグはモデル左肩掛け。系統：ストリート/Y2K。",
+    "img": "images/coord-bulk-layered-knit-vest-pleats-mini-20261211.png",
+    "catalog": "images/catalog-bulk-layered-knit-vest-pleats-mini-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-layered-knit-vest-pleats-mini-20261211-closed.png"
+    },
+    "itemIds": [
+      748,
+      749,
+      750,
+      751,
+      752,
+      753,
+      754,
+      755,
+      756,
+      757,
+      758,
+      759
+    ]
   }
 ]
