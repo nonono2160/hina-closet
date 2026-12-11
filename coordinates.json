@@ -2976,5 +2976,25 @@
       964,
       965
     ]
+  },
+  {
+    "id": "bulk-white-legwarmer-20261212",
+    "gender": "women",
+    "name": "ホワイトレッグウォーマーコーデ",
+    "season": "秋",
+    "description": "白ブラウスに黒リボンタイと黒ミニスカートを合わせ、白レッグウォーマーとベージュ厚底シューズでカジュアルに仕上げた秋の清楚フェミニンコーデ。ベージュのチェーンバッグは右手持ちです。",
+    "img": "images/coord-bulk-white-legwarmer-20261212.png",
+    "catalog": "images/catalog-bulk-white-legwarmer-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-legwarmer-20261212-closed.png"
+    },
+    "itemIds": [
+      966,
+      967,
+      968,
+      969,
+      970,
+      971
+    ]
   }
 ]
