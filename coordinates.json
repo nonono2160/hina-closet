@@ -2953,5 +2953,28 @@
       955,
       956
     ]
+  },
+  {
+    "id": "bulk-beige-black-girly-20261212",
+    "gender": "women",
+    "name": "ベージュ×ブラックガーリーコーデ",
+    "season": "秋",
+    "description": "ベージュとブラックの甘辛ミックスが魅力の秋のガーリースタイル。ベージュ長袖ブラウスに黒のジャンパースカート風ワンピースを重ね、細ベルトと首元の黒リボンで引き締め、重厚な厚底ブーツでスタイルアップ。バッグはモデル右肩斜め掛けです。",
+    "img": "images/coord-bulk-beige-black-girly-20261212.png",
+    "catalog": "images/catalog-bulk-beige-black-girly-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-beige-black-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      957,
+      958,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965
+    ]
   }
 ]
