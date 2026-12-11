@@ -2504,5 +2504,27 @@
       810,
       811
     ]
+  },
+  {
+    "id": "bulk-sakura-pink-frill-stage-costume-20261211",
+    "gender": "women",
+    "name": "王道さくらピンク・フリルステージ衣装",
+    "season": "春",
+    "description": "きらめくさくらピンクに満開のフリルとリボンをあしらった王道アイドルのステージ衣装。胸元大リボンと銀ハートベルト、多層ティアードスカート、白のレースアップブーツに、ビッグリボンヘッドドレスとフリルリストバンド、スターイヤリングを合わせた春のアイドルスタイル。",
+    "img": "images/coord-bulk-sakura-pink-frill-stage-costume-20261211.png",
+    "catalog": "images/catalog-bulk-sakura-pink-frill-stage-costume-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-sakura-pink-frill-stage-costume-20261211-closed.png"
+    },
+    "itemIds": [
+      812,
+      813,
+      814,
+      815,
+      816,
+      817,
+      818,
+      819
+    ]
   }
 ]
