@@ -2483,5 +2483,26 @@
       803,
       804
     ]
+  },
+  {
+    "id": "bulk-lavender-fantasy-princess-idol-20261211",
+    "gender": "women",
+    "name": "ラベンダーファンタジー・プリンセスアイドル衣装",
+    "season": "春",
+    "description": "夢見るラベンダーと繊細なシルバーレースの、幻想的でロマンティックなおとぎ話のお姫様アイドル衣装（スタイル：アイドル）。グラデーションフリルのスカートと胸元の大きな取り外し可能リボン、シアー袖で妖精のような透明感とプリンセス感を演出。バッグなしのステージ衣装コーデです。",
+    "img": "images/coord-bulk-lavender-fantasy-princess-idol-20261211.png",
+    "catalog": "images/catalog-bulk-lavender-fantasy-princess-idol-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-fantasy-princess-idol-20261211-closed.png"
+    },
+    "itemIds": [
+      805,
+      806,
+      807,
+      808,
+      809,
+      810,
+      811
+    ]
   }
 ]
