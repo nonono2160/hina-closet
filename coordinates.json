@@ -2833,5 +2833,26 @@
       919,
       920
     ]
+  },
+  {
+    "id": "bulk-check-ribbon-girly-20261212",
+    "gender": "women",
+    "name": "チェックリボンガーリーコーデ",
+    "season": "秋",
+    "description": "ブラック×ホワイトチェックのブラウスに大きなリボンブローチを合わせ、黒プリーツミニとニーソックス、厚底ブーツで甘辛に仕上げた秋のガーリースタイル。十字モチーフのバッグは右肩斜め掛けです。",
+    "img": "images/coord-bulk-check-ribbon-girly-20261212.png",
+    "catalog": "images/catalog-bulk-check-ribbon-girly-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-check-ribbon-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      921,
+      922,
+      923,
+      924,
+      925,
+      926,
+      927
+    ]
   }
 ]
