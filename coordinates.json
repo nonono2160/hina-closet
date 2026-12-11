@@ -2129,5 +2129,27 @@
       677,
       678
     ]
+  },
+  {
+    "id": "bulk-sheer-blouse-jumper-skirt-20261211",
+    "gender": "women",
+    "name": "シアーブラウス×ドッキングジャンスカ",
+    "season": "秋",
+    "description": "透け感のあるシアーフリルブラウスに黒フリルジャンパースカートを合わせた、可憐なモノトーンガーリースタイル。",
+    "img": "images/coord-bulk-sheer-blouse-jumper-skirt-20261211.png",
+    "catalog": "images/catalog-bulk-sheer-blouse-jumper-skirt-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-sheer-blouse-jumper-skirt-20261211-closed.png"
+    },
+    "itemIds": [
+      679,
+      680,
+      681,
+      682,
+      683,
+      684,
+      685,
+      686
+    ]
   }
 ]
