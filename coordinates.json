@@ -2813,5 +2813,25 @@
       913,
       914
     ]
+  },
+  {
+    "id": "bulk-pink-black-jirai-15-20261211",
+    "gender": "women",
+    "name": "ピンクブラック地雷系コーデ15",
+    "season": "秋",
+    "description": "ピンクとブラックの配色で甘さとダークさのバランスを両立した、秋の地雷系コーデ。ボーダー襟ニットをフリルレースミニスカートにインしてハイウエストでスタイルよく見せ、ハートバッグを左肩斜め掛けし、レースチョーカーとピンクのリブソックスで小物の統一感を出しました。",
+    "img": "images/coord-bulk-pink-black-jirai-15-20261211.png",
+    "catalog": "images/catalog-bulk-pink-black-jirai-15-20261211.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-black-jirai-15-20261211-closed.png"
+    },
+    "itemIds": [
+      915,
+      916,
+      917,
+      918,
+      919,
+      920
+    ]
   }
 ]
