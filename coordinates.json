@@ -3573,5 +3573,28 @@
       1139,
       1140
     ]
+  },
+  {
+    "id": "bulk-riders-vest-heavy-hoodie-cargo-20261212",
+    "gender": "women",
+    "name": "ライダースベスト×ヘビーフーディ＆カーゴ",
+    "season": "秋",
+    "description": "無骨なブラックレザーライダースベストとチャコールのヘビーウエイトパーカーをレイヤードし、ブラックのパラシュートカーゴパンツとトレイルスニーカーでまとめた秋のストリート＆テックMIXコーデ。リブニットビーニーとシルバーネックレス、右肩斜め掛けのナイロンメッセンジャーがアクセントです。モデル160cm・靴23.5cm基準。",
+    "img": "images/coord-bulk-riders-vest-heavy-hoodie-cargo-20261212.png",
+    "catalog": "images/catalog-bulk-riders-vest-heavy-hoodie-cargo-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-riders-vest-heavy-hoodie-cargo-20261212-closed.png",
+      "open": "images/coord-bulk-riders-vest-heavy-hoodie-cargo-20261212-open.png",
+      "none": "images/coord-bulk-riders-vest-heavy-hoodie-cargo-20261212-none.png"
+    },
+    "itemIds": [
+      1141,
+      1142,
+      1143,
+      1144,
+      1145,
+      1146,
+      1147
+    ]
   }
 ]
