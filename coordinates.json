@@ -5143,5 +5143,26 @@
       1621,
       1622
     ]
+  },
+  {
+    "id": "bulk-navy-cardigan-skirt-20261213",
+    "gender": "women",
+    "name": "ネイビーカーディガンスカートコーデ",
+    "season": "秋",
+    "description": "ネイビーのケーブル編みカーディガンに白ブラウスとグレープリーツスカートを合わせた、上品できれいめな秋コーデ。黒ロングブーツと黒ショルダーバッグで引き締めました。バッグはモデル本人の左肩斜め掛け。基準モデル160cm・靴23.5cm。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "img": "images/coord-bulk-navy-cardigan-skirt-20261213.png",
+    "catalog": "images/catalog-bulk-navy-cardigan-skirt-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-navy-cardigan-skirt-20261213-none.png",
+      "open": "images/coord-bulk-navy-cardigan-skirt-20261213-open.png",
+      "closed": "images/coord-bulk-navy-cardigan-skirt-20261213-closed.png"
+    },
+    "itemIds": [
+      1623,
+      1624,
+      1625,
+      1626,
+      1627
+    ]
   }
 ]
