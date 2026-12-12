@@ -4954,5 +4954,27 @@
       1568,
       1569
     ]
+  },
+  {
+    "id": "bulk-purple-offshoulder-laceup-boots-20261213",
+    "gender": "women",
+    "name": "パープルオフショル×レースアップブーツ",
+    "season": "秋",
+    "description": "肩見せのパープルダメージニットにチェックプリーツミニを合わせ、レースアップニーハイブーツで足元を引き締めた秋のゴシックパンク・ストリートコーデ。スタッズミニショルダーは右肩掛け、レッグストラップは太ももに装着します。",
+    "img": "images/coord-bulk-purple-offshoulder-laceup-boots-20261213.png",
+    "catalog": "images/catalog-bulk-purple-offshoulder-laceup-boots-20261213.jpg",
+    "views": {
+      "closed": "images/coord-bulk-purple-offshoulder-laceup-boots-20261213-closed.png"
+    },
+    "itemIds": [
+      1570,
+      1571,
+      1572,
+      1573,
+      1574,
+      1575,
+      1576,
+      1577
+    ]
   }
 ]
