@@ -4259,5 +4259,25 @@
       1349,
       1350
     ]
+  },
+  {
+    "id": "bulk-pink-black-layered-girly-mix-20261212",
+    "gender": "women",
+    "name": "ピンクブラックレイヤードガーリーミックスコーデ",
+    "season": "秋",
+    "description": "ふんわりピンクのレイヤードトップスにブラックリボンインナーを重ね、ブラックミニスカートとタイツ、レースアップブーツで引き締めた秋のガーリーミックスコーデ。チェーンバッグは左肩に掛けて甘さと辛さのバランスを上品に仕上げます。",
+    "img": "images/coord-bulk-pink-black-layered-girly-mix-20261212.png",
+    "catalog": "images/catalog-bulk-pink-black-layered-girly-mix-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-black-layered-girly-mix-20261212-closed.png"
+    },
+    "itemIds": [
+      1351,
+      1352,
+      1353,
+      1354,
+      1355,
+      1356
+    ]
   }
 ]
