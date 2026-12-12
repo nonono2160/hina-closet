@@ -3263,5 +3263,24 @@
       1055,
       1056
     ]
+  },
+  {
+    "id": "bulk-lavender-bijou-aline-dress-20261212",
+    "gender": "women",
+    "name": "ラベンダービジュー・Aラインドレス",
+    "season": "通年",
+    "description": "繊細なレースにきらめくビジューと透け感チュール。特別な日を華やかに彩る淡いラベンダーのAラインドレスに、シルバーグリッターパンプスとパステルブーケを両手に合わせたパーティー・セレモニーコーデ。",
+    "img": "images/coord-bulk-lavender-bijou-aline-dress-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-bijou-aline-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-bijou-aline-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1057,
+      1058,
+      1059,
+      1060,
+      1061
+    ]
   }
 ]
