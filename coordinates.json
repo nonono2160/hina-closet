@@ -3134,5 +3134,29 @@
       1016,
       1017
     ]
+  },
+  {
+    "id": "bulk-mafuyu-cream-coat-girly-20261212",
+    "gender": "women",
+    "name": "真冬クリームコートガーリーコーデ",
+    "season": "冬",
+    "description": "クリームのロングコートにピンクケーブルニットとリボンブローチ、黒プリーツミニと厚手黒タイツを合わせ、クリーム厚底ブーツで仕上げた真冬のガーリーコーデ。バッグはモデル右肩から斜め掛け。コートは開閉2画像・モデル3ビュー（ポーズ違い）付き。系統：ガーリー。",
+    "img": "images/coord-bulk-mafuyu-cream-coat-girly-20261212.png",
+    "catalog": "images/catalog-bulk-mafuyu-cream-coat-girly-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mafuyu-cream-coat-girly-20261212-none.png",
+      "open": "images/coord-bulk-mafuyu-cream-coat-girly-20261212-open.png",
+      "closed": "images/coord-bulk-mafuyu-cream-coat-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025
+    ]
   }
 ]
