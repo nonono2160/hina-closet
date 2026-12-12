@@ -4279,5 +4279,25 @@
       1355,
       1356
     ]
+  },
+  {
+    "id": "bulk-black-frill-girly-mix-20261212",
+    "gender": "women",
+    "name": "ブラックフリルガーリーミックスコーデ",
+    "season": "秋",
+    "description": "甘さと辛さのバランスを楽しむ、大人ガーリーなブラックスタイル。シアー袖のフリルブラウスに首元の大きなリボンを合わせ、レースフリルのミニスカートとシアータイツ、厚底レースアップブーツで辛口に締め、ゴールドチェーンのハンドバッグを右手に持つ秋コーデです。",
+    "img": "images/coord-bulk-black-frill-girly-mix-20261212.png",
+    "catalog": "images/catalog-bulk-black-frill-girly-mix-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-frill-girly-mix-20261212-closed.png"
+    },
+    "itemIds": [
+      1357,
+      1358,
+      1359,
+      1360,
+      1361,
+      1362
+    ]
   }
 ]
