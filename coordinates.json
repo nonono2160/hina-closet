@@ -4540,5 +4540,25 @@
       1434,
       1435
     ]
+  },
+  {
+    "id": "bulk-mens-leather-jacket-20261212",
+    "gender": "men",
+    "name": "レザージャケットコーデ",
+    "season": "秋",
+    "description": "シングルライダースのブラックレザージャケットを主役に、黒クルーネックTシャツ、黒テーパードパンツ、黒レザースニーカーを合わせた秋のオールブラックコーデ。シンプル×上質な大人の着こなしで、ジャケットは前閉じ・前開き・アウターなしの3WAYで楽しめます。基準モデル170cm・62kg・肩幅43cm・ウエスト76cm・7頭身、衣類M、靴26.0cm。",
+    "img": "images/coord-bulk-mens-leather-jacket-20261212.png",
+    "catalog": "images/catalog-bulk-mens-leather-jacket-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-leather-jacket-20261212-none.png",
+      "open": "images/coord-bulk-mens-leather-jacket-20261212-open.png",
+      "closed": "images/coord-bulk-mens-leather-jacket-20261212-closed.png"
+    },
+    "itemIds": [
+      1436,
+      1437,
+      1438,
+      1439
+    ]
   }
 ]
