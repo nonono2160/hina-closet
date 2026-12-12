@@ -3158,5 +3158,29 @@
       1024,
       1025
     ]
+  },
+  {
+    "id": "bulk-midwinter-pink-coat-20261212",
+    "gender": "women",
+    "name": "真冬ピンクコートガーリーコーデ",
+    "season": "冬",
+    "description": "淡いピンクのウールロングコートにクリームのケーブルニットとリボンタイ、クリームプリーツミニスカートを合わせた真冬のガーリースタイル。クリームリブタイツにピンクのレッグウォーマーと厚底ブーツを重ね、十字モチーフのピンクハートバッグは右手持ちです。",
+    "img": "images/coord-bulk-midwinter-pink-coat-20261212.png",
+    "catalog": "images/catalog-bulk-midwinter-pink-coat-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-midwinter-pink-coat-20261212-closed.png",
+      "open": "images/coord-bulk-midwinter-pink-coat-20261212-open.png",
+      "none": "images/coord-bulk-midwinter-pink-coat-20261212-none.png"
+    },
+    "itemIds": [
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032,
+      1033
+    ]
   }
 ]
