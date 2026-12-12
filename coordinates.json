@@ -3380,5 +3380,25 @@
       1088,
       1089
     ]
+  },
+  {
+    "id": "bulk-apricot-gold-bustle-dress-20261212",
+    "gender": "women",
+    "name": "アプリコットゴールド・バッスルドレス",
+    "season": "通年",
+    "description": "気品あふれるアプリコットゴールド。華やかなバッスルラインと繊細な刺繍レースが特別な日を彩る、憧れのブライダルドレス。ゴールドティアラとパールピアス、ビジューブレスレット、ゴールドパンプスを合わせ、左手にアプリコット×アイボリーのローズブーケを持ちました。結婚式・披露宴、ブライダルフォト、二次会やパーティーにおすすめです。",
+    "img": "images/coord-bulk-apricot-gold-bustle-dress-20261212.png",
+    "catalog": "images/catalog-bulk-apricot-gold-bustle-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-apricot-gold-bustle-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1090,
+      1091,
+      1092,
+      1093,
+      1094,
+      1095
+    ]
   }
 ]
