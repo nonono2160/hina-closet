@@ -3837,5 +3837,25 @@
       1221,
       1222
     ]
+  },
+  {
+    "id": "bulk-monotone-gosuloli-20261212",
+    "gender": "women",
+    "name": "モノトーンゴスロリコーデ",
+    "season": "秋",
+    "description": "ブラックとホワイトのコントラストが美しい、クラシカルなゴシックロリータ。繊細なレースやリボン、フリルのレイヤードで、甘さとダークさを併せ持つ上品なスタイルに仕上げました。ヘッドドレスは頭に、袖飾りは両腕に着用します。特別な日も、日常の一場面も、気品と個性を添えてくれるコーデです。",
+    "img": "images/coord-bulk-monotone-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-monotone-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-monotone-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1223,
+      1224,
+      1225,
+      1226,
+      1227,
+      1228
+    ]
   }
 ]
