@@ -4701,5 +4701,24 @@
       1477,
       1478
     ]
+  },
+  {
+    "id": "bulk-white-short-ribbon-20261212",
+    "gender": "women",
+    "name": "ホワイト半袖リボンコーデ",
+    "season": "春",
+    "description": "白の半袖レースブラウスに胸元の大きな黒リボンブローチを合わせ、コルセット風ハイウエストの黒ミニスカートでウエストをきゅっと見せる春のモノトーンスタイル。両サイドの黒ヘアリボンとレースアップブーツで甘さの中に程よい辛さをプラスしました。",
+    "img": "images/coord-bulk-white-short-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-white-short-ribbon-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-short-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1479,
+      1480,
+      1481,
+      1482,
+      1483
+    ]
   }
 ]
