@@ -4560,5 +4560,28 @@
       1438,
       1439
     ]
+  },
+  {
+    "id": "bulk-mens-cropped-ma1-flare-20261212",
+    "gender": "men",
+    "name": "クロップドMA-1ジャケット×ブラックフレアスラックス",
+    "season": "秋",
+    "description": "短丈の黒MA-1ブルゾンに黒ハイウエストフレアスラックスを合わせた、秋のハイブリッド・ストリートコーデ。白リブTシャツをタックインしてウエストをすっきり見せ、シルバーチェーンとビジューリング、スクエアトゥブーツでシャープに仕上げます。バッグはモデル本人の右肩掛けです。モデルは170cm・62kg基準です。ブルゾンは前閉じ・前開き・アウターなしの3WAYで楽しめます。",
+    "img": "images/coord-bulk-mens-cropped-ma1-flare-20261212.png",
+    "catalog": "images/catalog-bulk-mens-cropped-ma1-flare-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-cropped-ma1-flare-20261212-none.png",
+      "open": "images/coord-bulk-mens-cropped-ma1-flare-20261212-open.png",
+      "closed": "images/coord-bulk-mens-cropped-ma1-flare-20261212-closed.png"
+    },
+    "itemIds": [
+      1440,
+      1441,
+      1442,
+      1443,
+      1444,
+      1445,
+      1446
+    ]
   }
 ]
