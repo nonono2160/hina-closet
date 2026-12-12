@@ -4640,5 +4640,27 @@
       1460,
       1461
     ]
+  },
+  {
+    "id": "bulk-white-cardigan-ribbon-20261212",
+    "gender": "women",
+    "name": "ホワイトカーディガンリボンコーデ",
+    "season": "秋",
+    "description": "ふわふわの白カーディガンを主役に、大きな黒リボンをあしらったエレガントな秋コーデ。黒レースのインナーブラウスとコルセット風ウエストのフリルミニスカート、ロングブーツで大人かわいいモノトーンにまとめました。",
+    "img": "images/coord-bulk-white-cardigan-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-white-cardigan-ribbon-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-white-cardigan-ribbon-20261212-none.png",
+      "open": "images/coord-bulk-white-cardigan-ribbon-20261212-open.png",
+      "closed": "images/coord-bulk-white-cardigan-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1462,
+      1463,
+      1464,
+      1465,
+      1466,
+      1467
+    ]
   }
 ]
