@@ -4742,5 +4742,30 @@
       1490,
       1491
     ]
+  },
+  {
+    "id": "bulk-velvet-peplum-lace-tiered-skirt-20261212",
+    "gender": "women",
+    "name": "ベルベットペプラムジャケット×総レースティアードスカート",
+    "season": "秋",
+    "description": "金ボタンのベルベットペプラムジャケットに多層の総レースティアードスカートを合わせた、クラシカルで品格漂う秋のコーデ。アイボリーレースのインナーとベレー帽、カメオブローチで大人かわいい仕上がりです。",
+    "img": "images/coord-bulk-velvet-peplum-lace-tiered-skirt-20261212.png",
+    "catalog": "images/catalog-bulk-velvet-peplum-lace-tiered-skirt-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-velvet-peplum-lace-tiered-skirt-20261212-closed.png",
+      "open": "images/coord-bulk-velvet-peplum-lace-tiered-skirt-20261212-open.png",
+      "none": "images/coord-bulk-velvet-peplum-lace-tiered-skirt-20261212-none.png"
+    },
+    "itemIds": [
+      1492,
+      1493,
+      1494,
+      1495,
+      1496,
+      1497,
+      1498,
+      1499,
+      1500
+    ]
   }
 ]

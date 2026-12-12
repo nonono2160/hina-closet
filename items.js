@@ -50494,5 +50494,303 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1492,
+    "img": "images/1492.png",
+    "variants": {
+      "open": {
+        "img": "images/1492-open.png"
+      }
+    },
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:velvet-peplum-jacket",
+    "gender": "women",
+    "name": "ベルベットペプラムジャケット",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックベルベットのペプラムジャケット。金ボタンで前を閉じ、裾はペプラムに広がり黒レースで縁取られています。着丈52cmは参考値、肩幅・袖丈は推定値です。前開き画像（openImage）も用意しています。",
+    "sizes": {
+      "肩幅": 38,
+      "着丈": 52,
+      "袖丈": 45
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 36.1,
+        "着丈": 49.4,
+        "袖丈": 42.8
+      },
+      "M": {
+        "肩幅": 38,
+        "着丈": 52,
+        "袖丈": 45
+      },
+      "L": {
+        "肩幅": 39.9,
+        "着丈": 54.6,
+        "袖丈": 47.2
+      },
+      "LL": {
+        "肩幅": 41.8,
+        "着丈": 57.2,
+        "袖丈": 49.5
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1493,
+    "img": "images/1493.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:lace-inner-blouse",
+    "gender": "women",
+    "name": "レースインナーブラウス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 30,
+    "color": "アイボリー",
+    "season": "秋",
+    "description": "アイボリーのレースインナーブラウス。レースのスタンドカラーと袖口のフリルがジャケットの下から覗きます。寸法はすべて推定値です。",
+    "sizes": {
+      "肩幅": 36,
+      "着丈": 58,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 34.2,
+        "着丈": 55.1,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 36,
+        "着丈": 58,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 37.8,
+        "着丈": 60.9,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 39.6,
+        "着丈": 63.8,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1494,
+    "img": "images/1494.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:tiered-lace-skirt",
+    "gender": "women",
+    "name": "ティアードレーススカート",
+    "cat": "スカート",
+    "sub": "ロング",
+    "position": "腰",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "総レースのティアードスカート。多層のレースとチュールが重なり、歩くたびに揺れます。総丈58cmは参考値、ウエストは推定値です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 55.1
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 58
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 60.9
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1495,
+    "img": "images/1495.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:bijou-buckle-belt",
+    "gender": "women",
+    "name": "ビジューバックルベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "腰",
+    "layer": 45,
+    "color": "ブラック×ゴールド",
+    "season": "秋",
+    "description": "ブラックのウエストベルトに、きらめくゴールドのビジューバックルを合わせました。幅3.5cmは参考値、その他の寸法は推定値です。",
+    "sizes": {
+      "ウエスト": 68,
+      "全長": 95,
+      "幅": 3.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1496,
+    "img": "images/1496.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:lace-up-short-boots",
+    "gender": "women",
+    "name": "レースアップショートブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックのレースアップショートブーツ。ヒール約5cmは参考値です。基準サイズ23.5cm。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1497,
+    "img": "images/1497.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:antique-handbag",
+    "gender": "women",
+    "name": "アンティーク風ハンドバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 60,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "アンティーク風のブラックハンドバッグ。金具にロゴや文字はありません。幅22cmは参考値、高さ・マチ・持ち手の長さは推定値です。モデルは右手で持ちます。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 16,
+      "マチ": 8,
+      "持ち手の長さ": 28
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1498,
+    "img": "images/1498.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:velour-beret",
+    "gender": "women",
+    "name": "ベロアベレー帽",
+    "cat": "帽子",
+    "sub": "ベレー帽",
+    "position": "頭",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックベロアのベレー帽。斜めに被ってクラシカルに。カメオピンブローチは別商品のため帽子画像には含めていません。寸法は推定値です。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 9
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1499,
+    "img": "images/1499.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:cameo-pin-brooch",
+    "gender": "women",
+    "name": "カメオピンブローチ",
+    "cat": "その他",
+    "sub": "ブローチ",
+    "position": "頭",
+    "layer": 75,
+    "color": "ゴールド×アイボリー",
+    "season": "秋",
+    "description": "ベレー帽に付ける独立商品のカメオピンブローチ。楕円のゴールドフレームにアイボリーのカメオを配しました。寸法は推定値です。",
+    "sizes": {
+      "幅": 4,
+      "高さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1500,
+    "img": "images/1500.png",
+    "bulkKey": "velvet-peplum-lace-tiered-skirt-20261212:lace-tights",
+    "gender": "women",
+    "name": "レースタイツ",
+    "cat": "靴下・ストッキング",
+    "sub": "タイツ",
+    "position": "足",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックの総レースタイツ。つま先まで一体で、網目部分は透けます。寸法は推定値です。",
+    "sizes": {
+      "ウエスト": 60,
+      "総丈": 98
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 57,
+        "総丈": 93.1
+      },
+      "M": {
+        "ウエスト": 60,
+        "総丈": 98
+      },
+      "L": {
+        "ウエスト": 63,
+        "総丈": 102.9
+      },
+      "LL": {
+        "ウエスト": 66,
+        "総丈": 107.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
