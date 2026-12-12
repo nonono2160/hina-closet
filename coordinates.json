@@ -3203,5 +3203,26 @@
       1037,
       1038
     ]
+  },
+  {
+    "id": "bulk-royal-princess-pure-white-20261212",
+    "gender": "women",
+    "name": "ロイヤルプリンセス・ピュアホワイト",
+    "season": "通年",
+    "description": "繊細なレース刺繍とふんわり重なるチュール。特別な日を最高に美しく彩る、憧れのピュアホワイト・プリンセスドレス。ティアラ＆ベール、パールアクセサリー、ホワイトローズブーケ（両手持ち）でロイヤルプリンセスな花嫁スタイルに。結婚式・披露宴、フォトウエディング、特別なパーティーにおすすめです。",
+    "img": "images/coord-bulk-royal-princess-pure-white-20261212.png",
+    "catalog": "images/catalog-bulk-royal-princess-pure-white-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-royal-princess-pure-white-20261212-closed.png"
+    },
+    "itemIds": [
+      1039,
+      1040,
+      1041,
+      1042,
+      1043,
+      1044,
+      1045
+    ]
   }
 ]
