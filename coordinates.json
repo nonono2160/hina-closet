@@ -4602,5 +4602,24 @@
       1450,
       1451
     ]
+  },
+  {
+    "id": "bulk-black-white-layered-ribbon-20261212",
+    "gender": "women",
+    "name": "ブラックホワイトレイヤードリボンコーデ",
+    "season": "秋",
+    "description": "白と黒の繊細なレースが重なるブラウスに、大きな黒リボンブローチとコルセット風ウエストの黒ミニスカートを合わせた秋の大人かわいいコーディネート。黒ヘアリボンとレースアップロングブーツで統一感を出します。",
+    "img": "images/coord-bulk-black-white-layered-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-black-white-layered-ribbon-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-white-layered-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1452,
+      1453,
+      1454,
+      1455,
+      1456
+    ]
   }
 ]
