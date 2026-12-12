@@ -3421,5 +3421,28 @@
       1099,
       1100
     ]
+  },
+  {
+    "id": "bulk-mens-vest-layered-20261212",
+    "gender": "men",
+    "name": "ベストトレイヤードコーデ",
+    "season": "秋",
+    "description": "チェーンベストを主役に、グラフィックTシャツと白ロングシャツを重ねた秋のモード・ストリートコーデ。白シャツの袖と裾で抜け感を出し、ウエストチェーンと厚底ブーツでエッジを効かせています。バッグなしのコーデです。",
+    "img": "images/coord-bulk-mens-vest-layered-20261212.png",
+    "catalog": "images/catalog-bulk-mens-vest-layered-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-vest-layered-20261212-none.png",
+      "open": "images/coord-bulk-mens-vest-layered-20261212-open.png",
+      "closed": "images/coord-bulk-mens-vest-layered-20261212-closed.png"
+    },
+    "itemIds": [
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107
+    ]
   }
 ]
