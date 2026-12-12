@@ -3551,5 +3551,27 @@
       1133,
       1134
     ]
+  },
+  {
+    "id": "bulk-short-ma1-asym-pleats-skirt-20261212",
+    "gender": "women",
+    "name": "ショート丈MA-1×アシメプリーツスカート",
+    "season": "秋",
+    "description": "短丈MA-1にアシンメトリーなプリーツスカートと厚底ブーツを合わせた、エッジの効いたロック＆モードな秋コーデ。クロップド丈アウターとハイウエストスカートでスタイルアップし、シルバーチェーンのバッグはモデルが右肩に掛ける着こなし。系統：ロック＆モード。",
+    "img": "images/coord-bulk-short-ma1-asym-pleats-skirt-20261212.png",
+    "catalog": "images/catalog-bulk-short-ma1-asym-pleats-skirt-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-short-ma1-asym-pleats-skirt-20261212-closed.png",
+      "open": "images/coord-bulk-short-ma1-asym-pleats-skirt-20261212-open.png",
+      "none": "images/coord-bulk-short-ma1-asym-pleats-skirt-20261212-none.png"
+    },
+    "itemIds": [
+      1135,
+      1136,
+      1137,
+      1138,
+      1139,
+      1140
+    ]
   }
 ]
