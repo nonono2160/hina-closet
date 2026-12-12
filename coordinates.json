@@ -4219,5 +4219,25 @@
       1337,
       1338
     ]
+  },
+  {
+    "id": "bulk-pink-sparkle-frill-20261212",
+    "gender": "women",
+    "name": "ピンクスパークルフリルコーデ",
+    "season": "春",
+    "description": "やわらかくて、きらめく、ときめきピンクコーデ。スパークル素材のフリルブラウスと3段チュールフリルスカートに、白のフリルソックス、リボンパンプス、リボンヘアクリップ、キルティングバッグ（右肩斜め掛け）を合わせた春の大人かわいいコーディネートです。",
+    "img": "images/coord-bulk-pink-sparkle-frill-20261212.png",
+    "catalog": "images/catalog-bulk-pink-sparkle-frill-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-sparkle-frill-20261212-closed.png"
+    },
+    "itemIds": [
+      1339,
+      1340,
+      1341,
+      1342,
+      1343,
+      1344
+    ]
   }
 ]
