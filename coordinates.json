@@ -4001,5 +4001,23 @@
       1273,
       1274
     ]
+  },
+  {
+    "id": "bulk-black-white-frill-20261212",
+    "gender": "women",
+    "name": "ブラックホワイトフリルコーデ",
+    "season": "秋",
+    "description": "レースとフリルの重なりが華やかな、ブラック＆ホワイトのフリルコーデ。黒×白レースの長袖ワンピースに胸元の黒リボンとヘアリボンセットを合わせ、厚底ブーツで締めました。甘さとモード感を併せ持つデザインで、秋のお出かけや記念日にもおすすめの特別な一着です。",
+    "img": "images/coord-bulk-black-white-frill-20261212.png",
+    "catalog": "images/catalog-bulk-black-white-frill-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-white-frill-20261212-closed.png"
+    },
+    "itemIds": [
+      1275,
+      1276,
+      1277,
+      1278
+    ]
   }
 ]
