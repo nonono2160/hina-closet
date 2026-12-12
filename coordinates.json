@@ -3878,5 +3878,26 @@
       1234,
       1235
     ]
+  },
+  {
+    "id": "bulk-cream-black-gosuloli-20261212",
+    "gender": "women",
+    "name": "クリームブラックゴスロリコーデ",
+    "season": "秋",
+    "description": "クリーム×ブラックのゴシックロリータコーデ。黒レースブラウスに袖なしピナフォアドレスを重ね、胸元の大きなリボンコサージュとクリームローズのヘッドドレス、レース手袋を合わせ、黒タイツと厚底ブーツで締めました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-cream-black-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-cream-black-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cream-black-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1236,
+      1237,
+      1238,
+      1239,
+      1240,
+      1241,
+      1242
+    ]
   }
 ]
