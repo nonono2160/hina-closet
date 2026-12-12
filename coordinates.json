@@ -4448,5 +4448,28 @@
       1406,
       1407
     ]
+  },
+  {
+    "id": "bulk-mens-loose-tailored-graphic-20261212",
+    "gender": "men",
+    "name": "ルーズテーラードジャケット×グラフィックT＆ワイドスラックス",
+    "season": "秋",
+    "description": "ルーズなチャコールブラックのテーラードジャケットに白の抽象グラフィックTを合わせ、ワイドドレープスラックスとシルバーアクセで仕上げた秋のモードカジュアル。バッグはモデル本人の右肩に掛けて着用。基準モデルは170cm・62kg・肩幅43cm・ウエスト76cm・7頭身、靴基準26.0cm。寸法は参考値と推定による仮想設計値であり実測値ではありません。",
+    "img": "images/coord-bulk-mens-loose-tailored-graphic-20261212.png",
+    "catalog": "images/catalog-bulk-mens-loose-tailored-graphic-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-loose-tailored-graphic-20261212-none.png",
+      "open": "images/coord-bulk-mens-loose-tailored-graphic-20261212-open.png",
+      "closed": "images/coord-bulk-mens-loose-tailored-graphic-20261212-closed.png"
+    },
+    "itemIds": [
+      1408,
+      1409,
+      1410,
+      1411,
+      1412,
+      1413,
+      1414
+    ]
   }
 ]
