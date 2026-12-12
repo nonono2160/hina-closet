@@ -4037,5 +4037,26 @@
       1281,
       1282
     ]
+  },
+  {
+    "id": "bulk-lavender-black-lace-20261212",
+    "gender": "women",
+    "name": "ラベンダーブラックレースコーデ",
+    "season": "秋",
+    "description": "上品なラベンダーレースとブラックの甘辛MIXで叶える、清楚×モードなコーディネート。レースヨークの黒ブラウスと裾レースのロングスカートに、首元リボン、レースリボンセット、ヘアアクセサリー、レースソックスと厚底レースアップブーツを合わせました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-lavender-black-lace-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-black-lace-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-black-lace-20261212-closed.png"
+    },
+    "itemIds": [
+      1283,
+      1284,
+      1285,
+      1286,
+      1287,
+      1288,
+      1289
+    ]
   }
 ]
