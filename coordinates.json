@@ -5079,5 +5079,25 @@
       1603,
       1604
     ]
+  },
+  {
+    "id": "bulk-brown-check-overall-20261213",
+    "gender": "women",
+    "name": "ブラウンチェックオーバーオールコーデ",
+    "season": "秋",
+    "description": "白ブラウスにブラウンチェックの袖なしジャンスカを重ね、ブラウンベルトでウエストを締めた秋のクラシックコーデ。ブラウンのレースアップブーツとソックス、左肩斜め掛けのレザーショルダーバッグで大人かわいくまとめました。既存の黒白チェックオーバーオールコーデとは別デザインです。基準モデル160cm・靴23.5cm。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "img": "images/coord-bulk-brown-check-overall-20261213.png",
+    "catalog": "images/catalog-bulk-brown-check-overall-20261213.jpg",
+    "views": {
+      "closed": "images/coord-bulk-brown-check-overall-20261213-closed.png"
+    },
+    "itemIds": [
+      1605,
+      1606,
+      1607,
+      1608,
+      1609,
+      1610
+    ]
   }
 ]
