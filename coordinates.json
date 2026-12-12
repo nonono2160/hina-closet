@@ -3596,5 +3596,28 @@
       1146,
       1147
     ]
+  },
+  {
+    "id": "bulk-long-chester-coat-leather-pants-20261212",
+    "gender": "women",
+    "name": "ロングチェスターコート×フェイクレザーパンツ",
+    "season": "冬",
+    "description": "端正なブラックロングコートにレザーパンツの異素材を重ねた、都会的で洗練されたオールブラックモード。コートは前を開けて縦のラインを強調し、シルバーチェーンのバッグ（右肩掛け）とチョーカーで顔まわりと腰まわりに光を添えました。",
+    "img": "images/coord-bulk-long-chester-coat-leather-pants-20261212.png",
+    "catalog": "images/catalog-bulk-long-chester-coat-leather-pants-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-long-chester-coat-leather-pants-20261212-none.png",
+      "open": "images/coord-bulk-long-chester-coat-leather-pants-20261212-open.png",
+      "closed": "images/coord-bulk-long-chester-coat-leather-pants-20261212-closed.png"
+    },
+    "itemIds": [
+      1148,
+      1149,
+      1150,
+      1151,
+      1152,
+      1153,
+      1154
+    ]
   }
 ]
