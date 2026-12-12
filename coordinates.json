@@ -5164,5 +5164,27 @@
       1626,
       1627
     ]
+  },
+  {
+    "id": "bulk-beige-trench-wide-20261213",
+    "gender": "women",
+    "name": "ベージュトレンチワイドコーデ",
+    "season": "秋",
+    "description": "ベージュのロングトレンチコートにダークブラウンのタートルニットとブラウンチェックのワイドパンツを合わせた、大人クラシックな秋コーデ。ブラウンのベルト・ローファー・レザーショルダーバッグ（モデル本人の左肩掛け）で統一感を出しました。",
+    "img": "images/coord-bulk-beige-trench-wide-20261213.png",
+    "catalog": "images/catalog-bulk-beige-trench-wide-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-beige-trench-wide-20261213-none.png",
+      "open": "images/coord-bulk-beige-trench-wide-20261213-open.png",
+      "closed": "images/coord-bulk-beige-trench-wide-20261213-closed.png"
+    },
+    "itemIds": [
+      1628,
+      1629,
+      1630,
+      1631,
+      1632,
+      1633
+    ]
   }
 ]
