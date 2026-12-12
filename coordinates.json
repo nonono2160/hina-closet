@@ -5058,5 +5058,26 @@
       1598,
       1599
     ]
+  },
+  {
+    "id": "bulk-leather-wide-20261213",
+    "gender": "women",
+    "name": "レザーワイドコーデ",
+    "season": "秋",
+    "description": "ブラウンレザージャケットにクリームのタートルケーブルニットとグリーンのワイドパンツを合わせた秋の大人カジュアル。ブラウンローファーで足元を引き締め、レザーショルダーは左肩から斜め掛けします。",
+    "img": "images/coord-bulk-leather-wide-20261213.png",
+    "catalog": "images/catalog-bulk-leather-wide-20261213.jpg",
+    "views": {
+      "closed": "images/coord-bulk-leather-wide-20261213-closed.png",
+      "open": "images/coord-bulk-leather-wide-20261213-open.png",
+      "none": "images/coord-bulk-leather-wide-20261213-none.png"
+    },
+    "itemIds": [
+      1600,
+      1601,
+      1602,
+      1603,
+      1604
+    ]
   }
 ]
