@@ -4814,5 +4814,27 @@
       1516,
       1517
     ]
+  },
+  {
+    "id": "bulk-cutout-purple-fur-20261213",
+    "gender": "women",
+    "name": "カットアウト×パープルファーコーデ",
+    "season": "秋",
+    "description": "黒×紫の抽象柄カットアウトクロップドトップスに、紫×黒チェックのプリーツミニスカートを合わせた秋コーデ。紫×黒ストライプのファー筒型レッグカバーをソックスに重ね、厚底プラットフォームパンプス、ギター型ミニバッグ（左手持ち）、猫耳ヘアクリップ、紫宝石のチョーカーで大人かわいいパープルファーの世界観にまとめました。",
+    "img": "images/coord-bulk-cutout-purple-fur-20261213.png",
+    "catalog": "images/catalog-bulk-cutout-purple-fur-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-cutout-purple-fur-20261213-none.png"
+    },
+    "itemIds": [
+      1518,
+      1519,
+      1520,
+      1521,
+      1522,
+      1523,
+      1524,
+      1525
+    ]
   }
 ]
