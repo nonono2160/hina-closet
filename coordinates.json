@@ -3464,5 +3464,25 @@
       1110,
       1111
     ]
+  },
+  {
+    "id": "bulk-mens-black-jacket-20261212",
+    "gender": "men",
+    "name": "ブラックジャケットコーデ",
+    "season": "秋",
+    "description": "黒テーラードジャケットと黒テーパードパンツに白シャツを合わせた、秋のブラックトーンのきれいめスタイル。シンプルながら存在感のあるシルエットで、上品さとクールさを両立します。ジャケットは前閉じ・前開き・アウターなしの3WAYで楽しめ、足元は黒レザーアンクルブーツでシャープに締めました。",
+    "img": "images/coord-bulk-mens-black-jacket-20261212.png",
+    "catalog": "images/catalog-bulk-mens-black-jacket-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-black-jacket-20261212-none.png",
+      "open": "images/coord-bulk-mens-black-jacket-20261212-open.png",
+      "closed": "images/coord-bulk-mens-black-jacket-20261212-closed.png"
+    },
+    "itemIds": [
+      1112,
+      1113,
+      1114,
+      1115
+    ]
   }
 ]
