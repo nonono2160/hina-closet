@@ -3713,5 +3713,28 @@
       1183,
       1184
     ]
+  },
+  {
+    "id": "bulk-double-riders-black-wide-denim-20261212",
+    "gender": "women",
+    "name": "ダブルライダース×ブラックワイドデニム",
+    "season": "秋",
+    "description": "本格的なダブルライダースに黒ワイドデニムを合わせた、エッジの効いた大人のクール＆ハンサムスタイル。インナーはタックインしてウエスト位置を高く見せ、シルバーアクセと厚底ブーツで辛口なアクセントをプラス。バッグはモデル本人の右肩に掛けます。",
+    "img": "images/coord-bulk-double-riders-black-wide-denim-20261212.png",
+    "catalog": "images/catalog-bulk-double-riders-black-wide-denim-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-double-riders-black-wide-denim-20261212-none.png",
+      "open": "images/coord-bulk-double-riders-black-wide-denim-20261212-open.png",
+      "closed": "images/coord-bulk-double-riders-black-wide-denim-20261212-closed.png"
+    },
+    "itemIds": [
+      1185,
+      1186,
+      1187,
+      1188,
+      1189,
+      1190,
+      1191
+    ]
   }
 ]
