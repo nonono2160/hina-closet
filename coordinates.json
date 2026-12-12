@@ -4621,5 +4621,24 @@
       1455,
       1456
     ]
+  },
+  {
+    "id": "bulk-white-long-ribbon-20261212",
+    "gender": "women",
+    "name": "ホワイト長袖リボンコーデ",
+    "season": "秋",
+    "description": "上品な白い長袖フリルブラウスに、存在感のある大きな黒いリボンをあしらった秋のコーディネート。コルセット風ウエストの黒ミニスカートとレースアップロングブーツで、クラシックで甘い雰囲気を演出します。",
+    "img": "images/coord-bulk-white-long-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-white-long-ribbon-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-long-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1457,
+      1458,
+      1459,
+      1460,
+      1461
+    ]
   }
 ]
