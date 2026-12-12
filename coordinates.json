@@ -3322,5 +3322,24 @@
       1072,
       1073
     ]
+  },
+  {
+    "id": "bulk-wine-bordeaux-velvet-dress-20261212",
+    "gender": "women",
+    "name": "ワインボルドー・ベルベットドレス",
+    "season": "通年",
+    "description": "上質なベルベットと繊細なレースを重ねた、特別な日のための高貴なワインレッドドレス。オフショル風レースとティアードスカートで華やかに、シャンパンゴールドのパンプスとレッド×ピンクのブーケ、ベロアリボンとパールピアスで品格のあるパーティースタイルにまとめました。結婚式のお呼ばれや二次会、パーティー、記念日ディナーにおすすめです。",
+    "img": "images/coord-bulk-wine-bordeaux-velvet-dress-20261212.png",
+    "catalog": "images/catalog-bulk-wine-bordeaux-velvet-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-wine-bordeaux-velvet-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1074,
+      1075,
+      1076,
+      1077,
+      1078
+    ]
   }
 ]
