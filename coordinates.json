@@ -3224,5 +3224,25 @@
       1044,
       1045
     ]
+  },
+  {
+    "id": "bulk-rose-champagne-tulle-gown-20261212",
+    "gender": "women",
+    "name": "ローズシャンパン・チュールガウン",
+    "season": "通年",
+    "description": "繊細なレースと贅沢な多層チュール。特別な日を華やかに彩る、憧れのローズシャンパンウエディングドレス。ブラッシュ×ホワイトのブーケを両手に持ち、クリスタルのヘアコーム・イヤリング・ブレスレットとシャンパンゴールドのパンプスで仕上げたブライダルコーデです。",
+    "img": "images/coord-bulk-rose-champagne-tulle-gown-20261212.png",
+    "catalog": "images/catalog-bulk-rose-champagne-tulle-gown-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-rose-champagne-tulle-gown-20261212-closed.png"
+    },
+    "itemIds": [
+      1046,
+      1047,
+      1048,
+      1049,
+      1050,
+      1051
+    ]
   }
 ]
