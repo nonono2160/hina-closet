@@ -3619,5 +3619,28 @@
       1153,
       1154
     ]
+  },
+  {
+    "id": "bulk-black-denim-setup-20261212",
+    "gender": "women",
+    "name": "ブラックデニム・セットアップスタイル",
+    "season": "秋",
+    "description": "ウォッシュドブラックのデニムジャケットとワイドバギーデニムを合わせた秋のストリートセットアップ。文字なし抽象ヴィンテージプリントTシャツとシルバーチェーンで抜け感をプラスし、厚底ブーツと右肩掛けカメラバッグでまとめたハンサムスタイル。基準モデル160cm・靴23.5cm。",
+    "img": "images/coord-bulk-black-denim-setup-20261212.png",
+    "catalog": "images/catalog-bulk-black-denim-setup-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-black-denim-setup-20261212-none.png",
+      "open": "images/coord-bulk-black-denim-setup-20261212-open.png",
+      "closed": "images/coord-bulk-black-denim-setup-20261212-closed.png"
+    },
+    "itemIds": [
+      1155,
+      1156,
+      1157,
+      1158,
+      1159,
+      1160,
+      1161
+    ]
   }
 ]
