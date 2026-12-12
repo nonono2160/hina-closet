@@ -3756,5 +3756,25 @@
       1196,
       1197
     ]
+  },
+  {
+    "id": "bulk-black-white-gosuloli-20261212",
+    "gender": "women",
+    "name": "ブラックホワイトゴスロリコーデ",
+    "season": "秋",
+    "description": "ブラックを基調に、ホワイトレースとリボンで甘さをプラスしたゴスロリコーデ。繊細なレースやティアードスカートが重なり、クラシカルで優雅な雰囲気を演出します。首元やウエストのリボンでシルエットを調整でき、甘さとダークさのバランスを楽しめる一着です。ヘッドドレス、レースチョーカー、レース袖飾り、胸元黒リボン、厚底ブーツで仕上げました。",
+    "img": "images/coord-bulk-black-white-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-black-white-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-white-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1198,
+      1199,
+      1200,
+      1201,
+      1202,
+      1203
+    ]
   }
 ]
