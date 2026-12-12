@@ -52099,5 +52099,299 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1544,
+    "img": "images/1544.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:frill-offshoulder-knit",
+    "gender": "women",
+    "name": "フリルオフショルプルオーバー",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ラベンダー×ブラック",
+    "season": "秋",
+    "description": "肩を出したフリルネックのラベンダーニットプルオーバー。着丈72cm（参考値）でヒップまで覆うチュニック丈、前面は文字のない黒と深紫の抽象幾何学柄、袖口もフリル仕上げです。想定素材：アクリル・ウール混ニット。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "肩幅": 48,
+      "着丈": 72,
+      "袖丈": 52
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 45.6,
+        "着丈": 68.4,
+        "袖丈": 49.4
+      },
+      "M": {
+        "肩幅": 48,
+        "着丈": 72,
+        "袖丈": 52
+      },
+      "L": {
+        "肩幅": 50.4,
+        "着丈": 75.6,
+        "袖丈": 54.6
+      },
+      "LL": {
+        "肩幅": 52.8,
+        "着丈": 79.2,
+        "袖丈": 57.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1545,
+    "img": "images/1545.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:tiered-mini-skirt",
+    "gender": "women",
+    "name": "ティアードミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒シフォンとレースのティアードフリルミニスカート。総丈38cm（参考値）、ウエストはゴム仕様でトップスの裾からフリルがのぞきます。想定素材：ポリエステルシフォン、レース。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 36.1
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 38
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 39.9
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1546,
+    "img": "images/1546.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:fur-legwarmer",
+    "gender": "women",
+    "name": "ファーレッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "ふくらはぎ",
+    "layer": 45,
+    "color": "ラベンダー",
+    "season": "秋",
+    "description": "ラベンダーのフェイクファーレッグウォーマー（左右1組）。上下が開いた筒型で、つま先・かかと・足底はありません。ふくらはぎにくしゅっとたるませて履きます。想定素材：ポリエステルフェイクファー。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "総丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 36.1
+      },
+      "M": {
+        "総丈": 38
+      },
+      "L": {
+        "総丈": 39.9
+      },
+      "LL": {
+        "総丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1547,
+    "img": "images/1547.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:platform-shoes",
+    "gender": "women",
+    "name": "プラットフォームシューズ",
+    "cat": "靴",
+    "sub": "パンプス",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒の厚底プラットフォームメリージェーンパンプス。丸いつま先とストラップ留めで、基準サイズは23.5cmです。想定素材：合成皮革、合成底。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1548,
+    "img": "images/1548.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:cat-ear-hairclip",
+    "gender": "women",
+    "name": "猫耳ヘアクリップ",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "頭",
+    "layer": 80,
+    "color": "ブラック×ラベンダー",
+    "season": "秋",
+    "description": "ラベンダーの小リボンを付けた黒猫耳モチーフのヘアクリップ（左右1組）。想定素材：ポリエステル、合金クリップ。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "幅": 7,
+      "高さ": 6
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1549,
+    "img": "images/1549.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:lace-choker",
+    "gender": "women",
+    "name": "レースチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 75,
+    "color": "ブラック×ラベンダー",
+    "season": "秋",
+    "description": "中央にラベンダーの宝石風チャームを付けた黒レースチョーカー。想定素材：レース、合金、樹脂宝石風パーツ。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "首回り": 34
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1550,
+    "img": "images/1550.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:gem-necklace",
+    "gender": "women",
+    "name": "ジェムネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首",
+    "layer": 74,
+    "color": "シルバー×ラベンダー",
+    "season": "秋",
+    "description": "抽象的なダイヤモンド型ラベンダー宝石風ペンダントのシルバーチェーンネックレス。想定素材：合金チェーン、樹脂宝石風パーツ。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "チェーン長さ": 45
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1551,
+    "img": "images/1551.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:plush-cat-bag",
+    "gender": "women",
+    "name": "ぬいぐるみバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 85,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒猫モチーフのぬいぐるみハンドバッグ。モデルは右手で短い持ち手を持ちます。オリジナルデザインでロゴはありません。想定素材：ポリエステルボア。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "幅": 24,
+      "高さ": 26,
+      "マチ": 10,
+      "持ち手の長さ": 28
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1552,
+    "img": "images/1552.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:garter-belt-accessory",
+    "gender": "women",
+    "name": "ガーターベルト風アクセサリー",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "太もも",
+    "layer": 35,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "太ももに着ける黒レースのガーターベルト風ストラップアクセサリー。小リボンと垂れるレースストラップ付きです。想定素材：レース、ゴム。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "太もも回り": 46
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1553,
+    "img": "images/1553.png",
+    "bulkKey": "frill-offshoulder-lavender-fur-20261213:striped-socks",
+    "gender": "women",
+    "name": "ボーダーソックス",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "足",
+    "layer": 15,
+    "color": "ラベンダー×ブラック",
+    "season": "秋",
+    "description": "ラベンダーと黒のボーダークルーソックス（左右1組）。つま先・足底・かかとが一体になった通常のソックス形状です。想定素材：綿・ポリエステル混。寸法は参考値以外デザイン推定値（設計値）で実測値ではありません。",
+    "sizes": {
+      "総丈": 24
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 22.8
+      },
+      "M": {
+        "総丈": 24
+      },
+      "L": {
+        "総丈": 25.2
+      },
+      "LL": {
+        "総丈": 26.4
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
