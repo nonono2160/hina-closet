@@ -5099,5 +5099,27 @@
       1609,
       1610
     ]
+  },
+  {
+    "id": "bulk-gray-cardigan-wide-20261213",
+    "gender": "women",
+    "name": "グレーカーディガンワイドコーデ",
+    "season": "秋",
+    "description": "グレー厚手カーディガンにバーガンディのタートルニットと黒ワイドパンツを合わせた秋の大人かわいいコーデ。黒ベルトでウエストを締め、ブラウンのローファーとレザーショルダー（モデル本人の左肩斜め掛け）で温かみをプラス。基準モデル160cm・靴23.5cm。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "img": "images/coord-bulk-gray-cardigan-wide-20261213.png",
+    "catalog": "images/catalog-bulk-gray-cardigan-wide-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-gray-cardigan-wide-20261213-none.png",
+      "open": "images/coord-bulk-gray-cardigan-wide-20261213-open.png",
+      "closed": "images/coord-bulk-gray-cardigan-wide-20261213-closed.png"
+    },
+    "itemIds": [
+      1611,
+      1612,
+      1613,
+      1614,
+      1615,
+      1616
+    ]
   }
 ]
