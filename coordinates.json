@@ -3940,5 +3940,24 @@
       1254,
       1255
     ]
+  },
+  {
+    "id": "bulk-white-black-gosuloli-20261212",
+    "gender": "women",
+    "name": "ホワイトブラックゴスロリコーデ",
+    "season": "秋",
+    "description": "白と黒のコントラストが映えるゴシックロリータのフルコーデ。繊細な黒レースとリボン、ティアードの重ねで甘く気高く仕上げたホワイトのゴスロリワンピースに、胸元の黒リボンブローチと白レースのヘッドドレス、黒レースソックス、厚底ブーツを合わせました。クラシカルで特別感のある秋のお出かけ・撮影・イベントにおすすめです。",
+    "img": "images/coord-bulk-white-black-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-white-black-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-black-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1256,
+      1257,
+      1258,
+      1259,
+      1260
+    ]
   }
 ]
