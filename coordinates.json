@@ -5016,5 +5016,27 @@
       1586,
       1587
     ]
+  },
+  {
+    "id": "bulk-brown-blazer-20261213",
+    "gender": "women",
+    "name": "ブラウンブレザーコーデ",
+    "season": "秋",
+    "description": "ブラウンのオーバーサイズブレザーに白シャツとボルドーのストライプネクタイを合わせ、ダークブラウンのコーデュロイワイドパンツとローファー、レザーショルダーを左肩斜め掛けした秋のクラシックコーデ。ブラウンのワントーンにボルドーが効いた大人っぽい装いです。",
+    "img": "images/coord-bulk-brown-blazer-20261213.png",
+    "catalog": "images/catalog-bulk-brown-blazer-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-brown-blazer-20261213-none.png",
+      "open": "images/coord-bulk-brown-blazer-20261213-open.png",
+      "closed": "images/coord-bulk-brown-blazer-20261213-closed.png"
+    },
+    "itemIds": [
+      1588,
+      1589,
+      1590,
+      1591,
+      1592,
+      1593
+    ]
   }
 ]
