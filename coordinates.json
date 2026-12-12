@@ -4381,5 +4381,28 @@
       1385,
       1386
     ]
+  },
+  {
+    "id": "bulk-mens-loose-navy-tailored-20261212",
+    "gender": "men",
+    "name": "ルーズネイビーテーラード×グラフィックT＆ワイドスラックス",
+    "season": "秋",
+    "description": "オーバーサイズのダークネイビーテーラードジャケットを抽象グラフィックTで崩した、洗練された大人のカジュアル。チャコールの2タックワイドスラックスと白スニーカーで都会的にまとめ、レザーミニショルダーは右肩に掛け、シルバーチェーンと首元掛けサングラスでアクセントを添えます。",
+    "img": "images/coord-bulk-mens-loose-navy-tailored-20261212.png",
+    "catalog": "images/catalog-bulk-mens-loose-navy-tailored-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-loose-navy-tailored-20261212-none.png",
+      "open": "images/coord-bulk-mens-loose-navy-tailored-20261212-open.png",
+      "closed": "images/coord-bulk-mens-loose-navy-tailored-20261212-closed.png"
+    },
+    "itemIds": [
+      1387,
+      1388,
+      1389,
+      1390,
+      1391,
+      1392,
+      1393
+    ]
   }
 ]
