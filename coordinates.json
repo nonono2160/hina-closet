@@ -3776,5 +3776,25 @@
       1202,
       1203
     ]
+  },
+  {
+    "id": "bulk-wine-red-gosuloli-20261212",
+    "gender": "women",
+    "name": "ワインレッドゴスロリコーデ",
+    "season": "秋",
+    "description": "深いワインレッド×ブラックレースのゴシックロリータコーデ。ティアードロングドレスに胸元リボンとローズのヘッドドレス、レース手袋を合わせ、左肩斜め掛けのキルティングチェーンバッグと厚底ブーツで締めました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-wine-red-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-wine-red-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-wine-red-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1204,
+      1205,
+      1206,
+      1207,
+      1208,
+      1209
+    ]
   }
 ]
