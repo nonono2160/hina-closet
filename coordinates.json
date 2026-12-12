@@ -4862,5 +4862,27 @@
       1534,
       1535
     ]
+  },
+  {
+    "id": "bulk-ghost-cat-purple-tunic-20261213",
+    "gender": "women",
+    "name": "ゴースト＆キャットパープルチュニックコーデ",
+    "season": "秋",
+    "description": "ラベンダーパープルのゴースト柄オーバーサイズパーカーチュニックを主役にした秋のコーデ。黒猫耳カチューシャとスタッズチョーカー、2連スターネックレスで首元と頭にアクセントを集め、左右非対称の星柄ソックスとバックル厚底ブーツで脚元を引き締めます。キルティングチェーンバッグはモデル右肩掛けで、黒猫ぬいぐるみチャームをバッグ本体に付けています。",
+    "img": "images/coord-bulk-ghost-cat-purple-tunic-20261213.png",
+    "catalog": "images/catalog-bulk-ghost-cat-purple-tunic-20261213.jpg",
+    "views": {
+      "closed": "images/coord-bulk-ghost-cat-purple-tunic-20261213-closed.png"
+    },
+    "itemIds": [
+      1536,
+      1537,
+      1538,
+      1539,
+      1540,
+      1541,
+      1542,
+      1543
+    ]
   }
 ]
