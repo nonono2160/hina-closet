@@ -3302,5 +3302,25 @@
       1066,
       1067
     ]
+  },
+  {
+    "id": "bulk-ivory-satin-cape-dress-20261212",
+    "gender": "women",
+    "name": "アイボリーサテン・ケープドレス",
+    "season": "通年",
+    "description": "上品な光沢サテンと繊細な刺繍ケープのロングドレスに、クリームローズのブーケとシャンパンゴールドのパンプスを合わせた、結婚式・披露宴やパーティーに映えるセレモニーコーデ。ブーケは両手持ちです。",
+    "img": "images/coord-bulk-ivory-satin-cape-dress-20261212.png",
+    "catalog": "images/catalog-bulk-ivory-satin-cape-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-ivory-satin-cape-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1068,
+      1069,
+      1070,
+      1071,
+      1072,
+      1073
+    ]
   }
 ]
