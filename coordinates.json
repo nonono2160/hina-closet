@@ -3899,5 +3899,25 @@
       1241,
       1242
     ]
+  },
+  {
+    "id": "bulk-lavender-lace-gosuloli-20261212",
+    "gender": "women",
+    "name": "ラベンダーレースゴスロリコーデ",
+    "season": "秋",
+    "description": "黒のゴスロリワンピースにラベンダーの花柄レースとリボンを重ねた秋のコーデ。レースヘッドドレス、胸元のリボンブローチ、レースカフス、レースソックス、厚底ブーツまで黒×ラベンダーで統一した上品なゴスロリスタイル。系統：ゴスロリ。",
+    "img": "images/coord-bulk-lavender-lace-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-lace-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-lace-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1243,
+      1244,
+      1245,
+      1246,
+      1247,
+      1248
+    ]
   }
 ]
