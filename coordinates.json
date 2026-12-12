@@ -4077,5 +4077,26 @@
       1293,
       1294
     ]
+  },
+  {
+    "id": "bulk-white-frill-lolita-20261212",
+    "gender": "women",
+    "name": "ホワイトフリルロリータコーデ",
+    "season": "秋",
+    "description": "白レースと黒を重ねた上品で甘いクラシカルロリータスタイル。フリルヘッドドレス、首元リボン、リボンセット、レースソックスと厚底ブーツでときめく秋コーデです。バッグは右手に持ちます。",
+    "img": "images/coord-bulk-white-frill-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-white-frill-lolita-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-frill-lolita-20261212-closed.png"
+    },
+    "itemIds": [
+      1295,
+      1296,
+      1297,
+      1298,
+      1299,
+      1300,
+      1301
+    ]
   }
 ]
