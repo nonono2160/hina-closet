@@ -4058,5 +4058,24 @@
       1288,
       1289
     ]
+  },
+  {
+    "id": "bulk-cream-black-lolita-20261212",
+    "gender": "women",
+    "name": "クリームブラックロリータコーデ",
+    "season": "秋",
+    "description": "上品なクリームとブラックのコントラストが魅力のロリータコーデ。繊細なレースやフリル、リボンをたっぷりあしらい、クラシカルで甘く華やかなスタイルに仕上げました。レースとフリルが重なるワンピースにヘッドドレス、胸元のリボンブローチ、レースカフス、厚底ブーツを合わせ、特別な日のお出かけや写真映えする秋のコーデにおすすめです。",
+    "img": "images/coord-bulk-cream-black-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-cream-black-lolita-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cream-black-lolita-20261212-closed.png"
+    },
+    "itemIds": [
+      1290,
+      1291,
+      1292,
+      1293,
+      1294
+    ]
   }
 ]
