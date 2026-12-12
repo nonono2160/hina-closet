@@ -4118,5 +4118,25 @@
       1306,
       1307
     ]
+  },
+  {
+    "id": "bulk-lavender-frill-lolita-20261212",
+    "gender": "women",
+    "name": "ラベンダーフリルロリータコーデ",
+    "season": "秋",
+    "description": "ラベンダーとブラックの繊細なフリルが可愛さを引き立てる、フェミニンなロリータスタイル。フリルワンピースにヘッドドレスとチョーカー、チェーンバッグ、フリルレッグウォーマー、厚底ブーツを合わせた秋のコーディネートです。バッグは左手で持っています。",
+    "img": "images/coord-bulk-lavender-frill-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-frill-lolita-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-frill-lolita-20261212-closed.png"
+    },
+    "itemIds": [
+      1308,
+      1309,
+      1310,
+      1311,
+      1312,
+      1313
+    ]
   }
 ]
