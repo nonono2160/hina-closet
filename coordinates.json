@@ -4767,5 +4767,27 @@
       1499,
       1500
     ]
+  },
+  {
+    "id": "bulk-lace-cape-velvet-coat-dress-20261212",
+    "gender": "women",
+    "name": "レースケープ風ベルベットコートワンピース",
+    "season": "秋",
+    "description": "ケープ風デザインに金ボタンをあしらった、気品あるヴィクトリアン調のベルベットコートワンピース。二段レースケープと白レース縁の丸襟、首元リボン、ビジューバックルベルトでクラシカルにまとめ、シアーレースタイツとエナメルTストラップパンプス、がま口レースハンドバッグ（右手持ち）、ベロアリボンカチューシャとカメオピアスを合わせました。秋のお出かけや観劇、特別な日の装いにおすすめです。",
+    "img": "images/coord-bulk-lace-cape-velvet-coat-dress-20261212.png",
+    "catalog": "images/catalog-bulk-lace-cape-velvet-coat-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lace-cape-velvet-coat-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1501,
+      1502,
+      1503,
+      1504,
+      1505,
+      1506,
+      1507,
+      1508
+    ]
   }
 ]
