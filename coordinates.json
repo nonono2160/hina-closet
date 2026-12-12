@@ -4494,5 +4494,28 @@
       1420,
       1421
     ]
+  },
+  {
+    "id": "bulk-mens-shaggy-mohair-cardigan-20261212",
+    "gender": "men",
+    "name": "シャギーモヘヤカーディガン×グラフィックT＆ワイドデニム",
+    "season": "秋",
+    "description": "淡いブルーのシャギーモヘヤカーディガンに白グラフィックTを合わせた、アンニュイで華やかな秋のK-POPカジュアル。黒ワイドデニムで引き締めて甘くなりすぎず、厚底スニーカーと黒ミニショルダー（左肩斜め掛け）でストリート感をキープ。カーディガンは前開き・前閉じ・なしの3WAYで着回せます。",
+    "img": "images/coord-bulk-mens-shaggy-mohair-cardigan-20261212.png",
+    "catalog": "images/catalog-bulk-mens-shaggy-mohair-cardigan-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-shaggy-mohair-cardigan-20261212-none.png",
+      "open": "images/coord-bulk-mens-shaggy-mohair-cardigan-20261212-open.png",
+      "closed": "images/coord-bulk-mens-shaggy-mohair-cardigan-20261212-closed.png"
+    },
+    "itemIds": [
+      1422,
+      1423,
+      1424,
+      1425,
+      1426,
+      1427,
+      1428
+    ]
   }
 ]
