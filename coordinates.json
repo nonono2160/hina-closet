@@ -4178,5 +4178,27 @@
       1324,
       1325
     ]
+  },
+  {
+    "id": "bulk-lavender-black-lolita-20261212",
+    "gender": "women",
+    "name": "ラベンダーブラックロリータコーデ",
+    "season": "秋",
+    "description": "ラベンダー×ブラックのロリータコーデ。黒レースフリルブラウスにラベンダーレースのボリュームスカートを合わせ、首元リボンとレースチョーカー、ヘッドドレス、リボンアクセサリーセットで華やかに。レースソックスと厚底ブーツで足元まで統一しました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-lavender-black-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-black-lolita-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-black-lolita-20261212-closed.png"
+    },
+    "itemIds": [
+      1326,
+      1327,
+      1328,
+      1329,
+      1330,
+      1331,
+      1332,
+      1333
+    ]
   }
 ]
