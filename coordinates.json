@@ -3360,5 +3360,25 @@
       1082,
       1083
     ]
+  },
+  {
+    "id": "bulk-pistachio-empire-lace-dress-20261212",
+    "gender": "women",
+    "name": "ピスタチオ・エンパイアレースドレス",
+    "season": "通年",
+    "description": "繊細なピスタチオレースとシフォンが織りなす、特別な日に華やぐ上品エンパイアドレスのコーデ。優しいピスタチオグリーンと上質レースで上品フェミニンに、高めのウエストリボンで美スタイルを演出。両手にホワイト×グリーンのフラワーブーケを持ち、シャンパンパンプスとパールアクセサリーで仕上げました。結婚式お呼ばれや謝恩会、ガーデンパーティー、特別な日のディナーにおすすめです。",
+    "img": "images/coord-bulk-pistachio-empire-lace-dress-20261212.png",
+    "catalog": "images/catalog-bulk-pistachio-empire-lace-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pistachio-empire-lace-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1084,
+      1085,
+      1086,
+      1087,
+      1088,
+      1089
+    ]
   }
 ]
