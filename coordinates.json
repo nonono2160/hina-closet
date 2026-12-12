@@ -4200,5 +4200,24 @@
       1332,
       1333
     ]
+  },
+  {
+    "id": "bulk-pink-accent-lolita-20261212",
+    "gender": "women",
+    "name": "ピンクアクセントロリータコーデ",
+    "season": "秋",
+    "description": "黒ワンピースにダスティピンクのレースとリボンを効かせた秋のロリータコーデ。ピンクレースのカチューシャ、キルティングバッグ、厚底ブーツで甘さと存在感を両立。寸法は推定・仮想設計値です。",
+    "img": "images/coord-bulk-pink-accent-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-pink-accent-lolita-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-accent-lolita-20261212-none.png"
+    },
+    "itemIds": [
+      1334,
+      1335,
+      1336,
+      1337,
+      1338
+    ]
   }
 ]
