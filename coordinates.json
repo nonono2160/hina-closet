@@ -3642,5 +3642,28 @@
       1160,
       1161
     ]
+  },
+  {
+    "id": "bulk-oversize-ma1-parachute-cargo-20261212",
+    "gender": "women",
+    "name": "オーバーサイズMA-1×パラシュートカーゴパンツ",
+    "season": "冬",
+    "description": "ボリューム感あるダークアーミーのMA-1に黒パラシュートカーゴパンツを合わせた、ストリート感あふれる冬のミリタリーテックコーデ。インナーはタイトな黒リブトップスでメリハリを付け、厚底コンバットブーツとシルバーチョーカー、黒ビーニーで仕上げます。ナイロンボディバッグは右肩から斜め掛けです。モデルは160cm基準です。",
+    "img": "images/coord-bulk-oversize-ma1-parachute-cargo-20261212.png",
+    "catalog": "images/catalog-bulk-oversize-ma1-parachute-cargo-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-oversize-ma1-parachute-cargo-20261212-closed.png",
+      "open": "images/coord-bulk-oversize-ma1-parachute-cargo-20261212-open.png",
+      "none": "images/coord-bulk-oversize-ma1-parachute-cargo-20261212-none.png"
+    },
+    "itemIds": [
+      1162,
+      1163,
+      1164,
+      1165,
+      1166,
+      1167,
+      1168
+    ]
   }
 ]
