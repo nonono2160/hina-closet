@@ -3504,5 +3504,28 @@
       1118,
       1119
     ]
+  },
+  {
+    "id": "bulk-racing-riders-black-cargo-20261212",
+    "gender": "women",
+    "name": "レーシングライダース×ブラックカーゴパンツ",
+    "season": "秋",
+    "description": "モノトーンのレーシングライダースに黒カーゴパンツを合わせた、スポーティ＆タフなクールストリート。ブラック×ホワイトのカラーブロックブルゾンとマルチポケットカーゴ、厚底コンバットブーツで足元に重心を置き、シルバーチェーンチョーカーとスタッズリングでエッジを効かせました。バッグは左肩斜め掛けです。秋のお出かけやライブ、ストリートスタイルにおすすめです。",
+    "img": "images/coord-bulk-racing-riders-black-cargo-20261212.png",
+    "catalog": "images/catalog-bulk-racing-riders-black-cargo-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-racing-riders-black-cargo-20261212-none.png",
+      "open": "images/coord-bulk-racing-riders-black-cargo-20261212-open.png",
+      "closed": "images/coord-bulk-racing-riders-black-cargo-20261212-closed.png"
+    },
+    "itemIds": [
+      1120,
+      1121,
+      1122,
+      1123,
+      1124,
+      1125,
+      1126
+    ]
   }
 ]
