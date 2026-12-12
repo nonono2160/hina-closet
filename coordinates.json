@@ -3341,5 +3341,24 @@
       1077,
       1078
     ]
+  },
+  {
+    "id": "bulk-ice-blue-fairy-dress-20261212",
+    "gender": "women",
+    "name": "アイスブルー・フェアリードレス",
+    "season": "通年",
+    "description": "繊細なレースと煌めく多層チュールのアイスブルーロングドレスに、クリスタルカチューシャとドロップピアス、シルバーグリッターパンプスを合わせた特別な日のドレスコーデ。ホワイト×アイスブルーのフラワーブーケを右手に持ち、結婚式お呼ばれ、謝恩会、ホテルパーティーなど晴れの日に妖精のような透明感を演出します。バッグは使用しません。",
+    "img": "images/coord-bulk-ice-blue-fairy-dress-20261212.png",
+    "catalog": "images/catalog-bulk-ice-blue-fairy-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-ice-blue-fairy-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1079,
+      1080,
+      1081,
+      1082,
+      1083
+    ]
   }
 ]
