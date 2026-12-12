@@ -4239,5 +4239,25 @@
       1343,
       1344
     ]
+  },
+  {
+    "id": "bulk-black-lace-girly-mix-20261212",
+    "gender": "women",
+    "name": "ブラックレースガーリーミックスコーデ",
+    "season": "秋",
+    "description": "ブラック×レースで甘さをプラスし、ミニ丈や厚底ブーツで辛口に振ることで大人可愛いガーリーミックスに。レースブラウスとギャザーミニスカート、シアータイツ、チェーンバッグ、厚底ブーツに首元リボンを添えた秋コーデです。バッグは左肩に掛けています。",
+    "img": "images/coord-bulk-black-lace-girly-mix-20261212.png",
+    "catalog": "images/catalog-bulk-black-lace-girly-mix-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-lace-girly-mix-20261212-closed.png"
+    },
+    "itemIds": [
+      1345,
+      1346,
+      1347,
+      1348,
+      1349,
+      1350
+    ]
   }
 ]
