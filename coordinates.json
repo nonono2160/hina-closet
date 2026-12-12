@@ -4583,5 +4583,24 @@
       1445,
       1446
     ]
+  },
+  {
+    "id": "bulk-pink-long-lace-ribbon-20261212",
+    "gender": "women",
+    "name": "ピンク長袖レースリボンコーデ",
+    "season": "秋",
+    "description": "上品なレースとリボンが可愛らしいピンク長袖ブラウスに、コルセット風ハイウエストの黒フリルミニスカートを合わせたコーデ。胸元の黒リボンブローチとヘアリボン、レースアップブーツで甘さと引き締めのバランスを取った、秋のガーリースタイルです。",
+    "img": "images/coord-bulk-pink-long-lace-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-pink-long-lace-ribbon-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-long-lace-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1447,
+      1448,
+      1449,
+      1450,
+      1451
+    ]
   }
 ]
