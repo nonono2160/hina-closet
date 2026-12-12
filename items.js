@@ -52624,5 +52624,276 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1561,
+    "img": "images/1561.png",
+    "variants": {
+      "open": {
+        "img": "images/1561-open.png"
+      }
+    },
+    "bulkKey": "border-hood-purple-ribbon-boots:border-hood-parka",
+    "gender": "women",
+    "name": "ボーダーフードパーカー",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 60,
+    "color": "ラベンダーパープル×ブラック",
+    "season": "秋",
+    "description": "ラベンダーパープルとブラックの横ボーダー編みのフード付き前開きニットパーカー（カーディガン）。ボタン開閉、パッチポケット、リブ袖口・裾。想定素材：アクリル混ニット。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "肩幅": 52,
+      "着丈": 72,
+      "袖丈": 56
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 49.4,
+        "着丈": 68.4,
+        "袖丈": 53.2
+      },
+      "M": {
+        "肩幅": 52,
+        "着丈": 72,
+        "袖丈": 56
+      },
+      "L": {
+        "肩幅": 54.6,
+        "着丈": 75.6,
+        "袖丈": 58.8
+      },
+      "LL": {
+        "肩幅": 57.2,
+        "着丈": 79.2,
+        "袖丈": 61.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1562,
+    "img": "images/1562.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:lace-camisole",
+    "gender": "women",
+    "name": "レースキャミソール（袖なし）",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "袖なし・ノースリーブのレース縁キャミソール。細ストラップ、胸元にラベンダーの小リボン。想定素材：ポリエステルジャージーとレース。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "肩幅": 28,
+      "着丈": 48
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 26.6,
+        "着丈": 45.6
+      },
+      "M": {
+        "肩幅": 28,
+        "着丈": 48
+      },
+      "L": {
+        "肩幅": 29.4,
+        "着丈": 50.4
+      },
+      "LL": {
+        "肩幅": 30.8,
+        "着丈": 52.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1563,
+    "img": "images/1563.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:tiered-mini-skirt",
+    "gender": "women",
+    "name": "ティアードミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "下半身",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "3段ティアードフリルと裾レースのミニスカート。ウエストにラベンダーリボン。想定素材：ポリエステルシフォン。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 39.9
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 42
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 44.1
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 46.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1564,
+    "img": "images/1564.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:ribbon-fur-boots",
+    "gender": "women",
+    "name": "リボンファー厚底ブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 20,
+    "color": "パープル",
+    "season": "秋",
+    "description": "パープルのファー付き厚底ブーツ。黒サテンリボンの編み上げ。想定素材：スエード調合皮とフェイクファー、ヒール約6cm（推定）。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1565,
+    "img": "images/1565.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:plush-mini-bag",
+    "gender": "women",
+    "name": "ぬいぐるみミニバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒猫モチーフのぬいぐるみミニハンドバッグ。耳にラベンダーリボン、モデル本人の右手で持つ着用。想定素材：ポリエステルボア。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 18,
+      "マチ": 9,
+      "持ち手の長さ": 28
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1566,
+    "img": "images/1566.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:cat-ear-hairclip",
+    "gender": "women",
+    "name": "猫耳ヘアクリップ",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "頭",
+    "layer": 80,
+    "color": "ブラック×ラベンダー",
+    "season": "秋",
+    "description": "黒ファー猫耳のヘアクリップ2個セット。内耳はラベンダー、根元に小リボン。想定素材：フェイクファーと金属クリップ。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "幅": 7,
+      "高さ": 8
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1567,
+    "img": "images/1567.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:lace-choker",
+    "gender": "women",
+    "name": "レースチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 75,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒レースのチョーカー。中央にパープルの雫型チャーム。想定素材：レースと合金、長さ約32cm（推定）。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "長さ": 32
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1568,
+    "img": "images/1568.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:heart-necklace",
+    "gender": "women",
+    "name": "ハートネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首",
+    "layer": 74,
+    "color": "シルバー×パープル",
+    "season": "秋",
+    "description": "シルバーチェーンにパープルハートのペンダント。想定素材：合金とガラス、長さ約42cm（推定）。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "長さ": 42
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1569,
+    "img": "images/1569.png",
+    "bulkKey": "border-hood-purple-ribbon-boots:border-socks",
+    "gender": "women",
+    "name": "ボーダーソックス",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 15,
+    "color": "ラベンダー×ブラック",
+    "season": "秋",
+    "description": "ラベンダーとブラックの横ボーダー膝下ソックス左右一組。つま先・かかと一体型。想定素材：綿混ニット、丈約38cm（推定）。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "sizes": {
+      "丈": 38
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

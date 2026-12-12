@@ -4929,5 +4929,30 @@
       1559,
       1560
     ]
+  },
+  {
+    "id": "bulk-border-hood-purple-ribbon-boots",
+    "gender": "women",
+    "name": "ボーダーフードカーデ×パープルリボンブーツ",
+    "season": "秋",
+    "description": "ラベンダーパープル×ブラックのボーダーフードニットに黒ティアードミニとパープルのリボンファーブーツを合わせた秋コーデ。猫耳クリップとぬいぐるみバッグで大人かわいいサブカル感をプラス。バッグはモデル本人の右手持ち。基準モデル160cm・靴23.5cm。寸法は架空商品の推定・仮想設計値であり実測値ではありません。想定素材も設計上の想定です。",
+    "img": "images/coord-bulk-border-hood-purple-ribbon-boots.png",
+    "catalog": "images/catalog-bulk-border-hood-purple-ribbon-boots.jpg",
+    "views": {
+      "none": "images/coord-bulk-border-hood-purple-ribbon-boots-none.png",
+      "open": "images/coord-bulk-border-hood-purple-ribbon-boots-open.png",
+      "closed": "images/coord-bulk-border-hood-purple-ribbon-boots-closed.png"
+    },
+    "itemIds": [
+      1561,
+      1562,
+      1563,
+      1564,
+      1565,
+      1566,
+      1567,
+      1568,
+      1569
+    ]
   }
 ]
