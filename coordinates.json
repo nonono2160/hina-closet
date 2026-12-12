@@ -4341,5 +4341,25 @@
       1373,
       1374
     ]
+  },
+  {
+    "id": "bulk-white-black-lace-20261212",
+    "gender": "women",
+    "name": "ホワイトブラックレースコーデ",
+    "season": "秋",
+    "description": "白のブラウスにブラックのレースとリボンで甘く引き締めた、大人可愛いモノトーンコーデ。レースリボンブラウスとレースミニスカートに、シアータイツと厚底ブーツ、右肩に掛けたショルダーバッグと首元リボンを合わせました。",
+    "img": "images/coord-bulk-white-black-lace-20261212.png",
+    "catalog": "images/catalog-bulk-white-black-lace-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-black-lace-20261212-closed.png"
+    },
+    "itemIds": [
+      1375,
+      1376,
+      1377,
+      1378,
+      1379,
+      1380
+    ]
   }
 ]
