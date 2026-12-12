@@ -4361,5 +4361,25 @@
       1379,
       1380
     ]
+  },
+  {
+    "id": "bulk-white-ribbon-black-frill-20261212",
+    "gender": "women",
+    "name": "ホワイトリボンブラックフリルコーデ",
+    "season": "秋",
+    "description": "上品な白リボンとブラックの甘辛バランスで、大人可愛いを叶える秋のコーディネート。ボウタイブラウスとフリルミニスカートにシアータイツと厚底ブーツを合わせ、チェーンバッグは左肩に掛けます。",
+    "img": "images/coord-bulk-white-ribbon-black-frill-20261212.png",
+    "catalog": "images/catalog-bulk-white-ribbon-black-frill-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-ribbon-black-frill-20261212-closed.png"
+    },
+    "itemIds": [
+      1381,
+      1382,
+      1383,
+      1384,
+      1385,
+      1386
+    ]
   }
 ]
