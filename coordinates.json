@@ -4098,5 +4098,25 @@
       1300,
       1301
     ]
+  },
+  {
+    "id": "bulk-red-black-lolita-20261212",
+    "gender": "women",
+    "name": "レッドブラックロリータコーデ",
+    "season": "秋",
+    "description": "ブラック×ボルドーのクラシカルロリータコーデ。レースヨークのロングワンピースに胸元リボンブローチ、レースヘッドドレスとレースカフスを合わせ、右手にレースリボンバッグを持ち、厚底レースアップブーツで締めました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-red-black-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-red-black-lolita-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-red-black-lolita-20261212-closed.png"
+    },
+    "itemIds": [
+      1302,
+      1303,
+      1304,
+      1305,
+      1306,
+      1307
+    ]
   }
 ]
