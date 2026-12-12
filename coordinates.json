@@ -3665,5 +3665,28 @@
       1167,
       1168
     ]
+  },
+  {
+    "id": "bulk-long-trench-coat-black-flare-20261212",
+    "gender": "women",
+    "name": "ロングトレンチコート×ブラックフレアパンツ",
+    "season": "秋",
+    "description": "深みのあるオリーブカーキのロングトレンチに黒のフレアパンツを合わせた、歩く姿も美しいハンサムモード。オールブラックのインナーで縦ラインを強調し、ポインテッドトゥで足元をシャープに仕上げました。バッグは左肩斜め掛け。",
+    "img": "images/coord-bulk-long-trench-coat-black-flare-20261212.png",
+    "catalog": "images/catalog-bulk-long-trench-coat-black-flare-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-long-trench-coat-black-flare-20261212-closed.png",
+      "open": "images/coord-bulk-long-trench-coat-black-flare-20261212-open.png",
+      "none": "images/coord-bulk-long-trench-coat-black-flare-20261212-none.png"
+    },
+    "itemIds": [
+      1169,
+      1170,
+      1171,
+      1172,
+      1173,
+      1174,
+      1175
+    ]
   }
 ]
