@@ -3959,5 +3959,26 @@
       1259,
       1260
     ]
+  },
+  {
+    "id": "bulk-red-accent-gosuloli-20261212",
+    "gender": "women",
+    "name": "レッドアクセントゴスロリコーデ",
+    "season": "秋",
+    "description": "深みのあるバーガンディレッドをリボンや裾に効かせた黒レースのゴシックロリータコーデ。フリルティアードのレースワンピースにヘッドドレス、レースチョーカーと首元リボン、レースタイツを合わせ、左肩掛けのレースバッグと厚底ブーツで締めました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-red-accent-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-red-accent-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-red-accent-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1261,
+      1262,
+      1263,
+      1264,
+      1265,
+      1266,
+      1267
+    ]
   }
 ]
