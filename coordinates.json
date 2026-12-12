@@ -3444,5 +3444,25 @@
       1106,
       1107
     ]
+  },
+  {
+    "id": "bulk-mens-gray-long-coat-20261212",
+    "gender": "men",
+    "name": "グレーロングコートコーデ",
+    "season": "冬",
+    "description": "グレーのロングコートにブラックトーンでまとめた、洗練された大人の冬コーデ。黒タートルネックニットと黒テーパードパンツ、黒レザーアンクルブーツで全体を統一し、シンプルながら存在感のあるシルエットで上品さとクールさを両立します。コートは前開き・前閉じの両方で楽しめ、インナーを替えて表情を変える着こなしもおすすめです。",
+    "img": "images/coord-bulk-mens-gray-long-coat-20261212.png",
+    "catalog": "images/catalog-bulk-mens-gray-long-coat-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-gray-long-coat-20261212-none.png",
+      "open": "images/coord-bulk-mens-gray-long-coat-20261212-open.png",
+      "closed": "images/coord-bulk-mens-gray-long-coat-20261212-closed.png"
+    },
+    "itemIds": [
+      1108,
+      1109,
+      1110,
+      1111
+    ]
   }
 ]
