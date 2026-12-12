@@ -4836,5 +4836,31 @@
       1524,
       1525
     ]
+  },
+  {
+    "id": "bulk-lavender-knit-cardigan-border-layered-20261213",
+    "gender": "women",
+    "name": "ラベンダーニットカーデ×ボーダーレイヤードコーデ",
+    "season": "秋",
+    "description": "淡いラベンダーのロングニットカーデに、白×黒ボーダーTと黒プリーツミニを重ねた秋のレイヤードコーデ。星柄レッグウォーマーとレースソックスの重ね履き、猫耳ヘアクリップとぬいぐるみミニバッグ（右手持ち）で、甘さとストリート感を両立しました。基準モデルは成人女性160cm・靴23.5cmです。",
+    "img": "images/coord-bulk-lavender-knit-cardigan-border-layered-20261213.png",
+    "catalog": "images/catalog-bulk-lavender-knit-cardigan-border-layered-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-lavender-knit-cardigan-border-layered-20261213-none.png",
+      "open": "images/coord-bulk-lavender-knit-cardigan-border-layered-20261213-open.png",
+      "closed": "images/coord-bulk-lavender-knit-cardigan-border-layered-20261213-closed.png"
+    },
+    "itemIds": [
+      1526,
+      1527,
+      1528,
+      1529,
+      1530,
+      1531,
+      1532,
+      1533,
+      1534,
+      1535
+    ]
   }
 ]

@@ -51541,5 +51541,328 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1526,
+    "img": "images/1526.png",
+    "variants": {
+      "open": {
+        "img": "images/1526-open.png"
+      }
+    },
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:lavender-knit-cardigan",
+    "gender": "women",
+    "name": "ラベンダーニットカーデ",
+    "cat": "トップス",
+    "sub": "カーディガン",
+    "position": "上半身",
+    "layer": 60,
+    "color": "ラベンダー",
+    "season": "秋",
+    "description": "淡いラベンダーのロングニットカーディガン。Vネックに白いパール風ボタンを並べ、袖口と裾はリブ編みで仕上げました。前開き・前閉じの両方で着用できます。着丈72cmは参考値、肩幅42cm・袖丈58cmは推定値です。想定素材：アクリル混ニット。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "肩幅": 42,
+      "着丈": 72,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 39.9,
+        "着丈": 68.4,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 42,
+        "着丈": 72,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 44.1,
+        "着丈": 75.6,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 46.2,
+        "着丈": 79.2,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1527,
+    "img": "images/1527.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:border-t",
+    "gender": "women",
+    "name": "ボーダーレイヤードTシャツ",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 40,
+    "color": "ホワイト×ブラック",
+    "season": "秋",
+    "description": "白地に黒の横ボーダーを配した長袖Tシャツ。胸元のラベンダーの星刺繍がポイントで、カーデの下に重ねるレイヤードコーデの主役です。着丈65cmは参考値、肩幅40cm・袖丈56cmは推定値です。想定素材：綿混天竺。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "肩幅": 40,
+      "着丈": 65,
+      "袖丈": 56
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 38,
+        "着丈": 61.8,
+        "袖丈": 53.2
+      },
+      "M": {
+        "肩幅": 40,
+        "着丈": 65,
+        "袖丈": 56
+      },
+      "L": {
+        "肩幅": 42,
+        "着丈": 68.2,
+        "袖丈": 58.8
+      },
+      "LL": {
+        "肩幅": 44,
+        "着丈": 71.5,
+        "袖丈": 61.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1528,
+    "img": "images/1528.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:pleats-mini-skirt",
+    "gender": "women",
+    "name": "プリーツミニスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "下半身",
+    "layer": 45,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "シャープなプリーツが揺れる黒のミニスカート。ロングカーデと合わせると裾からプリーツがのぞくバランスになります。総丈38cmは参考値、ウエスト64cmは推定値です。想定素材：ポリエステル。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 36.1
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 38
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 39.9
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1529,
+    "img": "images/1529.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:star-leg-warmers",
+    "gender": "women",
+    "name": "星柄レッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 35,
+    "color": "ブラック×ラベンダー",
+    "season": "秋",
+    "description": "つま先・かかとのない筒型レッグウォーマー（左右一組）。黒地にラベンダーと白の星柄、下部はラベンダーのリブ編みです。レースソックスの上から重ねて着用します。筒丈38cmは推定値です。想定素材：アクリル混ニット。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "筒丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "筒丈": 36.1
+      },
+      "M": {
+        "筒丈": 38
+      },
+      "L": {
+        "筒丈": 39.9
+      },
+      "LL": {
+        "筒丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1530,
+    "img": "images/1530.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:platform-shoes",
+    "gender": "women",
+    "name": "プラットフォームシューズ",
+    "cat": "靴",
+    "sub": "パンプス",
+    "position": "足元",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "厚底プラットフォームにストラップとシルバーバックルを合わせたメリージェーン風シューズ。基準サイズ23.5cm、ヒール高は推定値です。想定素材：合成皮革。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1531,
+    "img": "images/1531.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:plush-mini-bag",
+    "gender": "women",
+    "name": "ぬいぐるみミニバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 70,
+    "color": "ラベンダー",
+    "season": "秋",
+    "description": "丸い猫顔のラベンダー色ぬいぐるみミニバッグ。モデルは右手に持って着用します。幅20cmは参考値、高さ18cm・マチ8cm・持ち手の長さ24cmは推定値です。想定素材：ポリエステルボア。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "幅": 20,
+      "高さ": 18,
+      "マチ": 8,
+      "持ち手の長さ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1532,
+    "img": "images/1532.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:cat-ear-hair-clips",
+    "gender": "women",
+    "name": "猫耳ヘアクリップ",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "頭",
+    "layer": 80,
+    "color": "ブラック×ラベンダー",
+    "season": "秋",
+    "description": "黒い猫耳にラベンダーの内耳を合わせたヘアクリップ（左右一組）。幅・高さは推定値です。想定素材：フェルト、金属クリップ。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "幅": 6,
+      "高さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1533,
+    "img": "images/1533.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:star-choker",
+    "gender": "women",
+    "name": "星チャームチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 75,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒ベルベットに小さなシルバーの星チャームを下げたチョーカー。首回り32cmは推定値です。想定素材：ベルベット、合金。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "首回り": 32
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1534,
+    "img": "images/1534.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:star-necklace",
+    "gender": "women",
+    "name": "星ペンダントネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首",
+    "layer": 74,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "細いシルバーチェーンに星ペンダントを合わせたネックレス。チョーカーと重ね付けします。チェーン長さ40cmは推定値です。想定素材：合金。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "チェーン長さ": 40
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1535,
+    "img": "images/1535.png",
+    "bulkKey": "lavender-knit-cardigan-border-layered-20261213:lace-socks",
+    "gender": "women",
+    "name": "レースソックス",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "足",
+    "layer": 30,
+    "color": "ホワイト",
+    "season": "秋",
+    "description": "つま先・足裏・かかとまで一体に編まれた白のレースソックス（左右一組）。履き口のレースフリルがレッグウォーマーの上からのぞきます。総丈22cmは推定値です。想定素材：綿混、レース。寸法は架空商品の設計値（推定値を含む）であり実測値ではありません。",
+    "sizes": {
+      "総丈": 22
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 20.9
+      },
+      "M": {
+        "総丈": 22
+      },
+      "L": {
+        "総丈": 23.1
+      },
+      "LL": {
+        "総丈": 24.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
