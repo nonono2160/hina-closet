@@ -4662,5 +4662,25 @@
       1466,
       1467
     ]
+  },
+  {
+    "id": "bulk-white-offshoulder-ribbon-20261212",
+    "gender": "women",
+    "name": "ホワイトオフショルダーリボンコーデ",
+    "season": "春",
+    "description": "白オフショルダーブラウスに黒の大きなリボンブローチとレースミニスカートを合わせた、春の大人かわいいモノトーンコーディネート。ロングブーツで脚元を引き締め、ヘアリボンとハートネックレスで上品に仕上げます。",
+    "img": "images/coord-bulk-white-offshoulder-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-white-offshoulder-ribbon-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-white-offshoulder-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1468,
+      1469,
+      1470,
+      1471,
+      1472,
+      1473
+    ]
   }
 ]
