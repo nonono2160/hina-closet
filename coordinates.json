@@ -3282,5 +3282,25 @@
       1060,
       1061
     ]
+  },
+  {
+    "id": "bulk-midnight-navy-star-dress-20261212",
+    "gender": "women",
+    "name": "ミッドナイトネイビー・スタードレス",
+    "season": "通年",
+    "description": "夜空にきらめく星を散りばめたミッドナイトネイビーのスターチュールドレスに、スターティアラ、ストラップパンプス、スターチャームピアス、ビジューブレスレットを合わせ、フローラルブーケをモデル右手に持った特別な日のドレスコーデ。結婚式お呼ばれ、謝恩会、ホテルディナー、パーティーにおすすめ。系統：ドレス／パーティー。バッグなし。",
+    "img": "images/coord-bulk-midnight-navy-star-dress-20261212.png",
+    "catalog": "images/catalog-bulk-midnight-navy-star-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-midnight-navy-star-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1062,
+      1063,
+      1064,
+      1065,
+      1066,
+      1067
+    ]
   }
 ]
