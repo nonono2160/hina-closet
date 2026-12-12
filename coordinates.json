@@ -4682,5 +4682,24 @@
       1472,
       1473
     ]
+  },
+  {
+    "id": "bulk-black-short-ribbon-20261212",
+    "gender": "women",
+    "name": "ブラック半袖リボンコーデ",
+    "season": "春",
+    "description": "黒×白レースのコントラストが映える大人かわいい春コーデ。白レース襟と縦のレースフリルが華やかな黒半袖ブラウスに、コルセット風ウエストとパールボタンが目を引く黒ハイウエストミニスカートを合わせ、胸元の大きな黒リボンブローチとヘアリボン、レースアップブーツで甘さと強さを両立しました。春のお出かけ・撮影・イベントにおすすめです。",
+    "img": "images/coord-bulk-black-short-ribbon-20261212.png",
+    "catalog": "images/catalog-bulk-black-short-ribbon-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-black-short-ribbon-20261212-closed.png"
+    },
+    "itemIds": [
+      1474,
+      1475,
+      1476,
+      1477,
+      1478
+    ]
   }
 ]
