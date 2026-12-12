@@ -4517,5 +4517,28 @@
       1427,
       1428
     ]
+  },
+  {
+    "id": "bulk-mens-tweed-short-jacket-20261212",
+    "gender": "men",
+    "name": "ツイードショートジャケット×オープンカラーシルキーシャツ",
+    "season": "秋",
+    "description": "短丈ツイードジャケットにシルキーシャツを合わせた、華やかさと色気を兼ね備えた秋のモダンプリンススタイル。ジャケットは前閉じ・前開き・なしの3WAYで楽しめ、シルバーチェーンとスクエアトゥブーツでシャープに締めました。バッグはモデル本人の右肩に掛けています。",
+    "img": "images/coord-bulk-mens-tweed-short-jacket-20261212.png",
+    "catalog": "images/catalog-bulk-mens-tweed-short-jacket-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-tweed-short-jacket-20261212-none.png",
+      "open": "images/coord-bulk-mens-tweed-short-jacket-20261212-open.png",
+      "closed": "images/coord-bulk-mens-tweed-short-jacket-20261212-closed.png"
+    },
+    "itemIds": [
+      1429,
+      1430,
+      1431,
+      1432,
+      1433,
+      1434,
+      1435
+    ]
   }
 ]
