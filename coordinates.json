@@ -5038,5 +5038,25 @@
       1592,
       1593
     ]
+  },
+  {
+    "id": "bulk-cable-vest-skirt-20261213",
+    "gender": "women",
+    "name": "ケーブルベストスカートコーデ",
+    "season": "秋",
+    "description": "クリームのケーブルニットベストに白ブラウスを重ね、ブラウンチェックのプリーツロングスカートを合わせたクラシックで上品な秋コーデ。ブラウンのレザーショルダーを左肩から斜め掛けし、クリームソックスとレースアップシューズでまとめました。ファッション系統：クラシックフェミニン／大人かわいい。",
+    "img": "images/coord-bulk-cable-vest-skirt-20261213.png",
+    "catalog": "images/catalog-bulk-cable-vest-skirt-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-cable-vest-skirt-20261213-none.png"
+    },
+    "itemIds": [
+      1594,
+      1595,
+      1596,
+      1597,
+      1598,
+      1599
+    ]
   }
 ]
