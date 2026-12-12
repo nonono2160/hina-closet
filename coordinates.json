@@ -4299,5 +4299,27 @@
       1361,
       1362
     ]
+  },
+  {
+    "id": "bulk-lavender-black-girly-mix-20261212",
+    "gender": "women",
+    "name": "ラベンダーブラックガーリーミックスコーデ",
+    "season": "秋",
+    "description": "ラベンダーのやさしい甘さとブラックの引き締め感をミックスしたガーリーコーデ。リボンとレースでときめきをプラスした、清楚で上品な秋のスタイルです。シアーカーディガンは前開きでも着られ、黒インナーとのコントラストが楽しめます。",
+    "img": "images/coord-bulk-lavender-black-girly-mix-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-black-girly-mix-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-lavender-black-girly-mix-20261212-none.png",
+      "open": "images/coord-bulk-lavender-black-girly-mix-20261212-open.png",
+      "closed": "images/coord-bulk-lavender-black-girly-mix-20261212-closed.png"
+    },
+    "itemIds": [
+      1363,
+      1364,
+      1365,
+      1366,
+      1367,
+      1368
+    ]
   }
 ]
