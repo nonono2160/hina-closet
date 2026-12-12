@@ -4138,5 +4138,25 @@
       1312,
       1313
     ]
+  },
+  {
+    "id": "bulk-pink-detail-lolita-20261212",
+    "gender": "women",
+    "name": "ピンクディテールロリータコーデ",
+    "season": "秋",
+    "description": "ピンクのリボンとレースを散りばめた、甘く上品な秋のロリータコーデ。黒を基調にすることで甘さを引き締め、大人っぽく落ち着いた印象に。リボンブローチは胸元、ヘッドドレスは頭、レース手袋は両手に着用。系統：ロリータ。基準モデル160cm・靴23.5cm。",
+    "img": "images/coord-bulk-pink-detail-lolita-20261212.png",
+    "catalog": "images/catalog-bulk-pink-detail-lolita-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-detail-lolita-20261212-closed.png"
+    },
+    "itemIds": [
+      1314,
+      1315,
+      1316,
+      1317,
+      1318,
+      1319
+    ]
   }
 ]
