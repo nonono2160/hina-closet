@@ -4427,5 +4427,26 @@
       1399,
       1400
     ]
+  },
+  {
+    "id": "bulk-mens-vintage-hoodie-cargo-20261212",
+    "gender": "men",
+    "name": "ヴィンテージルーズフーディ×ブラックワイドカーゴ",
+    "season": "秋",
+    "description": "ルーズなヴィンテージフーディに黒のワイドカーゴを合わせた、K-POP練習着風のこなれた秋のストリートコーデ。ビーニーとシルバーチェーンの小物使いでトレンド感を格上げし、足元は厚底チャンキースニーカーでバランスよく締めました。バッグは左肩斜め掛けです。",
+    "img": "images/coord-bulk-mens-vintage-hoodie-cargo-20261212.png",
+    "catalog": "images/catalog-bulk-mens-vintage-hoodie-cargo-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-mens-vintage-hoodie-cargo-20261212-closed.png"
+    },
+    "itemIds": [
+      1401,
+      1402,
+      1403,
+      1404,
+      1405,
+      1406,
+      1407
+    ]
   }
 ]
