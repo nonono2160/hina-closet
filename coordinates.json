@@ -3182,5 +3182,26 @@
       1032,
       1033
     ]
+  },
+  {
+    "id": "bulk-midwinter-beige-coat-girly-20261212",
+    "gender": "women",
+    "name": "真冬ベージュコートガーリーコーデ",
+    "season": "冬",
+    "description": "ベージュのロングコートに黒×クリームのチェックニットと黒ミニスカートを合わせ、黒タイツとベージュのサイドゴアブーツで仕上げた真冬の大人ガーリーコーデ。コートは前開き・前閉じの両方で着用でき、バッグは合わせていません。",
+    "img": "images/coord-bulk-midwinter-beige-coat-girly-20261212.png",
+    "catalog": "images/catalog-bulk-midwinter-beige-coat-girly-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-midwinter-beige-coat-girly-20261212-none.png",
+      "open": "images/coord-bulk-midwinter-beige-coat-girly-20261212-open.png",
+      "closed": "images/coord-bulk-midwinter-beige-coat-girly-20261212-closed.png"
+    },
+    "itemIds": [
+      1034,
+      1035,
+      1036,
+      1037,
+      1038
+    ]
   }
 ]
