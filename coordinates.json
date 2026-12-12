@@ -5121,5 +5121,27 @@
       1615,
       1616
     ]
+  },
+  {
+    "id": "bulk-brown-jacket-denim-skirt-20261213",
+    "gender": "women",
+    "name": "ブラウンジャケットデニムスカートコーデ",
+    "season": "秋",
+    "description": "ブラウンのテーラードジャケットにクリームのリボンブラウスとデニムロングスカートを合わせた秋の大人かわいいコーデ。ブラウンのベルト・レースアップブーツ・レザーショルダーバッグで色味を統一しました。バッグはモデル本人の左肩掛けです。寸法は推定の設計値であり実測値ではありません。",
+    "img": "images/coord-bulk-brown-jacket-denim-skirt-20261213.png",
+    "catalog": "images/catalog-bulk-brown-jacket-denim-skirt-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-brown-jacket-denim-skirt-20261213-none.png",
+      "open": "images/coord-bulk-brown-jacket-denim-skirt-20261213-open.png",
+      "closed": "images/coord-bulk-brown-jacket-denim-skirt-20261213-closed.png"
+    },
+    "itemIds": [
+      1617,
+      1618,
+      1619,
+      1620,
+      1621,
+      1622
+    ]
   }
 ]
