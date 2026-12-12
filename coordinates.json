@@ -4976,5 +4976,26 @@
       1576,
       1577
     ]
+  },
+  {
+    "id": "bulk-dark-green-coat-20261213",
+    "gender": "women",
+    "name": "ダークグリーンコートコーデ",
+    "season": "秋",
+    "description": "ダークグリーンのロングコートにクリームのタートルニットとグレーのワイドパンツを合わせた、大人エレガントな秋コーデ。ブラウンのローファーとレザーショルダーで温かみをプラス。バッグはモデル本人の右肩掛けです。",
+    "img": "images/coord-bulk-dark-green-coat-20261213.png",
+    "catalog": "images/catalog-bulk-dark-green-coat-20261213.jpg",
+    "views": {
+      "none": "images/coord-bulk-dark-green-coat-20261213-none.png",
+      "open": "images/coord-bulk-dark-green-coat-20261213-open.png",
+      "closed": "images/coord-bulk-dark-green-coat-20261213-closed.png"
+    },
+    "itemIds": [
+      1578,
+      1579,
+      1580,
+      1581,
+      1582
+    ]
   }
 ]
