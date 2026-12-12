@@ -3244,5 +3244,24 @@
       1050,
       1051
     ]
+  },
+  {
+    "id": "bulk-sheer-lace-mermaid-dress-20261212",
+    "gender": "women",
+    "name": "シアーレース・マーメイドドレス",
+    "season": "通年",
+    "description": "繊細な総レースと美しいマーメイドラインのアイボリードレス。シアーな長袖とイリュージョンネックライン、裾まで広がるトレーンで上品な大人レディに。カラーブーケは左手に持ち、ビジューのピアスとネックレスで顔まわりを華やかに。結婚式・披露宴や特別な記念日のパーティーにおすすめの通年コーデです。",
+    "img": "images/coord-bulk-sheer-lace-mermaid-dress-20261212.png",
+    "catalog": "images/catalog-bulk-sheer-lace-mermaid-dress-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-sheer-lace-mermaid-dress-20261212-closed.png"
+    },
+    "itemIds": [
+      1052,
+      1053,
+      1054,
+      1055,
+      1056
+    ]
   }
 ]
