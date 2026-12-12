@@ -3527,5 +3527,29 @@
       1125,
       1126
     ]
+  },
+  {
+    "id": "bulk-double-breast-coat-wide-slacks-20261212",
+    "gender": "women",
+    "name": "ダブルブレストコート×ワイドウールスラックス",
+    "season": "冬",
+    "description": "重厚なミッドナイトネイビーのダブルブレストコートに黒タートルとチャコールのワイドウールスラックスを合わせた、洗練された大人のハンサムスタイル。シルバーアクセサリーで品よく輝きを添え、スクエアレザートートは右手で持ちます。",
+    "img": "images/coord-bulk-double-breast-coat-wide-slacks-20261212.png",
+    "catalog": "images/catalog-bulk-double-breast-coat-wide-slacks-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-double-breast-coat-wide-slacks-20261212-closed.png",
+      "open": "images/coord-bulk-double-breast-coat-wide-slacks-20261212-open.png",
+      "none": "images/coord-bulk-double-breast-coat-wide-slacks-20261212-none.png"
+    },
+    "itemIds": [
+      1127,
+      1128,
+      1129,
+      1130,
+      1131,
+      1132,
+      1133,
+      1134
+    ]
   }
 ]
