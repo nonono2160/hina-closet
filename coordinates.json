@@ -4158,5 +4158,25 @@
       1318,
       1319
     ]
+  },
+  {
+    "id": "bulk-mint-sparkle-20261212",
+    "gender": "women",
+    "name": "ミントスパークルコーデ",
+    "season": "春",
+    "description": "きらめくミントグリーンで甘く透明感あふれる春のときめきコーデ。スパークルフリルブラウスとティアードフリルミニスカートのセットアップ風スタイルに、リボンソックスと厚底メリージェーン、ヘアリボンとクローバーネックレスをリンクさせました。",
+    "img": "images/coord-bulk-mint-sparkle-20261212.png",
+    "catalog": "images/catalog-bulk-mint-sparkle-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-mint-sparkle-20261212-closed.png"
+    },
+    "itemIds": [
+      1320,
+      1321,
+      1322,
+      1323,
+      1324,
+      1325
+    ]
   }
 ]
