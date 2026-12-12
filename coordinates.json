@@ -3857,5 +3857,26 @@
       1227,
       1228
     ]
+  },
+  {
+    "id": "bulk-pink-detail-gosuloli-20261212",
+    "gender": "women",
+    "name": "ピンクディテールゴスロリコーデ",
+    "season": "秋",
+    "description": "ブラックレースのゴシックロリータドレスに、ダスティピンクのリボンとクロスチャームのディテールを散りばめたコーデ。編み上げコルセット風フロントとティアードスカート、胸元ピンクリボン、ローズヘアアクセサリー、クロスチョーカー、レースカフスを合わせ、チェーンバッグは右手で持ち、厚底ブーツで締めました。秋のお出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-pink-detail-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-pink-detail-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-detail-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1229,
+      1230,
+      1231,
+      1232,
+      1233,
+      1234,
+      1235
+    ]
   }
 ]
