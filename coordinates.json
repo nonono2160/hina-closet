@@ -3688,5 +3688,30 @@
       1174,
       1175
     ]
+  },
+  {
+    "id": "bulk-oversize-tailored-wide-slacks-20261212",
+    "gender": "women",
+    "name": "オーバーサイズテーラード×ワイドスラックス",
+    "season": "秋",
+    "description": "ルーズなテーラードジャケットとピインストライプのワイドスラックスを合わせた、洗練された都会派ハンサムマニッシュ。白リブトップスで顔回りを明るくし、スクエアトゥブーツとレザートートで引き締めます。",
+    "img": "images/coord-bulk-oversize-tailored-wide-slacks-20261212.png",
+    "catalog": "images/catalog-bulk-oversize-tailored-wide-slacks-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-oversize-tailored-wide-slacks-20261212-closed.png",
+      "open": "images/coord-bulk-oversize-tailored-wide-slacks-20261212-open.png",
+      "none": "images/coord-bulk-oversize-tailored-wide-slacks-20261212-none.png"
+    },
+    "itemIds": [
+      1176,
+      1177,
+      1178,
+      1179,
+      1180,
+      1181,
+      1182,
+      1183,
+      1184
+    ]
   }
 ]
