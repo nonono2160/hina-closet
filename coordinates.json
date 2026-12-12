@@ -3484,5 +3484,25 @@
       1114,
       1115
     ]
+  },
+  {
+    "id": "bulk-mens-navy-long-coat-20261212",
+    "gender": "men",
+    "name": "ネイビーロングコートコーデ",
+    "season": "冬",
+    "description": "ネイビーのロングコートにブラックトーンのインナーとパンツ、レザーブーツを合わせた、洗練された大人のきれいめ冬コーデ。シンプルながら存在感のあるシルエットで上品さとクールさを両立します。",
+    "img": "images/coord-bulk-mens-navy-long-coat-20261212.png",
+    "catalog": "images/catalog-bulk-mens-navy-long-coat-20261212.jpg",
+    "views": {
+      "none": "images/coord-bulk-mens-navy-long-coat-20261212-none.png",
+      "open": "images/coord-bulk-mens-navy-long-coat-20261212-open.png",
+      "closed": "images/coord-bulk-mens-navy-long-coat-20261212-closed.png"
+    },
+    "itemIds": [
+      1116,
+      1117,
+      1118,
+      1119
+    ]
   }
 ]
