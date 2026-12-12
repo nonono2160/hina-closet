@@ -3919,5 +3919,26 @@
       1247,
       1248
     ]
+  },
+  {
+    "id": "bulk-pink-frill-gosuloli-20261212",
+    "gender": "women",
+    "name": "ピンクフリルゴスロリコーデ",
+    "season": "秋",
+    "description": "ダスティピンク×ブラックレースのゴシックロリータコーデ。黒レースフリルのティアードワンピースに胸元黒リボンとローズのヘッドドレス、レース手袋とレースタイツを合わせ、両手で持つハートチェーンバッグと厚底ブーツで締めました。甘く可憐に、気高く纏う秋のお出かけ・撮影・イベントにおすすめのコーデです。",
+    "img": "images/coord-bulk-pink-frill-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-pink-frill-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-frill-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1249,
+      1250,
+      1251,
+      1252,
+      1253,
+      1254,
+      1255
+    ]
   }
 ]
