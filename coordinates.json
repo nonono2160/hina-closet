@@ -3796,5 +3796,26 @@
       1208,
       1209
     ]
+  },
+  {
+    "id": "bulk-lavender-black-gosuloli-20261212",
+    "gender": "women",
+    "name": "ラベンダーブラックゴスロリコーデ",
+    "season": "秋",
+    "description": "黒レースブラウス×くすみラベンダーのティアードスカートに、首元とウエストのリボンをリンクさせた秋のゴシックロリータコーデ。黒レースのヘッドドレスと厚底ブーツで甘さの中に気高さをプラスしました。首元リボンとアクセサリーセットは取り外し可能です。",
+    "img": "images/coord-bulk-lavender-black-gosuloli-20261212.png",
+    "catalog": "images/catalog-bulk-lavender-black-gosuloli-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-lavender-black-gosuloli-20261212-closed.png"
+    },
+    "itemIds": [
+      1210,
+      1211,
+      1212,
+      1213,
+      1214,
+      1215,
+      1216
+    ]
   }
 ]
