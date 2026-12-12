@@ -4019,5 +4019,23 @@
       1277,
       1278
     ]
+  },
+  {
+    "id": "bulk-wine-red-frill-20261212",
+    "gender": "women",
+    "name": "ワインレッドフリルコーデ",
+    "season": "秋",
+    "description": "上品なレースとフリルの甘さをブラックのアクセントで大人っぽく。ワインレッドのロングフリルドレスに黒レースの長袖とアシンメトリーなフリルティアードを重ね、胸元の黒リボン、右手持ちの黒チェーンバッグ、黒の厚底ブーツで締めた秋のコーデです。お出かけや撮影、イベントにおすすめです。",
+    "img": "images/coord-bulk-wine-red-frill-20261212.png",
+    "catalog": "images/catalog-bulk-wine-red-frill-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-wine-red-frill-20261212-closed.png"
+    },
+    "itemIds": [
+      1279,
+      1280,
+      1281,
+      1282
+    ]
   }
 ]
