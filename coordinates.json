@@ -4789,5 +4789,30 @@
       1507,
       1508
     ]
+  },
+  {
+    "id": "bulk-purple-black-stadium-mini",
+    "gender": "women",
+    "name": "パープル×黒スタジャンミニコーデ",
+    "season": "秋",
+    "description": "パープル×ブラックのオーバーサイズスタジャンにチェックのティアードミニを合わせた、エッジの効いたストリート感あふれるサブカルゴシックスタイル。猫耳キャップとファーレッグウォーマーで遊び心をプラスし、フリンジバッグはモデル本人の左肩掛けです。",
+    "img": "images/coord-bulk-purple-black-stadium-mini.png",
+    "catalog": "images/catalog-bulk-purple-black-stadium-mini.jpg",
+    "views": {
+      "none": "images/coord-bulk-purple-black-stadium-mini-none.png",
+      "open": "images/coord-bulk-purple-black-stadium-mini-open.png",
+      "closed": "images/coord-bulk-purple-black-stadium-mini-closed.png"
+    },
+    "itemIds": [
+      1509,
+      1510,
+      1511,
+      1512,
+      1513,
+      1514,
+      1515,
+      1516,
+      1517
+    ]
   }
 ]
