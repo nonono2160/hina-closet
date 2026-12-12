@@ -3980,5 +3980,26 @@
       1266,
       1267
     ]
+  },
+  {
+    "id": "bulk-pink-black-lace-20261212",
+    "gender": "women",
+    "name": "ピンクブラックレースコーデ",
+    "season": "秋",
+    "description": "ピンクのリボンとレースをアクセントに取り入れた、ゴシックとロリータの融合コーデ。黒レース切替ワンピースにヘッドドレス、レースチョーカーと胸元ピンクリボン、黒レースリボンヘアクリップを合わせ、左手持ちのチェーンバッグと厚底レースアップブーツで締めました。甘さとダークさを絶妙にミックスした、上品で儚げな秋のスタイルです。",
+    "img": "images/coord-bulk-pink-black-lace-20261212.png",
+    "catalog": "images/catalog-bulk-pink-black-lace-20261212.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-black-lace-20261212-closed.png"
+    },
+    "itemIds": [
+      1268,
+      1269,
+      1270,
+      1271,
+      1272,
+      1273,
+      1274
+    ]
   }
 ]
