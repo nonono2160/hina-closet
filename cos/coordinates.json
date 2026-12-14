@@ -123,5 +123,27 @@
       50,
       51
     ]
+  },
+  {
+    "id": "bulk-hina-cos-ani-001",
+    "gender": "women",
+    "name": "猫耳ミケ",
+    "season": "通年",
+    "description": "HINA COS ANI-001「猫耳ミケ」。オリーブグリーンのチュニックにダークオリーブのフードケープ、ブラウンのショートパンツとミドルブーツ、猫耳としっぽを合わせた猫耳キャラクター完成衣装セット。地図は小道具のため付属しません。",
+    "img": "images/coord-bulk-hina-cos-ani-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-ani-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-ani-001-closed.png"
+    },
+    "itemIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ]
   }
 ]
