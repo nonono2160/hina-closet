@@ -202,5 +202,25 @@
       73,
       74
     ]
+  },
+  {
+    "id": "bulk-hina-cos-knt-001",
+    "gender": "women",
+    "name": "騎士シルヴァ",
+    "season": "通年",
+    "description": "HINA COS KNT-001「騎士シルヴァ」。白葉刺繍チュニックドレスに銀アーマーセット、緑葉模様マント、銀アーマーブーツ、緑ベルト、木剣を合わせた森の騎士の完成衣装セット。自然を護り、信義を貫く森の騎士。catalog.jpgはモデル全身のみの9:16表紙（文字・情報欄なし）で、Ver.1.2正式マスターの50:50配置とは異なる差異がある（PRODUCT_INFO.mdに記録、ZIP外）。",
+    "img": "images/coord-bulk-hina-cos-knt-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-knt-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-knt-001-closed.png"
+    },
+    "itemIds": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ]
   }
 ]
