@@ -245,5 +245,29 @@
       88,
       89
     ]
+  },
+  {
+    "id": "bulk-hina-cos-ori-001",
+    "gender": "women",
+    "name": "狐耳コハク",
+    "season": "通年",
+    "description": "HINA COS ORI-001「狐耳コハク」。銀白ロングヘアに白い狐耳、朱色の和装ローブ（金糸刺繍・鶴柄・前開き）、白い着物インナー、朱〜深紅グラデーションのレイヤード袴スカート、金茶の帯・サッシュ、白い狐のしっぽ、金箔の折り畳み扇子、草履と白足袋を合わせた狐耳キャラクター衣装の完成セット。基準モデル160cm・M・靴23.5cm。catalog.jpgはモデル全身のみの9:16表紙（文字・情報欄なし）で、Ver.1.2正式マスターの50:50配置とは異なる差異がある（PRODUCT_INFO.mdに記録、ZIP外）。",
+    "img": "images/coord-bulk-hina-cos-ori-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-ori-001.jpg",
+    "views": {
+      "open": "images/coord-bulk-hina-cos-ori-001-open.png",
+      "closed": "images/coord-bulk-hina-cos-ori-001-closed.png"
+    },
+    "itemIds": [
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
   }
 ]
