@@ -45,5 +45,24 @@
       9,
       10
     ]
+  },
+  {
+    "id": "bulk-hina-cos-ang-001",
+    "gender": "women",
+    "name": "天使セラ",
+    "season": "通年",
+    "description": "HINA COS ANG-001「天使セラ」。純白に金装飾を施したロングドレスに、柔らかな大羽根のセラフィムウィング、白金のアーマーブーツ、光を宿す聖杖、神聖さを示す光の輪ヘイローを合わせた完成衣装セット。",
+    "img": "images/coord-bulk-hina-cos-ang-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-ang-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-ang-001-closed.png"
+    },
+    "itemIds": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ]
   }
 ]
