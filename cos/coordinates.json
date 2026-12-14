@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "bulk-hina-cos-001",
+    "gender": "women",
+    "name": "桜の魔法少女",
+    "season": "春",
+    "description": "HINA COS No.001「桜の魔法少女」。白×ピンクの桜モチーフドレスに、桜の魔法の杖、ヘアリボン、チョーカー、アームカバー、ガーター、ニーソックス、Tストラップパンプスを合わせた完成衣装セット。季節は桜モチーフのため春とした。catalog.jpgは正式な9:16写真集の受領までの暫定版（マスター左側写真集部分の切り出し・整形）。",
+    "img": "images/coord-bulk-hina-cos-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-001-closed.png"
+    },
+    "itemIds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  }
+]
