@@ -222,5 +222,28 @@
       79,
       80
     ]
+  },
+  {
+    "id": "bulk-hina-cos-hc-003",
+    "gender": "women",
+    "name": "吸血姫レオノーラ",
+    "season": "秋",
+    "description": "HINA COS HC-003「吸血姫レオノーラ」。黒×深紅のゴシックな吸血姫衣装。バットカラーのケープ、ベルベットコルセット、アシンメトリーフリルスカート、黒薔薇ヘッドドレス、レースグローブ、赤く灯るランタン杖、編み上げロングブーツ、赤宝石チョーカー、ガーター一体レースストッキングの完成衣装セット。",
+    "img": "images/coord-bulk-hina-cos-hc-003.png",
+    "catalog": "images/catalog-bulk-hina-cos-hc-003.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-hc-003-closed.png"
+    },
+    "itemIds": [
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ]
   }
 ]
