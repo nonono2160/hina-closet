@@ -103,5 +103,25 @@
       44,
       45
     ]
+  },
+  {
+    "id": "bulk-hina-cos-occ-001",
+    "gender": "women",
+    "name": "メイドルナ",
+    "season": "通年",
+    "description": "HINA COS OCC-001「メイドルナ」。黒ロングワンピースに白フリルエプロン、ヘッドドレス、黒リボンタイ、白グローブ、黒ストラップパンプスを合わせたクラシカルメイド衣装の完成セット。基準モデル160cm・M・靴23.5cm。",
+    "img": "images/coord-bulk-hina-cos-occ-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-occ-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-occ-001-closed.png"
+    },
+    "itemIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ]
   }
 ]
