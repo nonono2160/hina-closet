@@ -84,5 +84,24 @@
       39,
       40
     ]
+  },
+  {
+    "id": "bulk-hina-cos-fan-001",
+    "gender": "women",
+    "name": "妖精ピクシー",
+    "season": "春",
+    "description": "HINA COS FAN-001「妖精ピクシー」。パステルグリーンの葉モチーフドレスに、半透明の妖精の羽、白い小花の花冠、フラワーワンド、両足の蔓アンクレットを合わせた完成衣装セット。裸足のため靴は含まれません。",
+    "img": "images/coord-bulk-hina-cos-fan-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-fan-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-fan-001-closed.png"
+    },
+    "itemIds": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ]
   }
 ]
