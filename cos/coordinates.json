@@ -64,5 +64,25 @@
       33,
       34
     ]
+  },
+  {
+    "id": "bulk-hina-cos-waf-002",
+    "gender": "women",
+    "name": "忍者カゲ",
+    "season": "通年",
+    "description": "HINA COS WAF-002「忍者カゲ」。影のように生きる、静かなる忍者。紺の忍者装束にフード、スカーフ、足袋ブーツ、革アームカバー、短剣クナイを合わせた完成衣装セット。女性160cm・M・靴23.5cm基準。",
+    "img": "images/coord-bulk-hina-cos-waf-002.png",
+    "catalog": "images/catalog-bulk-hina-cos-waf-002.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-waf-002-closed.png"
+    },
+    "itemIds": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ]
   }
 ]
