@@ -164,5 +164,23 @@
       63,
       64
     ]
+  },
+  {
+    "id": "bulk-hina-cos-sf-001",
+    "gender": "women",
+    "name": "サイバー戦士ネオン",
+    "season": "通年",
+    "description": "HINA COS SF-001「サイバー戦士ネオン」。未来都市を守る軽量・高機動型サイバー戦士。紺×銀のアーマースーツにショートケープとブーツ、青く発光するエネルギー・スタッフを合わせた完成衣装セット。基準モデル160cm・M・靴23.5cm。",
+    "img": "images/coord-bulk-hina-cos-sf-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-sf-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-sf-001-closed.png"
+    },
+    "itemIds": [
+      65,
+      66,
+      67,
+      68
+    ]
   }
 ]
