@@ -22,5 +22,28 @@
       9,
       10
     ]
+  },
+  {
+    "id": "bulk-hina-cos-002",
+    "gender": "women",
+    "name": "星の魔法少女",
+    "season": "春",
+    "description": "星の魔法少女。個別生成素材版。寸法は設計推定値。着用写真と細部の差あり。",
+    "img": "images/coord-bulk-hina-cos-002.png",
+    "catalog": "images/catalog-bulk-hina-cos-002.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-002-closed.png"
+    },
+    "itemIds": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
   }
 ]

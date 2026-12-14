@@ -303,5 +303,290 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 11,
+    "img": "images/11.png",
+    "bulkKey": "hina-cos-002:star-dress",
+    "gender": "women",
+    "name": "星の魔法少女ドレス",
+    "cat": "ワンピース",
+    "sub": "ドレス",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "胴体からスカートまで。付属の袖は左右上腕。 寸法は設計推定値。 左右各1本の白レース付きラベンダー肩紐を肩に掛ける。パフ袖は上腕に配置し、肩紐と袖の間は肌を見せる。肩紐の省略禁止。 胸元の星ボタン3個、腰中央のリボン、前短後長の段フリルを維持。編み上げや裾の星チャームを追加しない。",
+    "sizes": {
+      "肩幅": 34,
+      "着丈": 86,
+      "ウエスト": 64
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 32.3,
+        "着丈": 81.7,
+        "ウエスト": 60.8
+      },
+      "M": {
+        "肩幅": 34,
+        "着丈": 86,
+        "ウエスト": 64
+      },
+      "L": {
+        "肩幅": 35.7,
+        "着丈": 90.3,
+        "ウエスト": 67.2
+      },
+      "LL": {
+        "肩幅": 37.4,
+        "着丈": 94.6,
+        "ウエスト": 70.4
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 12,
+    "img": "images/12.png",
+    "bulkKey": "hina-cos-002:star-shoes",
+    "gender": "women",
+    "name": "星リボン厚底パンプス",
+    "cat": "靴",
+    "sub": "パンプス",
+    "position": "足",
+    "layer": 40,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "左右の足に各1、靴下の上。 寸法は設計推定値。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 13,
+    "img": "images/13.png",
+    "bulkKey": "hina-cos-002:star-hair-accessory",
+    "gender": "women",
+    "name": "星のヘアリボン",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "頭の左右にリボン、連結チェーンは髪に沿わせる。 寸法は設計推定値。",
+    "sizes": {
+      "幅": 10,
+      "長さ": 15
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 14,
+    "img": "images/14.png",
+    "bulkKey": "hina-cos-002:star-choker",
+    "gender": "women",
+    "name": "星チャームチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 60,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "首に1、星を正面。 寸法は設計推定値。",
+    "sizes": {
+      "首回り": 35,
+      "幅": 3
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 15,
+    "img": "images/15.png",
+    "bulkKey": "hina-cos-002:star-arm-covers",
+    "gender": "women",
+    "name": "レースアームカバー",
+    "cat": "腕アクセサリー",
+    "sub": "ブレスレット",
+    "position": "腕",
+    "layer": 55,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "左右の前腕に各1、手指は覆わない。 寸法は設計推定値。",
+    "sizes": {
+      "長さ": 28,
+      "筒回り": 22
+    },
+    "sizeVariants": {
+      "S": {
+        "長さ": 26.6,
+        "筒回り": 20.9
+      },
+      "M": {
+        "長さ": 28,
+        "筒回り": 22
+      },
+      "L": {
+        "長さ": 29.4,
+        "筒回り": 23.1
+      },
+      "LL": {
+        "長さ": 30.8,
+        "筒回り": 24.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 16,
+    "img": "images/16.png",
+    "bulkKey": "hina-cos-002:star-garter",
+    "gender": "women",
+    "name": "星リボンガーター",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "太もも",
+    "layer": 45,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "本人の左太ももに1、リボン正面。 寸法は設計推定値。",
+    "sizes": {
+      "太もも回り": 43,
+      "幅": 6
+    },
+    "sizeVariants": {
+      "S": {
+        "太もも回り": 40.9,
+        "幅": 5.7
+      },
+      "M": {
+        "太もも回り": 43,
+        "幅": 6
+      },
+      "L": {
+        "太もも回り": 45.1,
+        "幅": 6.3
+      },
+      "LL": {
+        "太もも回り": 47.3,
+        "幅": 6.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 17,
+    "img": "images/17.png",
+    "bulkKey": "hina-cos-002:star-knee-socks",
+    "gender": "women",
+    "name": "白レースニーソックス",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 30,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "左右の脚に各1、つま先まで覆う。 寸法は設計推定値。",
+    "sizes": {
+      "丈": 54,
+      "足長": 23.5
+    },
+    "sizeVariants": {
+      "S": {
+        "丈": 51.3,
+        "足長": 22.3
+      },
+      "M": {
+        "丈": 54,
+        "足長": 23.5
+      },
+      "L": {
+        "丈": 56.7,
+        "足長": 24.7
+      },
+      "LL": {
+        "丈": 59.4,
+        "足長": 25.9
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 18,
+    "img": "images/18.png",
+    "bulkKey": "hina-cos-002:star-wand",
+    "gender": "women",
+    "name": "星の魔法の杖",
+    "cat": "ファンタジー小物",
+    "sub": "魔法の杖",
+    "position": "右手",
+    "layer": 70,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "本人の右手に1、柄を握る。 寸法は設計推定値。",
+    "sizes": {
+      "全長": 36,
+      "幅": 10
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 19,
+    "img": "images/19.png",
+    "bulkKey": "hina-cos-002:star-earrings",
+    "gender": "women",
+    "name": "星イヤリング",
+    "cat": "耳アクセサリー",
+    "sub": "イヤリング",
+    "position": "耳",
+    "layer": 60,
+    "color": "ラベンダー・白・金",
+    "season": "春",
+    "description": "左右の耳に各1。 寸法は設計推定値。",
+    "sizes": {
+      "長さ": 4,
+      "幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
