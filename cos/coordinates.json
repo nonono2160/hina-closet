@@ -145,5 +145,24 @@
       58,
       59
     ]
+  },
+  {
+    "id": "bulk-hina-cos-prn-001",
+    "gender": "women",
+    "name": "氷の女王フリージア",
+    "season": "冬",
+    "description": "HINA COS PRN-001「氷の女王フリージア」。静寂を纏い、氷の王国を統べる優雅なる女王。白銀ロングガウンにファー縁ロングケープ、雪の結晶ティアラ、白ファーブーツ、ドロップイヤリングを合わせた完成衣装セット。",
+    "img": "images/coord-bulk-hina-cos-prn-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-prn-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-prn-001-closed.png"
+    },
+    "itemIds": [
+      60,
+      61,
+      62,
+      63,
+      64
+    ]
   }
 ]
