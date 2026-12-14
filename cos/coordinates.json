@@ -182,5 +182,25 @@
       67,
       68
     ]
+  },
+  {
+    "id": "bulk-hina-cos-waf-001",
+    "gender": "women",
+    "name": "巫女アヤメ",
+    "season": "通年",
+    "description": "HINA COS WAF-001「巫女アヤメ」。白地に赤縁の着物上と深紅の袴、白いヘアリボン、白い足袋ソックス、赤鼻緒の下駄、木製の神楽杖を合わせた巫女衣装の完成セット。伝統を重んじ、控えめで清楚な巫女姿。",
+    "img": "images/coord-bulk-hina-cos-waf-001.png",
+    "catalog": "images/catalog-bulk-hina-cos-waf-001.jpg",
+    "views": {
+      "closed": "images/coord-bulk-hina-cos-waf-001-closed.png"
+    },
+    "itemIds": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ]
   }
 ]
