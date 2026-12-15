@@ -5209,5 +5209,27 @@
       1641,
       1642
     ]
+  },
+  {
+    "id": "bulk-purple-border-offshoulder-corset-20261215",
+    "gender": "women",
+    "name": "紫ボーダーオフショル×コルセットプリーツ",
+    "season": "秋",
+    "description": "パープル×ブラックのボーダーニットにコルセットベルトと黒プリーツを合わせた、王道サブカルスタイル。肩出しのヘルシーな抜け感と、コルセットで絞ったウエスト、ボリュームのあるレッグウォーマーのバランスがポイント。バッグはモデル本人の右肩掛けです。季節はニットとレッグウォーマーの素材感から秋と判断しました。",
+    "img": "images/coord-bulk-purple-border-offshoulder-corset-20261215.png",
+    "catalog": "images/catalog-bulk-purple-border-offshoulder-corset-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-purple-border-offshoulder-corset-20261215-closed.png"
+    },
+    "itemIds": [
+      1643,
+      1644,
+      1645,
+      1646,
+      1647,
+      1648,
+      1649,
+      1650
+    ]
   }
 ]
