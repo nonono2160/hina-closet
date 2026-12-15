@@ -60805,5 +60805,275 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1817,
+    "img": "images/1817.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:black-catear-ribbon-hairclips",
+    "gender": "women",
+    "name": "ネコ耳ヘアクリップ（ピンクリボン）",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "頭",
+    "layer": 85,
+    "color": "ブラック×ピンク",
+    "season": "秋",
+    "description": "黒いファーのネコ耳にピンクリボンをあしらった左右1組のヘアクリップ。公式カテゴリにネコ耳区分がないため、ヘアアクセサリー／ヘアピンで代替登録。想定素材：フェイクファー・サテンリボン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 14,
+      "高さ": 7
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1818,
+    "img": "images/1818.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:silver-cross-earrings",
+    "gender": "women",
+    "name": "十字ピアス",
+    "cat": "耳アクセサリー",
+    "sub": "ピアス",
+    "position": "耳",
+    "layer": 80,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "アンティーク調シルバーの十字モチーフが揺れる左右1組のピアス。想定素材：合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "長さ": 5,
+      "幅": 3
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1819,
+    "img": "images/1819.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:black-lace-cross-choker",
+    "gender": "women",
+    "name": "十字チョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首元",
+    "layer": 75,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒レースのチョーカーにシルバーの十字ペンダントを下げたネックアクセサリー。想定素材：ポリエステルレース・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "首周り": 34,
+      "ペンダント長さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1820,
+    "img": "images/1820.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:pink-offshoulder-damage-knit",
+    "gender": "women",
+    "name": "ピンクオフショルダー ダメージニット",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "くすみピンクのオフショルダーニット。ほつれダメージ加工と縦の黒レース装飾、黒レース肩ストラップ付き長袖。コルセットベルトは独立商品として別登録し、本商品画像には含みません。想定素材：アクリル混ニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 48,
+      "着丈": 55,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 45.6,
+        "着丈": 52.2,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 48,
+        "着丈": 55,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 50.4,
+        "着丈": 57.8,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 52.8,
+        "着丈": 60.5,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1821,
+    "img": "images/1821.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:black-laceup-corset-belt",
+    "gender": "women",
+    "name": "黒コルセットベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 60,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "シルバーアイレットと編み上げレース、垂れるシルバーチェーンとサイドリボンが印象的な幅広ブラック合皮コルセットベルト。公式カテゴリにコルセット区分がないため、ベルト／ベルトで代替登録。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 18
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1822,
+    "img": "images/1822.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:black-tiered-mini-skirt-pink-ribbon",
+    "gender": "women",
+    "name": "黒ティアードミニスカート（ピンクリボン）",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 30,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "フリルティアードにピンクリボンと黒レース裾をあしらったブラックミニスカート。想定素材：ポリエステル・レース。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 39.9
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 42
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 44.1
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 46.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1823,
+    "img": "images/1823.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:black-studded-shoulder-bag",
+    "gender": "women",
+    "name": "黒スタッズショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "モデル本人の右肩に掛けて着用する、スタッズとバックル留めフラップが効いたブラック合皮サッチェル型ショルダーバッグ。肩掛け可能な長さのショルダーストラップ付き。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 20,
+      "マチ": 10,
+      "持ち手の長さ": 105
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1824,
+    "img": "images/1824.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:pink-black-border-leg-warmers",
+    "gender": "women",
+    "name": "ピンク黒ボーダーレッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 20,
+    "color": "ピンク×ブラック",
+    "season": "秋",
+    "description": "ピンク黒ボーダーのニットレッグウォーマー（左右1組）。筒型でつま先・かかとのない形状です。公式カテゴリにレッグウォーマー区分がないため、靴下・ストッキング／ソックスで代替登録。想定素材：アクリル混ニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "総丈": 40,
+      "履き口幅": 16
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 38,
+        "履き口幅": 15.2
+      },
+      "M": {
+        "総丈": 40,
+        "履き口幅": 16
+      },
+      "L": {
+        "総丈": 42,
+        "履き口幅": 16.8
+      },
+      "LL": {
+        "総丈": 44,
+        "履き口幅": 17.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1825,
+    "img": "images/1825.png",
+    "bulkKey": "pink-offshoulder-damage-corset-tiered-20261215:black-platform-buckle-boots",
+    "gender": "women",
+    "name": "黒厚底バックルブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "複数バックルストラップと編み上げが効いたブラック厚底プラットフォームブーツ。基準サイズ23.5cm。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 8
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

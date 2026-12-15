@@ -5649,5 +5649,28 @@
       1815,
       1816
     ]
+  },
+  {
+    "id": "bulk-pink-offshoulder-damage-corset-tiered-20261215",
+    "gender": "women",
+    "name": "ピンクオフショルダメージ×コルセットティアード",
+    "season": "秋",
+    "description": "ピンクオフショルダーダメージニットに黒コルセットベルトとティアードミニスカートを合わせた、ピンク×黒のゴシックサブカルスタイル。ネコ耳と十字チョーカー・十字ピアス、スタッズバッグ、ボーダーレッグウォーマーと厚底ブーツで甘さと毒気を両立。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-pink-offshoulder-damage-corset-tiered-20261215.png",
+    "catalog": "images/catalog-bulk-pink-offshoulder-damage-corset-tiered-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-offshoulder-damage-corset-tiered-20261215-closed.png"
+    },
+    "itemIds": [
+      1817,
+      1818,
+      1819,
+      1820,
+      1821,
+      1822,
+      1823,
+      1824,
+      1825
+    ]
   }
 ]
