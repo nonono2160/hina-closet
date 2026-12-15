@@ -59711,5 +59711,364 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1779,
+    "img": "images/1779.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:headdress",
+    "gender": "women",
+    "name": "ブラックレースヘッドドレス ピンクリボン付き",
+    "cat": "ヘアアクセサリー",
+    "sub": "カチューシャ",
+    "position": "頭",
+    "layer": 90,
+    "color": "ブラック×ピンク",
+    "season": "秋",
+    "description": "黒レースのフリルにパール調ビーズとサイドのピンクリボンをあしらったヘッドドレス。ヘッドドレスは公式分類のヘアアクセサリー／カチューシャとして登録。想定素材：レース、サテンリボン。寸法は設計推定値です。",
+    "sizes": {
+      "幅": 18,
+      "高さ": 9
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1780,
+    "img": "images/1780.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:earrings",
+    "gender": "women",
+    "name": "シルバークロスピアス",
+    "cat": "耳アクセサリー",
+    "sub": "ピアス",
+    "position": "耳",
+    "layer": 85,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "アンティーク調のクロスモチーフが揺れるピアス。想定素材：合金。寸法は設計推定値です。",
+    "sizes": {
+      "全長": 5.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1781,
+    "img": "images/1781.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:choker",
+    "gender": "women",
+    "name": "ブラックレースクロスチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 80,
+    "color": "ブラック×シルバー",
+    "season": "秋",
+    "description": "黒レースにシルバーのクロスペンダントを下げたチョーカー。想定素材：レース、合金。寸法は設計推定値です。",
+    "sizes": {
+      "首回り": 32,
+      "幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1782,
+    "img": "images/1782.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:lace-blouse",
+    "gender": "women",
+    "name": "ブラックレース長袖ブラウス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 10,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "花柄レースの透け感ある長袖とレース襟が上品なブラウス。想定素材：レース、ポリエステル。寸法は設計推定値です。",
+    "sizes": {
+      "肩幅": 38,
+      "着丈": 55,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 36.1,
+        "着丈": 52.2,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 38,
+        "着丈": 55,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 39.9,
+        "着丈": 57.8,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 41.8,
+        "着丈": 60.5,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1783,
+    "img": "images/1783.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:check-corset-top",
+    "gender": "women",
+    "name": "ピンクチェックノースリーブコルセットトップス 袖なし",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 40,
+    "color": "ピンク×ブラック",
+    "season": "秋",
+    "description": "ダスティピンク×黒チェックに安全ピンと3連レースアップ、ピンクフリル裾を配した袖なしコルセット風トップス。想定素材：ポリエステル、レース。寸法は設計推定値です。",
+    "sizes": {
+      "肩幅": 36,
+      "着丈": 52
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 34.2,
+        "着丈": 49.4
+      },
+      "M": {
+        "肩幅": 36,
+        "着丈": 52
+      },
+      "L": {
+        "肩幅": 37.8,
+        "着丈": 54.6
+      },
+      "LL": {
+        "肩幅": 39.6,
+        "着丈": 57.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1784,
+    "img": "images/1784.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:harness",
+    "gender": "women",
+    "name": "ブラックレザーチェストハーネス",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "胸元",
+    "layer": 50,
+    "color": "ブラック×シルバー",
+    "season": "秋",
+    "description": "シルバーのOリングとスタッズが効いた胸元ハーネス。ハーネスは公式分類のベルト／ベルト、position胸元として登録。想定素材：合成皮革、合金。寸法は設計推定値です。",
+    "sizes": {
+      "全長": 72,
+      "幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1785,
+    "img": "images/1785.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:tiered-skirt",
+    "gender": "women",
+    "name": "ピンクチェックティアードミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 30,
+    "color": "ピンク×ブラック",
+    "season": "秋",
+    "description": "チェック×ピンクフリル、黒フリル、ピンクフリルの3段ティアードミニスカート。想定素材：ポリエステル、レース。寸法は設計推定値です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 39.9
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 42
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 44.1
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 46.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1786,
+    "img": "images/1786.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:waist-chain",
+    "gender": "women",
+    "name": "シルバー2連ウエストチェーン",
+    "cat": "ベルト",
+    "sub": "ウエストチェーン",
+    "position": "ウエスト",
+    "layer": 55,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "腰元に2連で垂らすシルバーチェーン。想定素材：合金。寸法は設計推定値です。",
+    "sizes": {
+      "全長": 82
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1787,
+    "img": "images/1787.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:garter",
+    "gender": "women",
+    "name": "ピンクガーターストラップ",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "太もも",
+    "layer": 45,
+    "color": "ピンク×シルバー",
+    "season": "秋",
+    "description": "ストッキングを留めるピンクのガーターストラップ。ガーターは公式分類のベルト／ベルト、position太ももとして登録。想定素材：ゴム、合金。寸法は設計推定値です。",
+    "sizes": {
+      "全長": 15,
+      "幅": 2.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1788,
+    "img": "images/1788.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:stockings",
+    "gender": "women",
+    "name": "ブラックドット網タイツ ニーハイストッキング",
+    "cat": "靴下・ストッキング",
+    "sub": "ストッキング",
+    "position": "脚",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ドット柄の網目と黒レースの履き口が印象的なニーハイストッキング。つま先・かかと一体型。想定素材：ナイロン、ポリウレタン。寸法は設計推定値です。",
+    "sizes": {
+      "総丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 55.1
+      },
+      "M": {
+        "総丈": 58
+      },
+      "L": {
+        "総丈": 60.9
+      },
+      "LL": {
+        "総丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1789,
+    "img": "images/1789.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:boots",
+    "gender": "women",
+    "name": "ブラック厚底レースアップブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 60,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "厚底ソールにレースアップとバックルベルトを配したショートブーツ。厚底ブーツは公式分類の靴／ブーツとして登録。想定素材：合成皮革。寸法は設計推定値です。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1790,
+    "img": "images/1790.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:bag",
+    "gender": "women",
+    "name": "ブラックスタッズショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 70,
+    "color": "ブラック×シルバー",
+    "season": "秋",
+    "description": "フラップにシルバースタッズを配した肩掛けショルダーバッグ。モデル本人の右肩に掛けて着用。想定素材：合成皮革。寸法は設計推定値です。",
+    "sizes": {
+      "幅": 24,
+      "高さ": 18,
+      "マチ": 8,
+      "持ち手の長さ": 55
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1791,
+    "img": "images/1791.png",
+    "bulkKey": "pink-check-harness-tiered-skirt-20261215:ring",
+    "gender": "women",
+    "name": "シルバークロスリング 2点セット",
+    "cat": "指アクセサリー",
+    "sub": "リング",
+    "position": "指",
+    "layer": 65,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "小さなクロスモチーフと細身バンドのリング2点。想定素材：合金。寸法は設計推定値です。",
+    "sizes": {
+      "内径": 1.7
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
