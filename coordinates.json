@@ -6260,5 +6260,31 @@
       2034,
       2035
     ]
+  },
+  {
+    "id": "bulk-pink-zip-hoodie-black-tiered-mini-20261216",
+    "gender": "women",
+    "name": "ピンクジップパーカー×ブラックティアードミニ",
+    "season": "冬",
+    "description": "ラインストーン付きピンクオーバーサイズジップパーカーに、黒ハートキャミソールと3段レースの黒ティアードミニを合わせた甘辛ストリートカジュアル。スタッズ＆チェーンベルト、キルティングバッグ（モデル本人の右肩掛け・ピンクファーチャーム付き）、厚底ファー付きブーツ、ピンクサテンヘアリボン、ハートピアスと2連ハートネックレスで統一。パーカーは前開き・前閉じ・なしの3ビュー対応。季節は冬として登録。",
+    "img": "images/coord-bulk-pink-zip-hoodie-black-tiered-mini-20261216.png",
+    "catalog": "images/catalog-bulk-pink-zip-hoodie-black-tiered-mini-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-zip-hoodie-black-tiered-mini-20261216-none.png",
+      "open": "images/coord-bulk-pink-zip-hoodie-black-tiered-mini-20261216-open.png",
+      "closed": "images/coord-bulk-pink-zip-hoodie-black-tiered-mini-20261216-closed.png"
+    },
+    "itemIds": [
+      2036,
+      2037,
+      2038,
+      2039,
+      2040,
+      2041,
+      2042,
+      2043,
+      2044,
+      2045
+    ]
   }
 ]
