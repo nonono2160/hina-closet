@@ -5771,5 +5771,28 @@
       1867,
       1868
     ]
+  },
+  {
+    "id": "bulk-pink-border-damage-knit-pleats-20261215",
+    "gender": "women",
+    "name": "ピンクボーダーダメージニット×黒プリーツ",
+    "season": "秋",
+    "description": "ピンク×ブラックのダメージボーダーニットに黒プリーツスカートを合わせた、地雷系サブカルスタイル。網タイツとピンク黒ボーダーレッグウォーマーの重ね履き、ネコ耳とハートチョーカーで甘辛を効かせています。バッグはモデル本人の右肩掛けで、ピンクリボンチャームはバッグ本体に取り付けています。季節は秋です。",
+    "img": "images/coord-bulk-pink-border-damage-knit-pleats-20261215.png",
+    "catalog": "images/catalog-bulk-pink-border-damage-knit-pleats-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-border-damage-knit-pleats-20261215-closed.png"
+    },
+    "itemIds": [
+      1869,
+      1870,
+      1871,
+      1872,
+      1873,
+      1874,
+      1875,
+      1876,
+      1877
+    ]
   }
 ]
