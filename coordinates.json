@@ -5372,5 +5372,29 @@
       1700,
       1701
     ]
+  },
+  {
+    "id": "bulk-red-check-harness-tiered-skirt-20261215",
+    "gender": "women",
+    "name": "レッドチェックハーネス×ティアードスカート",
+    "season": "秋",
+    "description": "赤チェックのティアードワンピースに黒レースブラウスを重ね、ハーネスとコルセットベルトで引き締めたゴシックパンクスタイル。チェック上身頃とティアードスカートは一体のためワンピース1点として登録。ハートバッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-red-check-harness-tiered-skirt-20261215.png",
+    "catalog": "images/catalog-bulk-red-check-harness-tiered-skirt-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-red-check-harness-tiered-skirt-20261215-closed.png"
+    },
+    "itemIds": [
+      1702,
+      1703,
+      1704,
+      1705,
+      1706,
+      1707,
+      1708,
+      1709,
+      1710,
+      1711
+    ]
   }
 ]
