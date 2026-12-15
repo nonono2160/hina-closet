@@ -5231,5 +5231,30 @@
       1649,
       1650
     ]
+  },
+  {
+    "id": "bulk-cape-gothic-dress-frill-tiered-20261215",
+    "gender": "women",
+    "name": "ケープ付ゴシックワンピ×フリルティアード",
+    "season": "秋",
+    "description": "取り外し可能なレースケープとコルセット風ディテールがドーリーな、クラシカル＆ダークゴシックコーデ。白フリルブラウスと黒ティアードワンピの黒白シルエットに、ハートバッグと厚底シューズでエッジを効かせて。バッグはモデル本人の右肩掛けです。",
+    "img": "images/coord-bulk-cape-gothic-dress-frill-tiered-20261215.png",
+    "catalog": "images/catalog-bulk-cape-gothic-dress-frill-tiered-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-cape-gothic-dress-frill-tiered-20261215-none.png",
+      "open": "images/coord-bulk-cape-gothic-dress-frill-tiered-20261215-open.png",
+      "closed": "images/coord-bulk-cape-gothic-dress-frill-tiered-20261215-closed.png"
+    },
+    "itemIds": [
+      1651,
+      1652,
+      1653,
+      1654,
+      1655,
+      1656,
+      1657,
+      1658,
+      1659
+    ]
   }
 ]
