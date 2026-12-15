@@ -5947,5 +5947,32 @@
       1937,
       1938
     ]
+  },
+  {
+    "id": "bulk-big-zip-hoodie-check-pleats-20261215",
+    "gender": "women",
+    "name": "ビッグジップパーカー×チェックプリーツミニ",
+    "season": "秋",
+    "description": "オーバーサイズのピンクジップパーカーにくまプリントTシャツとチェックプリーツミニを合わせた、ゆるっと可愛くエッジの効いたストリートガーリースタイル。レッグウォーマーと厚底スニーカーで足元にボリュームを。バッグはモデル本人の左肩から斜め掛けし、バッグ本体は右腰です。季節は秋として登録。",
+    "img": "images/coord-bulk-big-zip-hoodie-check-pleats-20261215.png",
+    "catalog": "images/catalog-bulk-big-zip-hoodie-check-pleats-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-big-zip-hoodie-check-pleats-20261215-none.png",
+      "open": "images/coord-bulk-big-zip-hoodie-check-pleats-20261215-open.png",
+      "closed": "images/coord-bulk-big-zip-hoodie-check-pleats-20261215-closed.png"
+    },
+    "itemIds": [
+      1939,
+      1940,
+      1941,
+      1942,
+      1943,
+      1944,
+      1945,
+      1946,
+      1947,
+      1948,
+      1949
+    ]
   }
 ]
