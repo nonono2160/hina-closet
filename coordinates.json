@@ -6286,5 +6286,32 @@
       2044,
       2045
     ]
+  },
+  {
+    "id": "bulk-riders-jacket-check-frill-mini-20261216",
+    "gender": "women",
+    "name": "ライダースジャケット×チェックフリルミニ",
+    "season": "冬",
+    "description": "黒ライダースジャケットにピンク×黒チェックの3段フリルミニを合わせたロックテイストコーデ。ハートストーンのキャミソール、スタッズ＆チェーンベルト、キルティングバッグとピンクファーチャーム、厚底ファー付きブーツで甘さと辛さを両立。バッグは右手持ち。基準モデル160cm・M・靴23.5cm。",
+    "img": "images/coord-bulk-riders-jacket-check-frill-mini-20261216.png",
+    "catalog": "images/catalog-bulk-riders-jacket-check-frill-mini-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-riders-jacket-check-frill-mini-20261216-none.png",
+      "open": "images/coord-bulk-riders-jacket-check-frill-mini-20261216-open.png",
+      "closed": "images/coord-bulk-riders-jacket-check-frill-mini-20261216-closed.png"
+    },
+    "itemIds": [
+      2046,
+      2047,
+      2048,
+      2049,
+      2050,
+      2051,
+      2052,
+      2053,
+      2054,
+      2055,
+      2056
+    ]
   }
 ]

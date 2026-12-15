@@ -68146,5 +68146,337 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 2046,
+    "img": "images/2046.png",
+    "variants": {
+      "open": {
+        "img": "images/2046-open.png"
+      }
+    },
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:black-riders-jacket",
+    "gender": "women",
+    "name": "ブラックライダースジャケット",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 60,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "非対称ジップとワイドラペル、スナップボタン、ジップポケットが特徴のショート丈ライダースジャケット。前開き対応（image=前閉じ、openImage=前開き）。想定素材：合成皮革、ポリエステル裏地。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "肩幅": 38,
+      "着丈": 50,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 36.1,
+        "着丈": 47.5,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 38,
+        "着丈": 50,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 39.9,
+        "着丈": 52.5,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 41.8,
+        "着丈": 55,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2047,
+    "img": "images/2047.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:black-heart-camisole",
+    "gender": "women",
+    "name": "ブラックハートストーンキャミソール 袖なし",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ブラック×シルバー",
+    "season": "冬",
+    "description": "袖なし（ノースリーブ）のクロップドキャミソール。レースのネックラインとラインストーンのハートモチーフ付き（キャミソールの公式代替としてトップス／シャツに分類、袖丈は省略）。想定素材：綿混リブニット、レース。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "肩幅": 26,
+      "着丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 24.7,
+        "着丈": 36.1
+      },
+      "M": {
+        "肩幅": 26,
+        "着丈": 38
+      },
+      "L": {
+        "肩幅": 27.3,
+        "着丈": 39.9
+      },
+      "LL": {
+        "肩幅": 28.6,
+        "着丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2048,
+    "img": "images/2048.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:pink-check-frill-mini",
+    "gender": "women",
+    "name": "ピンク×ブラックチェックフリルミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "下半身",
+    "layer": 20,
+    "color": "ピンク×ブラック",
+    "season": "冬",
+    "description": "ピンク×ブラックのチェック柄3段フリルミニスカート。各段と裾に黒レース付き。想定素材：ポリエステルツイル、レース。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 36
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 34.2
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 36
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 37.8
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 39.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2049,
+    "img": "images/2049.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:studs-chain-belt",
+    "gender": "women",
+    "name": "スタッズ＆チェーンベルト ハートチャーム付き",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 50,
+    "color": "ブラック×シルバー",
+    "season": "冬",
+    "description": "シルバースタッズとラインストーン付きバックル、2連チェーンとハートチャームが特徴のワイドベルト。想定素材：合成皮革、合金。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 4
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 64.6,
+        "幅": 3.8
+      },
+      "M": {
+        "ウエスト": 68,
+        "幅": 4
+      },
+      "L": {
+        "ウエスト": 71.4,
+        "幅": 4.2
+      },
+      "LL": {
+        "ウエスト": 74.8,
+        "幅": 4.4
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2050,
+    "img": "images/2050.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:black-quilting-bag",
+    "gender": "women",
+    "name": "ブラックキルティングバッグ",
+    "cat": "バッグ",
+    "sub": "ハンド",
+    "position": "右手",
+    "layer": 70,
+    "color": "ブラック×ゴールド",
+    "season": "冬",
+    "description": "ダイヤキルティングとゴールドのハート金具が特徴のハンドバッグ。取り外し可能なショルダーストラップ付き（持ち手の長さはストラップ長）。モデルは右手で持つ。想定素材：合成皮革。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "幅": 24,
+      "高さ": 18,
+      "マチ": 9,
+      "持ち手の長さ": 90
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2051,
+    "img": "images/2051.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:pink-fur-bag-charm",
+    "gender": "women",
+    "name": "ピンクファーバッグチャーム",
+    "cat": "ファッション小物",
+    "sub": "バッグチャーム",
+    "position": "バッグの持ち手",
+    "layer": 75,
+    "color": "ピンク×ゴールド",
+    "season": "冬",
+    "description": "ふわふわのピンクフェイクファーポンポンのバッグチャーム。ゴールドチェーンとカニカン付き、バッグ本体とは別商品として独立登録。想定素材：フェイクファー、合金。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "直径": 10,
+      "全長": 18
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2052,
+    "img": "images/2052.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:black-platform-fur-boots",
+    "gender": "women",
+    "name": "ブラック厚底ファー付きロングブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足元",
+    "layer": 10,
+    "color": "ブラック×ブラウン",
+    "season": "冬",
+    "description": "ブラウンフェイクファーの履き口と足首ベルト、厚底プラットフォームソールが特徴のロングブーツ。想定素材：合成皮革、フェイクファー。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2053,
+    "img": "images/2053.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:black-hair-ribbon",
+    "gender": "women",
+    "name": "ブラックサテンヘアリボン",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭部",
+    "layer": 80,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "大きな黒サテンのヘアリボン。垂れリボン付き（ヘアリボンの公式代替としてヘアアクセサリー／リボンに分類）。想定素材：サテン、金属クリップ。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "幅": 20,
+      "長さ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2054,
+    "img": "images/2054.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:gold-heart-necklace",
+    "gender": "women",
+    "name": "ゴールドハート2連ネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首元",
+    "layer": 65,
+    "color": "ゴールド×ピンク",
+    "season": "冬",
+    "description": "2連ゴールドチェーンにピンクストーンのオープンハートペンダント付きネックレス。想定素材：合金、ガラスストーン。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "全長": 42,
+      "ペンダント幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2055,
+    "img": "images/2055.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:silver-heart-earrings",
+    "gender": "women",
+    "name": "シルバーハートドロップイヤリング",
+    "cat": "耳アクセサリー",
+    "sub": "イヤリング",
+    "position": "耳",
+    "layer": 85,
+    "color": "シルバー",
+    "season": "冬",
+    "description": "ラインストーンのオープンハートが揺れるドロップイヤリング（左右一組）。想定素材：合金、ガラスストーン。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "全長": 4,
+      "幅": 3
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2056,
+    "img": "images/2056.png",
+    "bulkKey": "riders-jacket-check-frill-mini-20261216:silver-heart-ring",
+    "gender": "women",
+    "name": "シルバーハートリング",
+    "cat": "指アクセサリー",
+    "sub": "リング",
+    "position": "指",
+    "layer": 86,
+    "color": "シルバー",
+    "season": "冬",
+    "description": "小さなオープンハートモチーフ付きの細身シルバーリング。想定素材：合金、ガラスストーン。寸法・想定素材は架空商品の設計推定値であり実測値ではありません。",
+    "sizes": {
+      "内径": 1.7,
+      "幅": 0.8
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
