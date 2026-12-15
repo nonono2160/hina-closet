@@ -62617,5 +62617,343 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1878,
+    "img": "images/1878.png",
+    "variants": {
+      "open": {
+        "img": "images/1878-open.png"
+      }
+    },
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:pink-oversized-denim-jacket",
+    "gender": "women",
+    "name": "オーバーサイズデニムジャケット",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "淡いピンクのオーバーサイズデニムジャケット。胸ポケット下のハート刺繍とシルバーボタンがポイント。前閉じをimage、前開きをopenImageに登録した同一商品です。着丈65cmはシート記載値、その他寸法は推定。想定素材：コットンデニム。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 48,
+      "着丈": 65,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 45.6,
+        "着丈": 61.8,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 48,
+        "着丈": 65,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 50.4,
+        "着丈": 68.2,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 52.8,
+        "着丈": 71.5,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1879,
+    "img": "images/1879.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:white-bear-graphic-tshirt",
+    "gender": "women",
+    "name": "くまプリントTシャツ",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ホワイト",
+    "season": "秋",
+    "description": "くまプリントと抽象的なピンクのスクリグル模様（読める文字なし）のホワイトTシャツ。公式カテゴリにTシャツ区分がないため、トップス／シャツで代替登録。想定素材：コットン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 40,
+      "着丈": 62,
+      "袖丈": 20
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 38,
+        "着丈": 58.9,
+        "袖丈": 19
+      },
+      "M": {
+        "肩幅": 40,
+        "着丈": 62,
+        "袖丈": 20
+      },
+      "L": {
+        "肩幅": 42,
+        "着丈": 65.1,
+        "袖丈": 21
+      },
+      "LL": {
+        "肩幅": 44,
+        "着丈": 68.2,
+        "袖丈": 22
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1880,
+    "img": "images/1880.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:pink-check-pleats-mini-skirt",
+    "gender": "women",
+    "name": "プリーツチェックスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 20,
+    "color": "ピンク×ブラック",
+    "season": "秋",
+    "description": "ピンク×ブラックのチェック柄プリーツミニスカート。総丈38cmはシート記載値、その他寸法は推定。ベルトは独立商品として別登録し、本商品画像には含みません。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 36.1
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 38
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 39.9
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1881,
+    "img": "images/1881.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:pink-quilting-shoulder-bag",
+    "gender": "women",
+    "name": "キルティングショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "左肩",
+    "layer": 70,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "モデル本人の左肩に掛けて左腰で着用する、ダイヤキルティングのピンクショルダーバッグ。肩掛け可能な長さの調節ストラップ付き。くまチャームは独立商品として別登録し、本商品画像には含みません。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 16,
+      "マチ": 8,
+      "持ち手の長さ": 110
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1882,
+    "img": "images/1882.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:ivory-ribbon-leg-warmers",
+    "gender": "women",
+    "name": "リボン付レッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 30,
+    "color": "アイボリー×ピンク",
+    "season": "秋",
+    "description": "ピンクリボンとポンポン付きのアイボリーニットレッグウォーマー（左右1組）。上下とも開いた筒型でつま先・かかとはなく、ルーズソックスとは異なるアイテムです。公式カテゴリにレッグウォーマー区分がないため、靴下・ストッキング／ソックスで代替登録。想定素材：アクリルニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "総丈": 40,
+      "履き口幅": 16
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 38,
+        "履き口幅": 15.2
+      },
+      "M": {
+        "総丈": 40,
+        "履き口幅": 16
+      },
+      "L": {
+        "総丈": 42,
+        "履き口幅": 16.8
+      },
+      "LL": {
+        "総丈": 44,
+        "履き口幅": 17.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1883,
+    "img": "images/1883.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:white-pink-platform-sneakers",
+    "gender": "women",
+    "name": "厚底スニーカー",
+    "cat": "靴",
+    "sub": "スニーカー",
+    "position": "足",
+    "layer": 40,
+    "color": "ホワイト×ピンク",
+    "season": "秋",
+    "description": "ホワイト×ピンクの厚底スニーカー。基準サイズ23.5cm・ヒール6cmはシート記載値。想定素材：合成皮革・合成底。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 6
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1884,
+    "img": "images/1884.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:pink-satin-hair-ribbons",
+    "gender": "women",
+    "name": "サテンヘアリボン",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "頭の両サイドに付ける、長い垂れ付きピンクサテンヘアリボン（左右1組）。モデル着用小物。想定素材：ポリエステルサテン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 14,
+      "高さ": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1885,
+    "img": "images/1885.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:black-heart-choker",
+    "gender": "women",
+    "name": "ハートチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 60,
+    "color": "ブラック×ピンク",
+    "season": "秋",
+    "description": "ピンクハートペンダント付きのブラックベルベットチョーカー。モデル着用小物。想定素材：ベルベット・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 34,
+      "幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1886,
+    "img": "images/1886.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:silver-heart-necklace",
+    "gender": "women",
+    "name": "ハートネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首元",
+    "layer": 60,
+    "color": "シルバー×ピンク",
+    "season": "秋",
+    "description": "ピンクのオープンハートペンダント付きシルバーチェーンネックレス。モデル着用小物。想定素材：合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 45,
+      "ペンダント幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1887,
+    "img": "images/1887.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:black-wide-belt-chain",
+    "gender": "women",
+    "name": "ワイドベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 45,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "シルバーバックルと垂れチェーン付きの幅広ブラックベルト。モデル着用小物。想定素材：合成皮革・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 4
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1888,
+    "img": "images/1888.png",
+    "bulkKey": "pink-denim-jacket-check-pleats-20261215:cream-bear-plush-charm",
+    "gender": "women",
+    "name": "くまぬいぐるみチャーム",
+    "cat": "ファッション小物",
+    "sub": "ぬいぐるみチャーム",
+    "position": "バッグ本体",
+    "layer": 80,
+    "color": "アイボリー×ピンク",
+    "season": "秋",
+    "description": "ピンクリボン付きのアイボリーくまぬいぐるみバッグチャーム。バッグとは独立した商品で、商品画像はチャーム単体です。想定素材：ポリエステル・合金チェーン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 9,
+      "高さ": 12
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
