@@ -6015,5 +6015,27 @@
       1959,
       1960
     ]
+  },
+  {
+    "id": "bulk-double-riders-leather-skinny-20261216",
+    "gender": "men",
+    "name": "ダブルライダース×レザースキニー",
+    "season": "秋",
+    "description": "黒のダブルライダースにピンクのハートTを合わせた、甘辛ロックな地雷系・ゴシックサブカルスタイルのメンズコーデ。レザースキニーと厚底サイドゴアブーツで脚をすっきり長く見せ、スタッズベルトと南京錠ネックレスでエッジを効かせる。ライダースは前を開けてハートTを見せる着こなしが基本。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・Mサイズ・靴26.0cm。季節は秋として登録。",
+    "img": "images/coord-bulk-double-riders-leather-skinny-20261216.png",
+    "catalog": "images/catalog-bulk-double-riders-leather-skinny-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-double-riders-leather-skinny-20261216-none.png",
+      "open": "images/coord-bulk-double-riders-leather-skinny-20261216-open.png",
+      "closed": "images/coord-bulk-double-riders-leather-skinny-20261216-closed.png"
+    },
+    "itemIds": [
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1966
+    ]
   }
 ]
