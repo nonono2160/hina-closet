@@ -6357,5 +6357,25 @@
       2069,
       2070
     ]
+  },
+  {
+    "id": "bulk-navy-jacket-denim-20261216",
+    "gender": "men",
+    "name": "ネイビージャケット×デニム",
+    "season": "冬",
+    "description": "ネイビーのアンコンジャケットに白Tとライトブルーデニムを合わせた、程よく大人なジャケットコーデ。ジャケット×デニムで程よいきちんと感を出し、白Tで顔まわりを明るく、ベージュのスエードチャッカブーツで足元に柔らかさを添えます。ジャケットは前を開けて軽やかに着るのがおすすめです。",
+    "img": "images/coord-bulk-navy-jacket-denim-20261216.png",
+    "catalog": "images/catalog-bulk-navy-jacket-denim-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-navy-jacket-denim-20261216-none.png",
+      "open": "images/coord-bulk-navy-jacket-denim-20261216-open.png",
+      "closed": "images/coord-bulk-navy-jacket-denim-20261216-closed.png"
+    },
+    "itemIds": [
+      2071,
+      2072,
+      2073,
+      2074
+    ]
   }
 ]
