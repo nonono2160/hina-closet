@@ -6340,5 +6340,22 @@
       2066,
       2067
     ]
+  },
+  {
+    "id": "bulk-cable-knit-center-press-slacks-20261216",
+    "gender": "men",
+    "name": "ケーブルニット×センタープレススラックス",
+    "season": "冬",
+    "description": "生成りのケーブルニットにグレースラックスを合わせた、上品で柔らかなきれいめカジュアルコーデ。ケーブル編みで冬らしい温かみ、スラックスで大人っぽく上品に。ニットはタックせずふんわり着るのがポイント。バッグなし。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・M・靴26.0cm。季節は冬として登録。",
+    "img": "images/coord-bulk-cable-knit-center-press-slacks-20261216.png",
+    "catalog": "images/catalog-bulk-cable-knit-center-press-slacks-20261216.jpg",
+    "views": {
+      "closed": "images/coord-bulk-cable-knit-center-press-slacks-20261216-closed.png"
+    },
+    "itemIds": [
+      2068,
+      2069,
+      2070
+    ]
   }
 ]
