@@ -5278,5 +5278,29 @@
       1666,
       1667
     ]
+  },
+  {
+    "id": "bulk-military-gothic-pleats-mini-20261215",
+    "gender": "women",
+    "name": "ミリタリーゴシック×プリーツミニスカート",
+    "season": "秋",
+    "description": "クロップド丈のミリタリージャケットにコルセット風プリーツを合わせた、エッジの効いたゴシックサブカルスタイル。フリルヘッドドレスとジャボブラウス、シアーニーハイにガーター、厚底ブーツで辛口に。バッグはモデル本人の右肩掛けです。季節は秋と判断しました。",
+    "img": "images/coord-bulk-military-gothic-pleats-mini-20261215.png",
+    "catalog": "images/catalog-bulk-military-gothic-pleats-mini-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-military-gothic-pleats-mini-20261215-none.png",
+      "open": "images/coord-bulk-military-gothic-pleats-mini-20261215-open.png",
+      "closed": "images/coord-bulk-military-gothic-pleats-mini-20261215-closed.png"
+    },
+    "itemIds": [
+      1668,
+      1669,
+      1670,
+      1671,
+      1672,
+      1673,
+      1674,
+      1675
+    ]
   }
 ]
