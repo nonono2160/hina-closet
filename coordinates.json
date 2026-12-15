@@ -5349,5 +5349,28 @@
       1691,
       1692
     ]
+  },
+  {
+    "id": "bulk-bordeaux-lace-sleeve-dress-corset-20261215",
+    "gender": "women",
+    "name": "ボルドーレース袖ワンピ×コルセットベルト",
+    "season": "秋",
+    "description": "ボルドーのレース袖ティアードワンピースに黒コルセットベルトとハートリボンタイを合わせた、甘さと退廃美が同居するゴシックロリータスタイル。ハートバッグと厚底シューズで世界観を統一。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-bordeaux-lace-sleeve-dress-corset-20261215.png",
+    "catalog": "images/catalog-bulk-bordeaux-lace-sleeve-dress-corset-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-bordeaux-lace-sleeve-dress-corset-20261215-closed.png"
+    },
+    "itemIds": [
+      1693,
+      1694,
+      1695,
+      1696,
+      1697,
+      1698,
+      1699,
+      1700,
+      1701
+    ]
   }
 ]
