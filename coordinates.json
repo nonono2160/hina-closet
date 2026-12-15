@@ -6098,5 +6098,27 @@
       1982,
       1983
     ]
+  },
+  {
+    "id": "bulk-stand-collar-gothic-jacket-check-20261216",
+    "gender": "men",
+    "name": "詰襟ゴシックジャケット×ボルドーチェックスラックス",
+    "season": "秋",
+    "description": "黒の詰襟ジャケットとボルドーチェックのスラックスで魅せる学園ゴシックなメンズコーディネート。白フリルブラウスとホワイトグローブ、厚底ローファーを合わせ、スクエア学生バッグはモデル本人の右手持ちです。基準モデルは170cm・Mサイズ・靴26.0cm。季節は秋として登録。",
+    "img": "images/coord-bulk-stand-collar-gothic-jacket-check-20261216.png",
+    "catalog": "images/catalog-bulk-stand-collar-gothic-jacket-check-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-stand-collar-gothic-jacket-check-20261216-none.png",
+      "open": "images/coord-bulk-stand-collar-gothic-jacket-check-20261216-open.png",
+      "closed": "images/coord-bulk-stand-collar-gothic-jacket-check-20261216-closed.png"
+    },
+    "itemIds": [
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989
+    ]
   }
 ]
