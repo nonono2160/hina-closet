@@ -5518,5 +5518,29 @@
       1758,
       1759
     ]
+  },
+  {
+    "id": "bulk-bordeaux-puff-sleeve-dress-corset-20261215",
+    "gender": "women",
+    "name": "ボルドーパフ袖ワンピ×コルセットベルト",
+    "season": "秋",
+    "description": "白フリルブラウスにボルドーのパフ袖ティアードワンピースを重ね、黒コルセットベルトでウエストを締めたゴシックロリータスタイル。白い長袖はブラウス、ワンピースは半袖パフ袖と判断しました。ヘッドドレスとハートバッグ、赤リボンガーターがアクセント。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-bordeaux-puff-sleeve-dress-corset-20261215.png",
+    "catalog": "images/catalog-bulk-bordeaux-puff-sleeve-dress-corset-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-bordeaux-puff-sleeve-dress-corset-20261215-closed.png"
+    },
+    "itemIds": [
+      1760,
+      1761,
+      1762,
+      1763,
+      1764,
+      1765,
+      1766,
+      1767,
+      1768,
+      1769
+    ]
   }
 ]
