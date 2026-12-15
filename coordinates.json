@@ -6208,5 +6208,31 @@
       2014,
       2015
     ]
+  },
+  {
+    "id": "bulk-fur-vest-pink-tee-frill-tiered-20261216",
+    "gender": "women",
+    "name": "ファーベスト×ピンクTシャツ×フリルティアードミニ",
+    "season": "冬",
+    "description": "黒のボリュームファーベストにピンクのラインストーンTシャツと黒フリルティアードミニを合わせた冬のレイヤードスタイル。ベストは前を開けてTシャツの胸元を見せるのが推奨、バッグはモデル本人の右肩に掛け、ピンクファーチャームはバッグの持ち手に装着。レディース基準160cm・M・靴23.5cm。季節は冬として登録。",
+    "img": "images/coord-bulk-fur-vest-pink-tee-frill-tiered-20261216.png",
+    "catalog": "images/catalog-bulk-fur-vest-pink-tee-frill-tiered-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-fur-vest-pink-tee-frill-tiered-20261216-none.png",
+      "open": "images/coord-bulk-fur-vest-pink-tee-frill-tiered-20261216-open.png",
+      "closed": "images/coord-bulk-fur-vest-pink-tee-frill-tiered-20261216-closed.png"
+    },
+    "itemIds": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
   }
 ]
