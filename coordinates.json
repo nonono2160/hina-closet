@@ -5256,5 +5256,27 @@
       1658,
       1659
     ]
+  },
+  {
+    "id": "bulk-purple-ribbon-hoodie-tiered-mini-20261215",
+    "gender": "women",
+    "name": "パープルリボンフーディ×黒ティアードミニスカート",
+    "season": "秋",
+    "description": "パープル×ブラックのサブカルゴシックに、リボンとティアードを効かせたエッジの効いたガーリースタイル。ネコ耳ヘアクリップとレースチョーカー、ボーダーのアーム＆レッグウォーマー、厚底バックルブーツで甘辛に。バッグはモデル本人の右肩斜め掛けです。季節は秋として登録（判断記録）。",
+    "img": "images/coord-bulk-purple-ribbon-hoodie-tiered-mini-20261215.png",
+    "catalog": "images/catalog-bulk-purple-ribbon-hoodie-tiered-mini-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-purple-ribbon-hoodie-tiered-mini-20261215-closed.png"
+    },
+    "itemIds": [
+      1660,
+      1661,
+      1662,
+      1663,
+      1664,
+      1665,
+      1666,
+      1667
+    ]
   }
 ]
