@@ -5542,5 +5542,28 @@
       1768,
       1769
     ]
+  },
+  {
+    "id": "bulk-pink-sailor-collar-dress-corset-20261215",
+    "gender": "women",
+    "name": "ピンクセーラー襟ワンピ×コルセットベルト",
+    "season": "秋",
+    "description": "ダスティピンクの大きなセーラー襟と黒×ピンクのレイヤードスカートのワンピースに、黒コルセットベルトと大きな黒リボンタイを合わせたゴシックロリータスタイル。ピンク長袖はワンピース一体の袖と判断しました。ヘッドドレス、ハートバッグ、ピンクリボンガーターがアクセント。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-pink-sailor-collar-dress-corset-20261215.png",
+    "catalog": "images/catalog-bulk-pink-sailor-collar-dress-corset-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-sailor-collar-dress-corset-20261215-closed.png"
+    },
+    "itemIds": [
+      1770,
+      1771,
+      1772,
+      1773,
+      1774,
+      1775,
+      1776,
+      1777,
+      1778
+    ]
   }
 ]
