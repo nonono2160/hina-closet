@@ -5592,5 +5592,34 @@
       1790,
       1791
     ]
+  },
+  {
+    "id": "bulk-pink-cape-corset-dress-20261215",
+    "gender": "women",
+    "name": "ピンクケープ×コルセットワンピ",
+    "season": "秋",
+    "description": "ダスティピンクのレースケープとティアードワンピースに、ブラックのコルセットベルトとレース小物を合わせたゴシックロリータ風コーデ。ケープは前開き・前閉じ・なしの3状態対応。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-pink-cape-corset-dress-20261215.png",
+    "catalog": "images/catalog-bulk-pink-cape-corset-dress-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-pink-cape-corset-dress-20261215-none.png",
+      "open": "images/coord-bulk-pink-cape-corset-dress-20261215-open.png",
+      "closed": "images/coord-bulk-pink-cape-corset-dress-20261215-closed.png"
+    },
+    "itemIds": [
+      1792,
+      1793,
+      1794,
+      1795,
+      1796,
+      1797,
+      1798,
+      1799,
+      1800,
+      1801,
+      1802,
+      1803,
+      1804
+    ]
   }
 ]
