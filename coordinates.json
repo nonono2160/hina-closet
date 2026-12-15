@@ -6161,5 +6161,26 @@
       1999,
       2000
     ]
+  },
+  {
+    "id": "bulk-frill-jabot-shirt-laceup-vest-20261216",
+    "gender": "men",
+    "name": "フリルジャボシャツ×レースアップベスト",
+    "season": "秋",
+    "description": "白のフリルジャボシャツに黒のレースアップコルセットベストを重ねた、白黒コントラストのゴシックなメンズコーディネート。センタープレスワイドスラックスと厚底レースアップシューズ、クロスチョーカーで地雷系・ゴシックサブカルスタイルに。ベストはシャツの上、チョーカーは首元に着用。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・M・靴26.0cm。季節は秋として登録。",
+    "img": "images/coord-bulk-frill-jabot-shirt-laceup-vest-20261216.png",
+    "catalog": "images/catalog-bulk-frill-jabot-shirt-laceup-vest-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-frill-jabot-shirt-laceup-vest-20261216-none.png",
+      "open": "images/coord-bulk-frill-jabot-shirt-laceup-vest-20261216-open.png",
+      "closed": "images/coord-bulk-frill-jabot-shirt-laceup-vest-20261216-closed.png"
+    },
+    "itemIds": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005
+    ]
   }
 ]
