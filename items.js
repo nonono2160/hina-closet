@@ -56607,5 +56607,255 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1676,
+    "img": "images/1676.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:black-catear-ribbon-hairclips",
+    "gender": "women",
+    "name": "ネコ耳ヘアクリップ（赤リボン）",
+    "cat": "ヘアアクセサリー",
+    "sub": "ヘアピン",
+    "position": "頭",
+    "layer": 85,
+    "color": "ブラック×レッド",
+    "season": "秋",
+    "description": "黒いファーのネコ耳に赤リボンをあしらった左右1組のヘアクリップ。公式カテゴリにネコ耳区分がないため、ヘアアクセサリー／ヘアピンで代替登録。想定素材：フェイクファー・サテンリボン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 14,
+      "高さ": 7
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1677,
+    "img": "images/1677.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:black-lace-cross-choker",
+    "gender": "women",
+    "name": "十字チョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首元",
+    "layer": 75,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "黒レースのチョーカーにシルバーの十字ペンダントを下げたネックアクセサリー。想定素材：ポリエステルレース・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "首周り": 34,
+      "ペンダント長さ": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1678,
+    "img": "images/1678.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:red-offshoulder-damage-knit",
+    "gender": "women",
+    "name": "赤オフショルダー ダメージニット",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 50,
+    "color": "レッド",
+    "season": "秋",
+    "description": "深紅のオフショルダーニット。ほつれダメージ加工と黒レースフリル、黒レース肩ストラップ付き長袖。コルセットベルトは独立商品として別登録し、本商品画像には含みません。想定素材：アクリル混ニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 48,
+      "着丈": 55,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 45.6,
+        "着丈": 52.2,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 48,
+        "着丈": 55,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 50.4,
+        "着丈": 57.8,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 52.8,
+        "着丈": 60.5,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1679,
+    "img": "images/1679.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:black-laceup-corset-belt",
+    "gender": "women",
+    "name": "黒コルセットベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 60,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "シルバーアイレットと編み上げレース、垂れるシルバーチェーンと黒リボンが印象的な幅広ブラック合皮コルセットベルト。公式カテゴリにコルセット区分がないため、ベルト／ベルトで代替登録。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 18
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1680,
+    "img": "images/1680.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:black-tiered-mini-skirt-red-ribbon",
+    "gender": "women",
+    "name": "黒ティアードミニスカート（赤リボン）",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 30,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "フリルティアードに赤リボンと黒レース裾をあしらったブラックミニスカート。想定素材：ポリエステル・レース。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 39.9
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 42
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 44.1
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 46.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1681,
+    "img": "images/1681.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:black-heart-shoulder-bag",
+    "gender": "women",
+    "name": "黒ハートショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "モデル本人の右肩に掛けて着用する、スタッズとダブルバックルが効いたブラック合皮ハート型ショルダーバッグ。肩掛け可能な長さのショルダーストラップ付き。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 24,
+      "高さ": 22,
+      "マチ": 9,
+      "持ち手の長さ": 105
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1682,
+    "img": "images/1682.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:red-black-border-leg-warmers",
+    "gender": "women",
+    "name": "赤黒ボーダーレッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 20,
+    "color": "レッド×ブラック",
+    "season": "秋",
+    "description": "赤黒ボーダーのニットレッグウォーマー（左右1組）。筒型でつま先・かかとのない形状です。公式カテゴリにレッグウォーマー区分がないため、靴下・ストッキング／ソックスで代替登録。想定素材：アクリル混ニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "総丈": 40,
+      "履き口幅": 16
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 38,
+        "履き口幅": 15.2
+      },
+      "M": {
+        "総丈": 40,
+        "履き口幅": 16
+      },
+      "L": {
+        "総丈": 42,
+        "履き口幅": 16.8
+      },
+      "LL": {
+        "総丈": 44,
+        "履き口幅": 17.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1683,
+    "img": "images/1683.png",
+    "bulkKey": "red-offshoulder-damage-corset-tiered-20261215:black-platform-buckle-boots",
+    "gender": "women",
+    "name": "黒厚底バックルブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "複数バックルストラップと編み上げが効いたブラック厚底プラットフォームブーツ。基準サイズ23.5cm。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 8
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

@@ -5302,5 +5302,27 @@
       1674,
       1675
     ]
+  },
+  {
+    "id": "bulk-red-offshoulder-damage-corset-tiered-20261215",
+    "gender": "women",
+    "name": "レッドオフショルダメージ×コルセットティアード",
+    "season": "秋",
+    "description": "赤オフショルダーダメージニットに黒コルセットベルトとティアードミニスカートを合わせた、赤×黒のゴシックサブカルスタイル。ネコ耳と十字チョーカー、ハートバッグ、ボーダーレッグウォーマーと厚底ブーツで甘さと毒気を両立。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-red-offshoulder-damage-corset-tiered-20261215.png",
+    "catalog": "images/catalog-bulk-red-offshoulder-damage-corset-tiered-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-red-offshoulder-damage-corset-tiered-20261215-closed.png"
+    },
+    "itemIds": [
+      1676,
+      1677,
+      1678,
+      1679,
+      1680,
+      1681,
+      1682,
+      1683
+    ]
   }
 ]
