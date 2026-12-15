@@ -5974,5 +5974,24 @@
       1948,
       1949
     ]
+  },
+  {
+    "id": "bulk-border-big-knit-black-denim-20261216",
+    "gender": "men",
+    "name": "ボーダービッグニット×ブラックデニム",
+    "season": "秋",
+    "description": "白黒ボーダーのビッグニットにダメージデニムを合わせた、ゆるい地雷系・ゴシックサブカルスタイルのメンズコーデ。缶バッジトートで推し活らしさをプラス。バッグはモデル本人の右肩に肩掛けし、ウォレットチェーンは左腰です。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・M・靴26.0cm。季節は秋として登録。",
+    "img": "images/coord-bulk-border-big-knit-black-denim-20261216.png",
+    "catalog": "images/catalog-bulk-border-big-knit-black-denim-20261216.jpg",
+    "views": {
+      "closed": "images/coord-bulk-border-big-knit-black-denim-20261216-closed.png"
+    },
+    "itemIds": [
+      1950,
+      1951,
+      1952,
+      1953,
+      1954
+    ]
   }
 ]
