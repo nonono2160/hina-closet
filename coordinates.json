@@ -6377,5 +6377,25 @@
       2073,
       2074
     ]
+  },
+  {
+    "id": "bulk-trench-coat-turtleneck-knit-20261216",
+    "gender": "men",
+    "name": "トレンチコート×タートルネックニット",
+    "season": "冬",
+    "description": "ベージュのトレンチコートにネイビーのタートルネックニットを合わせた、きれいめカジュアルな大人コーデ。ライトグレーのワイドスラックスとブラックのレザーダービーシューズで縦のラインを強調します。コートは前を開けてタートルを見せる着こなしがおすすめです。メンズ基準モデル170cm着用。",
+    "img": "images/coord-bulk-trench-coat-turtleneck-knit-20261216.png",
+    "catalog": "images/catalog-bulk-trench-coat-turtleneck-knit-20261216.jpg",
+    "views": {
+      "closed": "images/coord-bulk-trench-coat-turtleneck-knit-20261216-closed.png",
+      "open": "images/coord-bulk-trench-coat-turtleneck-knit-20261216-open.png",
+      "none": "images/coord-bulk-trench-coat-turtleneck-knit-20261216-none.png"
+    },
+    "itemIds": [
+      2075,
+      2076,
+      2077,
+      2078
+    ]
   }
 ]
