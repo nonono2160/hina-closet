@@ -6234,5 +6234,31 @@
       2024,
       2025
     ]
+  },
+  {
+    "id": "bulk-black-fur-hoodie-pink-frill-tiered-20261216",
+    "gender": "women",
+    "name": "黒ファーパーカー×ピンクフリルティアードミニ",
+    "season": "冬",
+    "description": "黒のフェイクファージップパーカーにピンクの3段フリルティアードミニを合わせた、リッチで甘辛な冬のスタイル。ハートストーンのキャミソールとスタッズ＆チェーンベルト、厚底ファー付きブーツで華やかに。バッグはモデル本人の右肩に掛けています。季節は冬として登録。",
+    "img": "images/coord-bulk-black-fur-hoodie-pink-frill-tiered-20261216.png",
+    "catalog": "images/catalog-bulk-black-fur-hoodie-pink-frill-tiered-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-black-fur-hoodie-pink-frill-tiered-20261216-none.png",
+      "open": "images/coord-bulk-black-fur-hoodie-pink-frill-tiered-20261216-open.png",
+      "closed": "images/coord-bulk-black-fur-hoodie-pink-frill-tiered-20261216-closed.png"
+    },
+    "itemIds": [
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031,
+      2032,
+      2033,
+      2034,
+      2035
+    ]
   }
 ]

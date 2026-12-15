@@ -67557,5 +67557,301 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 2026,
+    "img": "images/2026.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:pink-satin-hair-ribbon",
+    "gender": "women",
+    "name": "ピンクサテンヘアリボン",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "ピンク",
+    "season": "冬",
+    "description": "頭頂部に付ける大きなビビッドピンクのサテンヘアリボン。想定素材：ポリエステルサテン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 16,
+      "長さ": 20
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2027,
+    "img": "images/2027.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:pink-frill-tiered-mini-skirt",
+    "gender": "women",
+    "name": "ピンクフリルティアードミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 20,
+    "color": "ピンク×ブラック",
+    "season": "冬",
+    "description": "ビビッドピンクの3段フリルティアードミニスカート。各段の裾にブラックレーストリム付き。ベルトは独立商品として別登録し、本商品画像にはベルトを含みません。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 34
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 32.3
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 34
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 35.7
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 37.4
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2028,
+    "img": "images/2028.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:pink-heart-stone-camisole",
+    "gender": "women",
+    "name": "ハートストーンキャミソール（袖なし）",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ピンク",
+    "season": "冬",
+    "description": "袖なしのビビッドピンク・クロップドキャミソール。細ストラップ、胸元にシルバーのハート＆クラウン型ストーンモチーフ（読める英字なし）。公式カテゴリにキャミソール区分がないため、トップス／シャツで代替登録し、袖なしのため袖丈は省略。想定素材：ポリエステル・スパンデックス。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 32,
+      "着丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 30.4,
+        "着丈": 36.1
+      },
+      "M": {
+        "肩幅": 32,
+        "着丈": 38
+      },
+      "L": {
+        "肩幅": 33.6,
+        "着丈": 39.9
+      },
+      "LL": {
+        "肩幅": 35.2,
+        "着丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2029,
+    "img": "images/2029.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:black-platform-fur-boots",
+    "gender": "women",
+    "name": "厚底ファー付きブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック×ブラウン",
+    "season": "冬",
+    "description": "ブラックの厚底プラットフォームブーツ左右1組。筒口にブラウンのフェイクファートリム、足首まわりにベルトデザイン。基準サイズ23.5cm。想定素材：合成皮革・合成底。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 7,
+      "筒丈": 32
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2030,
+    "img": "images/2030.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:black-studs-chain-belt",
+    "gender": "women",
+    "name": "スタッズ＆チェーンベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 45,
+    "color": "ブラック×シルバー",
+    "season": "冬",
+    "description": "大きなシルバーストーン付きバックルとスタッズ、垂れるダブルチェーンとハートチャーム付きのブラックワイドベルト。スカートとは独立商品として別登録。想定素材：合成皮革・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2031,
+    "img": "images/2031.png",
+    "variants": {
+      "open": {
+        "img": "images/2031-open.png"
+      }
+    },
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:black-fake-fur-zip-hoodie",
+    "gender": "women",
+    "name": "黒ファージップパーカー",
+    "cat": "トップス",
+    "sub": "ニット",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "ブラックのフェイクファージップパーカー（ショート丈）。フード、リブ袖口・裾、ドローストリング付き。前閉じ画像をimage、前開き画像をopenImageとする同一商品。公式カテゴリにパーカー区分がないため、トップス／ニットで代替登録。想定素材：ポリエステルフェイクファー。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 46,
+      "着丈": 48,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 43.7,
+        "着丈": 45.6,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 46,
+        "着丈": 48,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 48.3,
+        "着丈": 50.4,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 50.6,
+        "着丈": 52.8,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2032,
+    "img": "images/2032.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:silver-layered-heart-necklace",
+    "gender": "women",
+    "name": "ハート3連ネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首元",
+    "layer": 61,
+    "color": "シルバー",
+    "season": "冬",
+    "description": "長さの違う3本の細いシルバーチェーンを重ねたネックレス。ハートペンダント付き。想定素材：合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 45,
+      "ペンダント幅": 1.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2033,
+    "img": "images/2033.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:silver-heart-earrings",
+    "gender": "women",
+    "name": "ハートピアス（左右1組）",
+    "cat": "耳アクセサリー",
+    "sub": "ピアス",
+    "position": "耳",
+    "layer": 62,
+    "color": "シルバー",
+    "season": "冬",
+    "description": "ストーン付きオープンハート型のシルバーフックピアス左右1組。想定素材：合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "長さ": 4,
+      "幅": 3
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2034,
+    "img": "images/2034.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:black-quilting-shoulder-bag",
+    "gender": "women",
+    "name": "キルティングショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "ブラックのダイヤキルティング・ボストン型バッグ。トップハンドルと長さ調節可能なショルダーストラップ付きで、持ち手の長さはショルダーストラップの長さ。モデル本人の右肩に掛けて着用（モデル写真と一致）。ピンクファーチャームは独立商品として別登録し、本商品画像にはチャームを含みません。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 19,
+      "マチ": 11,
+      "持ち手の長さ": 105
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2035,
+    "img": "images/2035.png",
+    "bulkKey": "black-fur-hoodie-pink-frill-tiered-20261216:pink-fur-pompom-bag-charm",
+    "gender": "women",
+    "name": "ピンクファーポンポンバッグチャーム",
+    "cat": "ファッション小物",
+    "sub": "バッグチャーム",
+    "position": "バッグ本体",
+    "layer": 80,
+    "color": "ピンク×シルバー",
+    "season": "冬",
+    "description": "淡いピンクのフェイクファーポンポンにシルバーチェーンとナスカンを付けたバッグチャーム。バッグ本体に付ける独立商品で、商品画像はチャーム単体（バッグを含みません）。想定素材：ポリエステルフェイクファー・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 10,
+      "高さ": 10
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
