@@ -6397,5 +6397,25 @@
       2077,
       2078
     ]
+  },
+  {
+    "id": "bulk-suede-blouson-black-slacks-20261216",
+    "gender": "men",
+    "name": "スエードブルゾン×ブラックスラックス",
+    "season": "冬",
+    "description": "ブラウンのスエードブルゾンに白Tと黒スラックスを合わせた、こなしの大人カジュアル。ブルゾンは前を開けて白Tを見せるのが推奨で、白スリッポンで足元を軽やかに。きれいめカジュアルスタイル、バッグなし。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・M・靴26.0cm。季節は冬として登録。",
+    "img": "images/coord-bulk-suede-blouson-black-slacks-20261216.png",
+    "catalog": "images/catalog-bulk-suede-blouson-black-slacks-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-suede-blouson-black-slacks-20261216-none.png",
+      "open": "images/coord-bulk-suede-blouson-black-slacks-20261216-open.png",
+      "closed": "images/coord-bulk-suede-blouson-black-slacks-20261216-closed.png"
+    },
+    "itemIds": [
+      2079,
+      2080,
+      2081,
+      2082
+    ]
   }
 ]
