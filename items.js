@@ -58538,5 +58538,334 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1740,
+    "img": "images/1740.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:work-cap-black-red-ribbon",
+    "gender": "women",
+    "name": "リボン付ワークキャップ（ブラック）",
+    "cat": "帽子",
+    "sub": "キャップ",
+    "position": "頭",
+    "layer": 85,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックのワークキャップ。スタッズ付きバンド、両サイドにボルドーリボン、サイドに赤の編み上げ。想定素材：ポリエステルツイル・サテンリボン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "頭囲": 58
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1741,
+    "img": "images/1741.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:lace-choker-black",
+    "gender": "women",
+    "name": "レースチョーカー（ブラック）",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首",
+    "layer": 75,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックのフラワーレースチョーカー。フロントに小さなペンダント。想定素材：レース。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "長さ": 32
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1742,
+    "img": "images/1742.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:frill-jabot-blouse-grey",
+    "gender": "women",
+    "name": "フリルジャボブラウス（グレー）",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 50,
+    "color": "グレー",
+    "season": "秋",
+    "description": "グレーのフリルジャボブラウス。フリル襟、胸元のレイヤードジャボ、前ボタン、フリルカフスのロングスリーブ。ボルドーリボンタイは別アイテムとして独立登録。想定素材：ポリエステルシフォン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 36,
+      "着丈": 58,
+      "袖丈": 57
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 34.2,
+        "着丈": 55.1,
+        "袖丈": 54.1
+      },
+      "M": {
+        "肩幅": 36,
+        "着丈": 58,
+        "袖丈": 57
+      },
+      "L": {
+        "肩幅": 37.8,
+        "着丈": 60.9,
+        "袖丈": 59.9
+      },
+      "LL": {
+        "肩幅": 39.6,
+        "着丈": 63.8,
+        "袖丈": 62.7
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1743,
+    "img": "images/1743.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:velvet-ribbon-tie-bordeaux",
+    "gender": "women",
+    "name": "ベルベットリボンタイ（ボルドー）",
+    "cat": "その他",
+    "sub": "リボンタイ",
+    "position": "胸元",
+    "layer": 65,
+    "color": "ボルドー",
+    "season": "秋",
+    "description": "ボルドーのベルベットリボンタイ。取り外し可能な独立アイテムとして、その他／リボンタイで登録しています（分類代替・判断記録）。長いリボン垂れ付き。想定素材：ベルベット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 12,
+      "長さ": 28
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1744,
+    "img": "images/1744.png",
+    "variants": {
+      "open": {
+        "img": "images/1744-open.png"
+      }
+    },
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:military-short-jacket-black-red",
+    "gender": "women",
+    "name": "ミリタリーショートジャケット（ブラック）",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 60,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "クロップド丈のブラックミリタリージャケット。ラペル・カフス・ポケットにボルドーパイピング、ダブルブレストのシルバーボタン、両胸にシルバーチェーン、肩章、前下がりが尖った裾。前開き・前閉じ両対応（image=closed、openImage=open）。想定素材：ポリエステルツイル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 38,
+      "着丈": 40,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 36.1,
+        "着丈": 38,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 38,
+        "着丈": 40,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 39.9,
+        "着丈": 42,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 41.8,
+        "着丈": 44,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1745,
+    "img": "images/1745.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:red-check-pleats-skirt",
+    "gender": "women",
+    "name": "チェックプリーツミニスカート（レッド）",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 30,
+    "color": "レッド",
+    "season": "秋",
+    "description": "レッド×ブラック×ホワイトのタータンチェックプリーツミニスカート。ヨーク切替、両サイドにアイレットストラップ、シルバーチェーン一体型。想定素材：ポリエステルツイル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 40
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 38
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 40
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 42
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 44
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1746,
+    "img": "images/1746.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:studs-shoulder-bag-black",
+    "gender": "women",
+    "name": "スタッズショルダーバッグ（ブラック）",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "モデル本人の右肩に掛けて着用するブラックのスタッズショルダーバッグ。フラップにシルバースタッズとバックル、肩掛け可能なロングショルダーストラップ。赤チャームは別アイテムとして独立登録。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 20,
+      "マチ": 10,
+      "持ち手の長さ": 95
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1747,
+    "img": "images/1747.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:bear-bag-charm-bordeaux",
+    "gender": "women",
+    "name": "くまバッグチャーム（ボルドー）",
+    "cat": "ファッション小物",
+    "sub": "バッグチャーム",
+    "position": "バッグ本体",
+    "layer": 72,
+    "color": "ボルドー",
+    "season": "秋",
+    "description": "バッグ本体に付けるボルドーのくま型バッグチャーム。シルバーチェーンと留め具付き。ファッション小物／バッグチャームとして独立登録（判断記録）。商品画像はチャーム単体。想定素材：ぬいぐるみ素材。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 8,
+      "高さ": 12
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1748,
+    "img": "images/1748.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:sheer-high-socks-black",
+    "gender": "women",
+    "name": "シアーハイソックス（ブラック）",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックのシアーハイソックス。口ゴムは無地ブラック、つま先・かかと・足裏まで一体の左右ペア。想定素材：ナイロン混シアー。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "総丈": 45
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 42.8
+      },
+      "M": {
+        "総丈": 45
+      },
+      "L": {
+        "総丈": 47.2
+      },
+      "LL": {
+        "総丈": 49.5
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1749,
+    "img": "images/1749.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:leg-strap-bordeaux",
+    "gender": "women",
+    "name": "レッグストラップ（ボルドー）",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "太もも",
+    "layer": 25,
+    "color": "ボルドー",
+    "season": "秋",
+    "description": "両太ももに着用するボルドーのレッグストラップ（左右ペア）。フロントリングと縦ストラップ付き。公式カテゴリにレッグストラップがないため、ベルト／ベルト・position=太ももで代替登録しています（分類代替・判断記録）。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 48
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1750,
+    "img": "images/1750.png",
+    "bulkKey": "black-military-jacket-red-check-pleats-20261215:platform-laceup-boots-black",
+    "gender": "women",
+    "name": "厚底レースアップブーツ（ブラック）",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "ブラックの厚底レースアップブーツ。基準サイズ23.5cm。チャンキープラットフォームソール、フロントレース。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
