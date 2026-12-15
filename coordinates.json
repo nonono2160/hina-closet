@@ -5495,5 +5495,28 @@
       1749,
       1750
     ]
+  },
+  {
+    "id": "bulk-red-border-damage-knit-tiered-20261215",
+    "gender": "women",
+    "name": "レッドボーダーダメージニット×黒ティアード",
+    "season": "秋",
+    "description": "レッド×ブラックのダメージボーダーニットに黒ティアードスカートを合わせた、王道サブカルスタイル。網タイツと赤黒ボーダーレッグウォーマーの重ね履き、ネコ耳とハートチョーカーで甘辛を効かせています。バッグはモデル本人の右肩掛けで、赤リボンチャームはバッグ本体に取り付けています。季節はニットとレッグウォーマーの素材感から秋と判断しました。",
+    "img": "images/coord-bulk-red-border-damage-knit-tiered-20261215.png",
+    "catalog": "images/catalog-bulk-red-border-damage-knit-tiered-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-red-border-damage-knit-tiered-20261215-closed.png"
+    },
+    "itemIds": [
+      1751,
+      1752,
+      1753,
+      1754,
+      1755,
+      1756,
+      1757,
+      1758,
+      1759
+    ]
   }
 ]
