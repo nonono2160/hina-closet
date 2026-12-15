@@ -6077,5 +6077,26 @@
       1977,
       1978
     ]
+  },
+  {
+    "id": "bulk-bordeaux-napoleon-jacket-straight-20261216",
+    "gender": "men",
+    "name": "ボルドーナポレオンジャケット×ストレートパンツ",
+    "season": "秋",
+    "description": "ボルドーのナポレオンジャケットとサイドライン入りストレートパンツで決めるゴシックなメンズコーディネート。金ボタンと肩章の華やかなミリタリー感に、黒タートルネックとエンジニアロングブーツを合わせ、ボルドー×黒の深い配色で統一。チェーンブローチはモデル本人の左胸、パンツはブーツインで着用。季節は秋として登録。基準モデルは170cm・62kg・肩幅43cm・ウエスト76cm・M・靴26.0cm。",
+    "img": "images/coord-bulk-bordeaux-napoleon-jacket-straight-20261216.png",
+    "catalog": "images/catalog-bulk-bordeaux-napoleon-jacket-straight-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-bordeaux-napoleon-jacket-straight-20261216-none.png",
+      "open": "images/coord-bulk-bordeaux-napoleon-jacket-straight-20261216-open.png",
+      "closed": "images/coord-bulk-bordeaux-napoleon-jacket-straight-20261216-closed.png"
+    },
+    "itemIds": [
+      1979,
+      1980,
+      1981,
+      1982,
+      1983
+    ]
   }
 ]
