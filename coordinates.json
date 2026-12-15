@@ -5722,5 +5722,28 @@
       1846,
       1847
     ]
+  },
+  {
+    "id": "bulk-pink-ribbon-hoodie-tiered-mini-20261215",
+    "gender": "women",
+    "name": "ピンクリボンフーディ×黒ティアードミニ",
+    "season": "秋",
+    "description": "ピンク×ブラックのサブカルゴシックに、リボンとティアードを効かせた甘辛ガーリースタイル。ネコ耳ヘアクリップとベルベットチョーカー、ボーダーのアーム＆レッグウォーマー、厚底バックルブーツで統一。バッグはモデル本人の右肩掛けです。季節は秋として登録。",
+    "img": "images/coord-bulk-pink-ribbon-hoodie-tiered-mini-20261215.png",
+    "catalog": "images/catalog-bulk-pink-ribbon-hoodie-tiered-mini-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-pink-ribbon-hoodie-tiered-mini-20261215-closed.png"
+    },
+    "itemIds": [
+      1848,
+      1849,
+      1850,
+      1851,
+      1852,
+      1853,
+      1854,
+      1855,
+      1856
+    ]
   }
 ]
