@@ -6313,5 +6313,32 @@
       2055,
       2056
     ]
+  },
+  {
+    "id": "bulk-white-fur-jacket-pink-tiered-mini-20261216",
+    "gender": "women",
+    "name": "ホワイトファージャケット×ピンクティアードミニ",
+    "season": "冬",
+    "description": "ボリューミーな白のフェイクファーショートジャケットに、黒のハートストーンキャミソールとピンクの3段ティアードフリルミニを合わせた華やかな冬コーディネート。スタッズ＆チェーンベルト、黒キルティングショルダーバッグ（モデル本人の右肩掛け、ピンクファーチャーム付き）、厚底ファー付きブーツ、ピンクサテンヘアリボンで甘辛に統一。レディース基準モデル160cm・M・靴23.5cm。",
+    "img": "images/coord-bulk-white-fur-jacket-pink-tiered-mini-20261216.png",
+    "catalog": "images/catalog-bulk-white-fur-jacket-pink-tiered-mini-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-white-fur-jacket-pink-tiered-mini-20261216-none.png",
+      "open": "images/coord-bulk-white-fur-jacket-pink-tiered-mini-20261216-open.png",
+      "closed": "images/coord-bulk-white-fur-jacket-pink-tiered-mini-20261216-closed.png"
+    },
+    "itemIds": [
+      2057,
+      2058,
+      2059,
+      2060,
+      2061,
+      2062,
+      2063,
+      2064,
+      2065,
+      2066,
+      2067
+    ]
   }
 ]
