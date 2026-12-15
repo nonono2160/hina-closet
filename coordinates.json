@@ -5894,5 +5894,31 @@
       1916,
       1917
     ]
+  },
+  {
+    "id": "bulk-colorblock-track-jacket-check-pleats-20261215",
+    "gender": "women",
+    "name": "カラーブロックトラックJK×チェックプリーツミニ",
+    "season": "秋",
+    "description": "ピンク×ホワイトのカラーブロックトラックジャケットにグラフィックTシャツとチェックプリーツミニスカート、レッグウォーマーと厚底スニーカーを合わせた秋のストリートガーリースタイル。バッグはモデル本人の左肩から斜め掛けし右腰に来る着用方法です。",
+    "img": "images/coord-bulk-colorblock-track-jacket-check-pleats-20261215.png",
+    "catalog": "images/catalog-bulk-colorblock-track-jacket-check-pleats-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-colorblock-track-jacket-check-pleats-20261215-none.png",
+      "open": "images/coord-bulk-colorblock-track-jacket-check-pleats-20261215-open.png",
+      "closed": "images/coord-bulk-colorblock-track-jacket-check-pleats-20261215-closed.png"
+    },
+    "itemIds": [
+      1918,
+      1919,
+      1920,
+      1921,
+      1922,
+      1923,
+      1924,
+      1925,
+      1926,
+      1927
+    ]
   }
 ]
