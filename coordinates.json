@@ -6139,5 +6139,27 @@
       1993,
       1994
     ]
+  },
+  {
+    "id": "bulk-gothic-long-coat-flare-slacks-20261216",
+    "gender": "men",
+    "name": "ゴシックロングコート×フレアスラックス",
+    "season": "秋",
+    "description": "シルバーボタンのゴシックロングコートにハイネックカットソーとフレアスラックスを合わせたオールブラックの地雷系・ゴシックサブカルスタイル。コートは前を開けてロザリオネックレスを見せるのが推奨で、レザーグローブは両手に着用、バッグはなし。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・M・靴26.0cm。季節は秋として登録。",
+    "img": "images/coord-bulk-gothic-long-coat-flare-slacks-20261216.png",
+    "catalog": "images/catalog-bulk-gothic-long-coat-flare-slacks-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-gothic-long-coat-flare-slacks-20261216-none.png",
+      "open": "images/coord-bulk-gothic-long-coat-flare-slacks-20261216-open.png",
+      "closed": "images/coord-bulk-gothic-long-coat-flare-slacks-20261216-closed.png"
+    },
+    "itemIds": [
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000
+    ]
   }
 ]
