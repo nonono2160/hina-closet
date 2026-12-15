@@ -6120,5 +6120,24 @@
       1988,
       1989
     ]
+  },
+  {
+    "id": "bulk-triple-heart-knit-pink-armcover-20261216",
+    "gender": "men",
+    "name": "トリプルハートニット×ピンクニットアームカバー",
+    "season": "秋",
+    "description": "黒のトリプルハートニットに白シャツの襟と裾をのぞかせ、ピンクのニットアームカバーを両腕に重ねた甘めの地雷系・ゴシックサブカルメンズコーディネート。ブラックワイドパンツと厚底ローファーで足元を引き締めます。メンズ基準モデル170cm・62kg・肩幅43cm・ウエスト76cm・Mサイズ・靴26.0cm。季節は秋として登録。",
+    "img": "images/coord-bulk-triple-heart-knit-pink-armcover-20261216.png",
+    "catalog": "images/catalog-bulk-triple-heart-knit-pink-armcover-20261216.jpg",
+    "views": {
+      "closed": "images/coord-bulk-triple-heart-knit-pink-armcover-20261216-closed.png"
+    },
+    "itemIds": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994
+    ]
   }
 ]
