@@ -5993,5 +5993,27 @@
       1953,
       1954
     ]
+  },
+  {
+    "id": "bulk-tailcoat-jacket-pinstripe-slacks-20261216",
+    "gender": "men",
+    "name": "燕尾ジャケット×ピンストライプスラックス",
+    "season": "秋",
+    "description": "黒の燕尾ジャケットにグレーのピンストライプスラックスを合わせた、執事風ゴシックメンズコーデ。ウイングカラーシャツの襟元に大きな蝶ネクタイ、白いショートグローブとエナメルオックスフォードでクラシカルに。メンズ基準170cm・62kg・肩幅43cm・ウエスト76cm・Mサイズ・靴26.0cm。季節は秋として登録。バッグはありません。",
+    "img": "images/coord-bulk-tailcoat-jacket-pinstripe-slacks-20261216.png",
+    "catalog": "images/catalog-bulk-tailcoat-jacket-pinstripe-slacks-20261216.jpg",
+    "views": {
+      "none": "images/coord-bulk-tailcoat-jacket-pinstripe-slacks-20261216-none.png",
+      "open": "images/coord-bulk-tailcoat-jacket-pinstripe-slacks-20261216-open.png",
+      "closed": "images/coord-bulk-tailcoat-jacket-pinstripe-slacks-20261216-closed.png"
+    },
+    "itemIds": [
+      1955,
+      1956,
+      1957,
+      1958,
+      1959,
+      1960
+    ]
   }
 ]
