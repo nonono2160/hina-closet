@@ -5324,5 +5324,30 @@
       1682,
       1683
     ]
+  },
+  {
+    "id": "bulk-bordeaux-military-coat-frill-skirt-20261215",
+    "gender": "women",
+    "name": "ボルドーミリタリーコート×フリルスカート",
+    "season": "秋",
+    "description": "ボルドーのダブルミリタリーコートに黒フリルティアードスカートを合わせたゴシックミリタリースタイル。ワークキャップとチョーカー、スタッズバッグの赤リボンがアクセント。コートを脱いだnone・開けたopenでは黒フリルジャボブラウスがインナーとして成立する構成です（判断記録）。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-bordeaux-military-coat-frill-skirt-20261215.png",
+    "catalog": "images/catalog-bulk-bordeaux-military-coat-frill-skirt-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-bordeaux-military-coat-frill-skirt-20261215-none.png",
+      "open": "images/coord-bulk-bordeaux-military-coat-frill-skirt-20261215-open.png",
+      "closed": "images/coord-bulk-bordeaux-military-coat-frill-skirt-20261215-closed.png"
+    },
+    "itemIds": [
+      1684,
+      1685,
+      1686,
+      1687,
+      1688,
+      1689,
+      1690,
+      1691,
+      1692
+    ]
   }
 ]
