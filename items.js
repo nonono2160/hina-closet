@@ -66966,5 +66966,300 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 2006,
+    "img": "images/2006.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:pink-satin-hair-ribbon",
+    "gender": "women",
+    "name": "サテンヘアリボン",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "ピンク",
+    "season": "冬",
+    "description": "頭頂部に着ける大きなピンクサテンのヘアリボン。公式カテゴリにヘアリボン区分がないため、ヘアアクセサリー／リボンで代替登録。想定素材：ポリエステルサテン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 16,
+      "高さ": 11
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2007,
+    "img": "images/2007.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:silver-heart-earrings",
+    "gender": "women",
+    "name": "ハートイヤリング",
+    "cat": "耳アクセサリー",
+    "sub": "イヤリング",
+    "position": "耳",
+    "layer": 15,
+    "color": "シルバー",
+    "season": "冬",
+    "description": "クリアストーン付きオープンハートが揺れるシルバーのイヤリング（左右1組）。想定素材：合金・ガラスストーン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 4.5,
+      "幅": 2.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2008,
+    "img": "images/2008.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:silver-layered-heart-necklace",
+    "gender": "women",
+    "name": "2連ハートネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首元",
+    "layer": 20,
+    "color": "シルバー",
+    "season": "冬",
+    "description": "小さいハートとストーン付きオープンハートの2連シルバーネックレス。想定素材：合金・ガラスストーン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 45
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2009,
+    "img": "images/2009.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:black-heart-stone-camisole",
+    "gender": "women",
+    "name": "袖なしハートストーンキャミソール",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "袖なし・ノースリーブのブラックキャミソール。胸元にクラウンとハートのラインストーン装飾（読める英字なし）。公式カテゴリにキャミソール区分がないため、トップス／シャツで代替登録し、袖なしのため袖丈は省略。想定素材：綿・ポリウレタン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 30,
+      "着丈": 42
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 28.5,
+        "着丈": 39.9
+      },
+      "M": {
+        "肩幅": 30,
+        "着丈": 42
+      },
+      "L": {
+        "肩幅": 31.5,
+        "着丈": 44.1
+      },
+      "LL": {
+        "肩幅": 33,
+        "着丈": 46.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2010,
+    "img": "images/2010.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:white-frill-tiered-mini-skirt",
+    "gender": "women",
+    "name": "白フリルティアードミニスカート",
+    "cat": "スカート",
+    "sub": "ミニ",
+    "position": "腰",
+    "layer": 35,
+    "color": "ホワイト",
+    "season": "冬",
+    "description": "3段のフリルティアードにレース裾を重ねたホワイトのミニスカート。シャーリングウエスト。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 36
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 34.2
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 36
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 37.8
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 39.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2011,
+    "img": "images/2011.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:black-studs-chain-belt",
+    "gender": "women",
+    "name": "スタッズ＆チェーンベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 45,
+    "color": "ブラック×シルバー",
+    "season": "冬",
+    "description": "ラインストーン縁の大きなシルバーバックル、スタッズ、2連チェーンとハートチャーム付きのブラックベルト。チェーンはベルト一体型。想定素材：合成皮革・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 4.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2012,
+    "img": "images/2012.png",
+    "variants": {
+      "open": {
+        "img": "images/2012-open.png"
+      }
+    },
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:pink-shaggy-knit-cardigan",
+    "gender": "women",
+    "name": "シャギーニットカーディガン",
+    "cat": "トップス",
+    "sub": "カーディガン",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ピンク",
+    "season": "冬",
+    "description": "ふんわりピンクのオーバーサイズ・シャギーニットカーディガン。Vネック、パッチポケット、ピンクボタン。前開きのため閉じ画像をメイン、開き画像をopenImageとする1アイテム登録。想定素材：アクリル・ナイロンシャギーニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 52,
+      "着丈": 66,
+      "袖丈": 50
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 49.4,
+        "着丈": 62.7,
+        "袖丈": 47.5
+      },
+      "M": {
+        "肩幅": 52,
+        "着丈": 66,
+        "袖丈": 50
+      },
+      "L": {
+        "肩幅": 54.6,
+        "着丈": 69.3,
+        "袖丈": 52.5
+      },
+      "LL": {
+        "肩幅": 57.2,
+        "着丈": 72.6,
+        "袖丈": 55
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2013,
+    "img": "images/2013.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:black-platform-fur-boots",
+    "gender": "women",
+    "name": "厚底ファー付きブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 40,
+    "color": "ブラック×ブラウン",
+    "season": "冬",
+    "description": "ブラウンファーの履き口、ベルトバックル、厚底プラットフォームとチャンキーヒールのブラック膝下ブーツ。基準サイズ23.5cm。想定素材：合成皮革・フェイクファー。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 9,
+      "筒丈": 34
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2014,
+    "img": "images/2014.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:black-quilting-shoulder-bag",
+    "gender": "women",
+    "name": "キルティングショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "冬",
+    "description": "モデル本人の右肩にショルダーストラップで掛けるブラックのキルティングバッグ。トップハンドルと取り外し可能なショルダーストラップ付き。ピンクファーチャームは独立商品として別登録し、本商品画像には含みません。ロゴなし。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 19,
+      "マチ": 10,
+      "持ち手の長さ": 85
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 2015,
+    "img": "images/2015.png",
+    "bulkKey": "shaggy-knit-cardigan-white-frill-tiered-20261216:pink-fur-pom-bag-charm",
+    "gender": "women",
+    "name": "ピンクファーポンポンバッグチャーム",
+    "cat": "ファッション小物",
+    "sub": "バッグチャーム",
+    "position": "バッグ本体",
+    "layer": 80,
+    "color": "ピンク",
+    "season": "冬",
+    "description": "シルバーチェーンとカニカン付きのピンクフェイクファー・ポンポンチャーム。バッグ本体に付ける独立商品で、商品画像はチャーム単体（バッグなし）。想定素材：フェイクファー・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 8,
+      "高さ": 12
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];
