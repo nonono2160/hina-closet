@@ -60446,5 +60446,364 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1805,
+    "img": "images/1805.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-stud-ribbon-cap",
+    "gender": "women",
+    "name": "スタッズリボンキャップ",
+    "cat": "帽子",
+    "sub": "キャップ",
+    "position": "頭",
+    "layer": 85,
+    "color": "ブラック×ピンク",
+    "season": "秋",
+    "description": "シルバースタッズの帯と両サイドのダスティピンクリボンが付いたブラックミリタリーキャップ。想定素材：ポリエステル・サテンリボン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "頭周り": 56,
+      "つば長さ": 6
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1806,
+    "img": "images/1806.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-lace-choker",
+    "gender": "women",
+    "name": "レースチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首元",
+    "layer": 70,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "細いブラック花柄レースのチョーカー。想定素材：ポリエステルレース。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 36,
+      "幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1807,
+    "img": "images/1807.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:silver-cross-earrings",
+    "gender": "women",
+    "name": "十字ピアス",
+    "cat": "耳アクセサリー",
+    "sub": "ピアス",
+    "position": "耳",
+    "layer": 72,
+    "color": "シルバー",
+    "season": "秋",
+    "description": "短いチェーンの下にシルバーの十字が揺れるピアス（左右1組）。想定素材：合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 5,
+      "幅": 2
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1808,
+    "img": "images/1808.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-frill-blouse",
+    "gender": "women",
+    "name": "フリル長袖ブラウス",
+    "cat": "トップス",
+    "sub": "ブラウス",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "尖り襟と前立て両側の縦フリル、フリルカフスが特徴のブラック長袖ブラウス。リボンタイとジャケットは独立商品のため本商品画像に含みません。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 36,
+      "着丈": 56,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 34.2,
+        "着丈": 53.2,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 36,
+        "着丈": 56,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 37.8,
+        "着丈": 58.8,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 39.6,
+        "着丈": 61.6,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1809,
+    "img": "images/1809.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:pink-satin-ribbon-tie",
+    "gender": "women",
+    "name": "サテンリボンタイ",
+    "cat": "その他",
+    "sub": "リボンタイ",
+    "position": "胸元",
+    "layer": 65,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "ブラウスの襟元に付ける取り外し可能なダスティピンクサテンの大きなリボンタイ。ブラウスとは独立商品として、その他／リボンタイで登録。想定素材：ポリエステルサテン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 16,
+      "全長": 24
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1810,
+    "img": "images/1810.png",
+    "variants": {
+      "open": {
+        "img": "images/1810-open.png"
+      }
+    },
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-military-jacket",
+    "gender": "women",
+    "name": "ミリタリージャケット",
+    "cat": "アウター",
+    "sub": "ジャケット",
+    "position": "上半身",
+    "layer": 55,
+    "color": "ブラック×ピンク",
+    "season": "秋",
+    "description": "ダスティピンクのパイピング、ダブルブレストのシルバーボタン、両胸のシルバーチェーン、袖口のピンク2本ラインが特徴のブラックショートミリタリージャケット。前閉じをimage、前開きをopenImageとする同一商品。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 38,
+      "着丈": 48,
+      "袖丈": 58
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 36.1,
+        "着丈": 45.6,
+        "袖丈": 55.1
+      },
+      "M": {
+        "肩幅": 38,
+        "着丈": 48,
+        "袖丈": 58
+      },
+      "L": {
+        "肩幅": 39.9,
+        "着丈": 50.4,
+        "袖丈": 60.9
+      },
+      "LL": {
+        "肩幅": 41.8,
+        "着丈": 52.8,
+        "袖丈": 63.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1811,
+    "img": "images/1811.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:pink-check-pleats-skirt",
+    "gender": "women",
+    "name": "ピンクチェックプリーツスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 40,
+    "color": "ピンク×ブラック",
+    "season": "秋",
+    "description": "ピンク×ブラックのタータンチェックプリーツミニスカート。前ウエストの黒ベルトストラップとDリング、両サイドのシルバーチェーン付き。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 42
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 39.9
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 42
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 44.1
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 46.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1812,
+    "img": "images/1812.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-stud-shoulder-bag",
+    "gender": "women",
+    "name": "スタッズショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "右肩",
+    "layer": 75,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "モデル本人の右肩に掛けて着用する、スタッズ付きフラップとシルバーバックル留めのブラック合皮ショルダーバッグ。肩掛け可能な長さのストラップ付き。ピンクのチャームは独立商品のため本商品画像に含みません。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 26,
+      "高さ": 20,
+      "マチ": 10,
+      "持ち手の長さ": 105
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1813,
+    "img": "images/1813.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:pink-round-bag-charm",
+    "gender": "women",
+    "name": "丸型バッグチャーム",
+    "cat": "ファッション小物",
+    "sub": "バッグチャーム",
+    "position": "バッグ本体",
+    "layer": 78,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "バッグ本体のサイドに付けるダスティピンクの丸型合皮バッグチャーム（チェーン・留め具付き）。バッグ本体を含まないチャーム単体の商品画像で、ファッション小物／バッグチャームとして登録。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "直径": 9,
+      "全長": 14
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1814,
+    "img": "images/1814.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:pink-thigh-garter",
+    "gender": "women",
+    "name": "レッグストラップガーター",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "太もも",
+    "layer": 25,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "ダスティピンクの太もも用レッグストラップ／ガーター（左右1組、前面バックルとストッキング留めクリップ付き）。ストッキングとは独立商品。公式カテゴリにガーター区分がないため、ベルト／ベルト（position=太もも）で代替登録。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "太もも周り": 46,
+      "ストラップ長さ": 12
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1815,
+    "img": "images/1815.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-sheer-thigh-stockings",
+    "gender": "women",
+    "name": "シアーニーハイストッキング",
+    "cat": "靴下・ストッキング",
+    "sub": "ストッキング",
+    "position": "脚",
+    "layer": 20,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "太い黒の履き口帯が付いたブラックシアーニーハイストッキング（左右1組、つま先・かかと一体）。ガーターは独立商品として別登録。想定素材：ナイロン・ポリウレタン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "総丈": 62,
+      "履き口幅": 17
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 58.9,
+        "履き口幅": 16.1
+      },
+      "M": {
+        "総丈": 62,
+        "履き口幅": 17
+      },
+      "L": {
+        "総丈": 65.1,
+        "履き口幅": 17.9
+      },
+      "LL": {
+        "総丈": 68.2,
+        "履き口幅": 18.7
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1816,
+    "img": "images/1816.png",
+    "bulkKey": "black-military-jacket-pink-check-pleats-20261215:black-platform-laceup-boots",
+    "gender": "women",
+    "name": "厚底レースアップブーツ",
+    "cat": "靴",
+    "sub": "ブーツ",
+    "position": "足",
+    "layer": 45,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "レースアップと厚底プラットフォームソールのブラック合皮ショートブーツ。基準サイズ23.5cm。公式カテゴリでは靴／ブーツで登録。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 7,
+      "筒丈": 16
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

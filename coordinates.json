@@ -5621,5 +5621,33 @@
       1803,
       1804
     ]
+  },
+  {
+    "id": "bulk-black-military-jacket-pink-check-pleats-20261215",
+    "gender": "women",
+    "name": "ブラックミリタリージャケット×ピンクチェックプリーツ",
+    "season": "秋",
+    "description": "ピンクパイピングのブラックミリタリージャケットに黒フリルブラウスとピンクリボンタイ、ピンクチェックプリーツスカートを合わせた秋のミリタリーゴシックスタイル。バッグはモデル本人の右肩掛けです。",
+    "img": "images/coord-bulk-black-military-jacket-pink-check-pleats-20261215.png",
+    "catalog": "images/catalog-bulk-black-military-jacket-pink-check-pleats-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-black-military-jacket-pink-check-pleats-20261215-none.png",
+      "open": "images/coord-bulk-black-military-jacket-pink-check-pleats-20261215-open.png",
+      "closed": "images/coord-bulk-black-military-jacket-pink-check-pleats-20261215-closed.png"
+    },
+    "itemIds": [
+      1805,
+      1806,
+      1807,
+      1808,
+      1809,
+      1810,
+      1811,
+      1812,
+      1813,
+      1814,
+      1815,
+      1816
+    ]
   }
 ]
