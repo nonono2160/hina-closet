@@ -5396,5 +5396,32 @@
       1710,
       1711
     ]
+  },
+  {
+    "id": "bulk-bordeaux-cape-corset-dress-20261215",
+    "gender": "women",
+    "name": "ボルドーケープ×コルセットワンピ",
+    "season": "秋",
+    "description": "ボルドーのショートケープと黒コルセットベルトがクラシカルな、ダークゴシック＆ドーリーコーデ。白フリルブラウスとボルドーティアードワンピに、ハートバッグと厚底レースアップシューズでエッジを効かせて。バッグはモデル本人の右肩掛けです。",
+    "img": "images/coord-bulk-bordeaux-cape-corset-dress-20261215.png",
+    "catalog": "images/catalog-bulk-bordeaux-cape-corset-dress-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-bordeaux-cape-corset-dress-20261215-none.png",
+      "open": "images/coord-bulk-bordeaux-cape-corset-dress-20261215-open.png",
+      "closed": "images/coord-bulk-bordeaux-cape-corset-dress-20261215-closed.png"
+    },
+    "itemIds": [
+      1712,
+      1713,
+      1714,
+      1715,
+      1716,
+      1717,
+      1718,
+      1719,
+      1720,
+      1721,
+      1722
+    ]
   }
 ]
