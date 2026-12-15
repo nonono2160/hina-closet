@@ -63514,5 +63514,342 @@ const items=[
     },
     "sizeType": "推定・仮想サイズ",
     "aiGenerated": true
+  },
+  {
+    "id": 1907,
+    "img": "images/1907.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:pink-hair-ribbon-pair",
+    "gender": "women",
+    "name": "サテンヘアリボン（左右1組）",
+    "cat": "ヘアアクセサリー",
+    "sub": "リボン",
+    "position": "頭",
+    "layer": 10,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "大きなピンクサテンのヘアリボン左右1組。長いリボンテール付きで両サイドに着用。想定素材：ポリエステルサテン。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 28,
+      "高さ": 30
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1908,
+    "img": "images/1908.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:pink-black-check-pleats-mini-skirt",
+    "gender": "women",
+    "name": "プリーツチェックスカート",
+    "cat": "スカート",
+    "sub": "プリーツ",
+    "position": "腰",
+    "layer": 20,
+    "color": "ピンク×ブラック",
+    "season": "秋",
+    "description": "ピンク×ブラックのチェック柄プリーツミニスカート。脇に小さなシルバーチェーンチャーム付き。総丈38cmはシート記載値、その他寸法は推定。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 64,
+      "総丈": 38
+    },
+    "sizeVariants": {
+      "S": {
+        "ウエスト": 60.8,
+        "総丈": 36.1
+      },
+      "M": {
+        "ウエスト": 64,
+        "総丈": 38
+      },
+      "L": {
+        "ウエスト": 67.2,
+        "総丈": 39.9
+      },
+      "LL": {
+        "ウエスト": 70.4,
+        "総丈": 41.8
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1909,
+    "img": "images/1909.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:white-bear-graphic-tshirt",
+    "gender": "women",
+    "name": "くまグラフィックTシャツ",
+    "cat": "トップス",
+    "sub": "シャツ",
+    "position": "上半身",
+    "layer": 30,
+    "color": "ホワイト",
+    "season": "秋",
+    "description": "くまとハートのプリントが可愛いホワイトの半袖Tシャツ。文字部分は読める英字ではなく抽象的なピンクの装飾スワールに置換。公式カテゴリにTシャツ区分がないため、トップス／シャツで代替登録。想定素材：綿。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 40,
+      "着丈": 62,
+      "袖丈": 20
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 38,
+        "着丈": 58.9,
+        "袖丈": 19
+      },
+      "M": {
+        "肩幅": 40,
+        "着丈": 62,
+        "袖丈": 20
+      },
+      "L": {
+        "肩幅": 42,
+        "着丈": 65.1,
+        "袖丈": 21
+      },
+      "LL": {
+        "肩幅": 44,
+        "着丈": 68.2,
+        "袖丈": 22
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1910,
+    "img": "images/1910.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:ivory-ribbon-leg-warmers",
+    "gender": "women",
+    "name": "リボン付レッグウォーマー",
+    "cat": "靴下・ストッキング",
+    "sub": "ソックス",
+    "position": "脚",
+    "layer": 30,
+    "color": "アイボリー×ピンク",
+    "season": "秋",
+    "description": "ピンクリボンとポンポン付きのアイボリーざっくりニットレッグウォーマー（左右1組）。つま先・かかとのない筒型で、ルーズソックスとは別物。公式カテゴリにレッグウォーマー区分がないため、靴下・ストッキング／ソックスで代替登録し筒型であることを明記。想定素材：アクリルニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "総丈": 40,
+      "履き口幅": 16
+    },
+    "sizeVariants": {
+      "S": {
+        "総丈": 38,
+        "履き口幅": 15.2
+      },
+      "M": {
+        "総丈": 40,
+        "履き口幅": 16
+      },
+      "L": {
+        "総丈": 42,
+        "履き口幅": 16.8
+      },
+      "LL": {
+        "総丈": 44,
+        "履き口幅": 17.6
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1911,
+    "img": "images/1911.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:white-pink-platform-sneakers",
+    "gender": "women",
+    "name": "厚底スニーカー",
+    "cat": "靴",
+    "sub": "スニーカー",
+    "position": "足",
+    "layer": 40,
+    "color": "ホワイト×ピンク",
+    "season": "秋",
+    "description": "ホワイト×ピンクの厚底スニーカー。基準サイズ23.5cm・ヒール6cmはシート記載値。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "靴サイズ": 23.5,
+      "ヒール高": 6
+    },
+    "sizeVariants": {
+      "22.0": {
+        "靴サイズ": 22
+      },
+      "22.5": {
+        "靴サイズ": 22.5
+      },
+      "23.0": {
+        "靴サイズ": 23
+      },
+      "23.5": {
+        "靴サイズ": 23.5
+      },
+      "24.0": {
+        "靴サイズ": 24
+      },
+      "24.5": {
+        "靴サイズ": 24.5
+      },
+      "25.0": {
+        "靴サイズ": 25
+      },
+      "25.5": {
+        "靴サイズ": 25.5
+      },
+      "26.0": {
+        "靴サイズ": 26
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1912,
+    "img": "images/1912.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:black-chain-heart-belt",
+    "gender": "women",
+    "name": "チェーンハートベルト",
+    "cat": "ベルト",
+    "sub": "ベルト",
+    "position": "ウエスト",
+    "layer": 45,
+    "color": "ブラック",
+    "season": "秋",
+    "description": "シルバーバックルとアイレットのブラックベルト。シルバーチェーンとハートチャーム付き。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "ウエスト": 68,
+      "幅": 4
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1913,
+    "img": "images/1913.png",
+    "variants": {
+      "open": {
+        "img": "images/1913-open.png"
+      }
+    },
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:pink-ribbon-knit-cardigan",
+    "gender": "women",
+    "name": "リボンニットカーディガン",
+    "cat": "トップス",
+    "sub": "カーディガン",
+    "position": "上半身",
+    "layer": 50,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "袖のリボンタイとパールボタンが可愛いピンクのゆるニットカーディガン。胸元ハート刺繍、パッチポケット付き。前開きのため閉じ画像をメイン、開き画像をopenImageとする1アイテム登録。着丈68cmはシート記載値、その他寸法は推定。想定素材：アクリルニット。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "肩幅": 46,
+      "着丈": 68,
+      "袖丈": 52
+    },
+    "sizeVariants": {
+      "S": {
+        "肩幅": 43.7,
+        "着丈": 64.6,
+        "袖丈": 49.4
+      },
+      "M": {
+        "肩幅": 46,
+        "着丈": 68,
+        "袖丈": 52
+      },
+      "L": {
+        "肩幅": 48.3,
+        "着丈": 71.4,
+        "袖丈": 54.6
+      },
+      "LL": {
+        "肩幅": 50.6,
+        "着丈": 74.8,
+        "袖丈": 57.2
+      }
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1914,
+    "img": "images/1914.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:silver-heart-necklace",
+    "gender": "women",
+    "name": "ハートネックレス",
+    "cat": "首アクセサリー",
+    "sub": "ネックレス",
+    "position": "首元",
+    "layer": 55,
+    "color": "シルバー×ピンク",
+    "season": "秋",
+    "description": "ピンクハートペンダントのシルバーチェーンネックレス。小さな星チャーム付き。想定素材：合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "全長": 45
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1915,
+    "img": "images/1915.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:black-heart-choker",
+    "gender": "women",
+    "name": "ハートチョーカー",
+    "cat": "首アクセサリー",
+    "sub": "チョーカー",
+    "position": "首元",
+    "layer": 60,
+    "color": "ブラック×ピンク",
+    "season": "秋",
+    "description": "ピンクハートペンダント付きのブラックベルベットチョーカー。想定素材：ベルベット・合金。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "首周り": 32,
+      "幅": 1.5
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1916,
+    "img": "images/1916.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:pink-heart-shoulder-bag",
+    "gender": "women",
+    "name": "ハートショルダーバッグ",
+    "cat": "バッグ",
+    "sub": "ショルダー",
+    "position": "左肩から右腰への斜め掛け",
+    "layer": 70,
+    "color": "ピンク",
+    "season": "秋",
+    "description": "モデル本人の左肩から右腰へ斜め掛け（クロスボディ）で着用する、キルティングハート窓とシルバーハートスタッズのピンクハート型ショルダーバッグ。斜め掛けに適した長さのショルダーストラップ付き。くまチャームは独立商品として別登録し、本商品画像には含みません。想定素材：合成皮革。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 22,
+      "高さ": 19,
+      "マチ": 8,
+      "持ち手の長さ": 115
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
+  },
+  {
+    "id": 1917,
+    "img": "images/1917.png",
+    "bulkKey": "ribbon-knit-cardigan-check-pleats-20261215:brown-bear-plush-charm",
+    "gender": "women",
+    "name": "くまぬいぐるみチャーム",
+    "cat": "ファッション小物",
+    "sub": "ぬいぐるみチャーム",
+    "position": "バッグ本体",
+    "layer": 80,
+    "color": "ブラウン",
+    "season": "秋",
+    "description": "赤リボン付きの茶色いくまぬいぐるみバッグチャーム。バッグ本体に付ける独立商品で、商品画像はチャーム単体（バッグなし）。想定素材：ポリエステル。寸法はデザイン推定値（設計値）で実測値ではありません。不足寸法は推定です。",
+    "sizes": {
+      "幅": 10,
+      "高さ": 14
+    },
+    "sizeType": "推定・仮想サイズ",
+    "aiGenerated": true
   }
 ];

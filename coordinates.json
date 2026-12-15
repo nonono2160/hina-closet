@@ -5867,5 +5867,32 @@
       1905,
       1906
     ]
+  },
+  {
+    "id": "bulk-ribbon-knit-cardigan-check-pleats-20261215",
+    "gender": "women",
+    "name": "リボンニットカーディガン×チェックプリーツミニ",
+    "season": "秋",
+    "description": "リボンタイが可愛いピンクのゆるニットカーディガンに、くまTシャツとピンク×ブラックのチェックプリーツスカートを合わせたガーリーなストリートスタイル。レッグウォーマーと厚底スニーカーで足元に重厚感を。バッグはモデル本人の左肩から右腰への斜め掛けで、くまチャームはバッグ本体に付けます。基準モデル160cm・M・靴23.5cm。季節は秋です。",
+    "img": "images/coord-bulk-ribbon-knit-cardigan-check-pleats-20261215.png",
+    "catalog": "images/catalog-bulk-ribbon-knit-cardigan-check-pleats-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-ribbon-knit-cardigan-check-pleats-20261215-none.png",
+      "open": "images/coord-bulk-ribbon-knit-cardigan-check-pleats-20261215-open.png",
+      "closed": "images/coord-bulk-ribbon-knit-cardigan-check-pleats-20261215-closed.png"
+    },
+    "itemIds": [
+      1907,
+      1908,
+      1909,
+      1910,
+      1911,
+      1912,
+      1913,
+      1914,
+      1915,
+      1916,
+      1917
+    ]
   }
 ]
