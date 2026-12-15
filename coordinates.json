@@ -5423,5 +5423,27 @@
       1721,
       1722
     ]
+  },
+  {
+    "id": "bulk-red-ribbon-hoodie-tiered-mini-20261215",
+    "gender": "women",
+    "name": "レッドリボンフーディ×黒ティアードミニスカート",
+    "season": "秋",
+    "description": "レッド×ブラックのサブカルゴシックに、リボンとティアードを効かせたエッジの効いたガーリースタイル。ネコ耳ヘアクリップとスタッズチョーカー、ボーダーのアーム＆レッグウォーマー、厚底バックルシューズで甘辛に。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-red-ribbon-hoodie-tiered-mini-20261215.png",
+    "catalog": "images/catalog-bulk-red-ribbon-hoodie-tiered-mini-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-red-ribbon-hoodie-tiered-mini-20261215-closed.png"
+    },
+    "itemIds": [
+      1723,
+      1724,
+      1725,
+      1726,
+      1727,
+      1728,
+      1729,
+      1730
+    ]
   }
 ]
