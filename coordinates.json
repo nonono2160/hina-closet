@@ -5920,5 +5920,32 @@
       1926,
       1927
     ]
+  },
+  {
+    "id": "bulk-stadium-jacket-check-pleats-20261215",
+    "gender": "women",
+    "name": "スタジャン風アウター×チェックプリーツミニ",
+    "season": "秋",
+    "description": "ピンク×ホワイトのスタジャンにチェックプリーツスカートを合わせた、アメカジ風ストリートガーリースタイル。くまTシャツとレッグウォーマー、ハートバッグで甘さを足し、黒ベルトとチョーカーで締めた秋コーデ。バッグはモデル本人の右肩から左腰への斜め掛けです。",
+    "img": "images/coord-bulk-stadium-jacket-check-pleats-20261215.png",
+    "catalog": "images/catalog-bulk-stadium-jacket-check-pleats-20261215.jpg",
+    "views": {
+      "none": "images/coord-bulk-stadium-jacket-check-pleats-20261215-none.png",
+      "open": "images/coord-bulk-stadium-jacket-check-pleats-20261215-open.png",
+      "closed": "images/coord-bulk-stadium-jacket-check-pleats-20261215-closed.png"
+    },
+    "itemIds": [
+      1928,
+      1929,
+      1930,
+      1931,
+      1932,
+      1933,
+      1934,
+      1935,
+      1936,
+      1937,
+      1938
+    ]
   }
 ]
