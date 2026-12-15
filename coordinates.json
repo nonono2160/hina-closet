@@ -5445,5 +5445,28 @@
       1729,
       1730
     ]
+  },
+  {
+    "id": "bulk-bordeaux-velour-dress-corset-20261215",
+    "gender": "women",
+    "name": "ボルドーベロアワンピ×コルセットベルト",
+    "season": "秋",
+    "description": "白フリル襟のボルドーベロアティアードワンピースに黒コルセットベルトと黒リボンタイを合わせた、クラシカルなゴシックロリータスタイル。黒フリルヘッドドレス、チョーカー、ハートショルダーバッグ、網ニーハイと赤リボンガーター、厚底レースアップシューズで仕上げました。バッグはモデル本人の右肩掛けです。季節は秋です。",
+    "img": "images/coord-bulk-bordeaux-velour-dress-corset-20261215.png",
+    "catalog": "images/catalog-bulk-bordeaux-velour-dress-corset-20261215.jpg",
+    "views": {
+      "closed": "images/coord-bulk-bordeaux-velour-dress-corset-20261215-closed.png"
+    },
+    "itemIds": [
+      1731,
+      1732,
+      1733,
+      1734,
+      1735,
+      1736,
+      1737,
+      1738,
+      1739
+    ]
   }
 ]
