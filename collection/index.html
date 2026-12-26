@@ -5,7 +5,7 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>HINA COLLECTION — ひなコレクション</title>
+<title>HINA COORDINATE BOOK — コーデブック</title>
 <style>
   [hidden]{display:none!important}
   button:focus-visible,a:focus-visible,label:focus-within{outline:3px solid #477fb6;outline-offset:3px}
@@ -175,7 +175,7 @@
   header,.controls{flex-shrink:0}
   .book{width:min(92vw,calc((100vh - 185px)*.72),520px);width:min(92vw,calc((100dvh - 185px)*.72),520px)}
   .cover .tap{border:0;cursor:pointer;font-family:inherit;min-height:44px}
-  .cover .masthead h2{font-size:clamp(25px,8vw,44px)}
+  .cover .masthead h2{font-size:clamp(23px,7vw,36px);letter-spacing:.02em;overflow-wrap:anywhere}
   .nav button:disabled{opacity:.38;cursor:default}
   .status{font-size:12px;color:#665282;text-align:center}
   .status:empty{display:none}
@@ -191,8 +191,8 @@
 <body>
 <header>
   <a class="back" href="../">‹ HINA CLOSET</a>
-  <h1>HINA COLLECTION</h1>
-  <p>ひなコレクション</p>
+  <h1>コーデブック</h1>
+  <p>HINA CLOSET</p>
 </header>
 
 <div class="stage" id="stage">
@@ -214,17 +214,16 @@
       <span class="sparkle" style="right:13%;top:24%;animation-delay:.7s">✦</span>
       <span class="sparkle" style="left:20%;top:58%;animation-delay:1.3s;font-size:13px">✦</span>
       <span class="sparkle" style="right:18%;top:64%;animation-delay:1.9s;font-size:14px">✦</span>
-      <div class="page-foot">HINA COLLECTION</div>
-      <div class="flip" id="flip">HINA COLLECTION</div>
+      <div class="page-foot">HINA COORDINATE BOOK</div>
+      <div class="flip" id="flip">HINA COORDINATE BOOK</div>
     </div>
 
     <div class="cover" id="cover">
       <div class="masthead">
-        <div class="vol">FASHION &nbsp;•&nbsp; COORDINATE BOOK</div>
-        <h2>HINA<br>COLLECTION</h2>
+        <div class="vol">HINA CLOSET</div>
+        <h2>COORDINATE<br>BOOK</h2>
       </div>
       <img id="coverImg" alt="">
-      <div class="coverline">誌面から、<br>モデルが飛び出す。</div>
       <button class="tap" id="openBtn" type="button">タップで開く ▶</button>
     </div>
   </div>
