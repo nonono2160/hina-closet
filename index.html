@@ -19,8 +19,8 @@ const collectionLink=document.querySelector("#collectionEntry a");if(collectionL
 const MAX_ITEMS=30; // 既存アプリの hinaMaxItemsPerImport と同じ
 const byId=id=>availableItems.find(x=>x.id===id);
 function defaultSize(x){const keys=Object.keys(x?.sizeVariants||{});return keys.includes('M')?'M':keys.includes('23.5')?'23.5':keys[0]||null}
-let registered=new Set(),registeredCoordinates=new Set(),coordinateRemaining=null,coordinateLimit=null,coordinateLots=[],daily={},sending=false,message='';
-const bar=document.createElement('section');bar.className='import-bar';
+let registered=new Set(),registeredCoordinates=new Set(),coordinateRemaining=null,coordinateLimit=null,coordinateLots=[],daily={},unlimited=false,quotaKnown=false,sending=false,message='';
+const bar=document.createElement('section');bar.className='import-bar';bar.hidden=true;
 const quotaDetails=document.createElement('div');quotaDetails.style.cssText='font-size:12px;white-space:pre-line;margin:6px 0';
 const status=document.createElement('span'),quotaToggle=document.createElement('button'),quotaLabel=document.createElement('span');
 quotaToggle.type='button';quotaToggle.className='quota-toggle';quotaDetails.id='quota-details';quotaDetails.hidden=true;
@@ -40,19 +40,27 @@ function coordinateInfo(){
  return {valid:true,ids,done,allRegistered};
 }
 function refresh(){
+ // 旧アプリ（unlimited未送信/false）は従来の枠表示を維持。trueのときは枠の数・期限・ボーナスを全て非表示。
+ bar.hidden=!quotaKnown||unlimited;
+ if(unlimited){status.textContent='';quotaDetails.textContent='';quotaDetails.hidden=true;quotaToggle.setAttribute('aria-expanded','false');quotaLabel.textContent='くわしく▼'}
+ else{
  status.textContent='コーデ一式 '+(coordinateRemaining??'–')+'/'+(coordinateLimit??'–');
  const active=coordinateLots.filter(x=>x.remaining>0&&x.expiresOn).sort((a,b)=>a.expiresOn.localeCompare(b.expiresOn));
  const expiry=active.length?'直近のコーデ期限：'+active[0].expiresOn+'まで '+active.filter(x=>x.expiresOn===active[0].expiresOn).reduce((n,x)=>n+x.remaining,0)+'枠':'';
  quotaDetails.textContent=[daily.firstBonusToday?'初回特典：コーデ5枠獲得':'',expiry,coordinateRemaining===null?'':'ニュース・X・ブログ '+Math.min(12,daily.combinedViews??((daily.newsViews??0)+(daily.blogViews??0)))+'/12 ／ +'+(daily.viewBonusesGranted??(Number(!!daily.newsBonusGranted)+Number(!!daily.blogBonusGranted)))+'枠獲得'].filter(Boolean).join('\n');
+ }
  const info=coordinateInfo(),ready=info.valid&&info.done&&info.allRegistered;
  label.textContent=ready?'このコーデを試着する':'コーデ一式を取り込む';
  cb.disabled=!info.valid||sending;
- const note=!info.valid?info.reason:message|| (ready?'取り込み済み・枠は消費しません':info.done?'取り込み済みコーデの不足素材を確認します':'');
+ const note=!info.valid?info.reason:message|| (ready?(unlimited?'取り込み済み':'取り込み済み・枠は消費しません'):info.done?'取り込み済みコーデの不足素材を確認します':'');
  detailStatus.textContent=note;detailStatus.hidden=!note;detailStatus.dataset.error=String(!info.valid||!!message);
 }
 window.hinaOshiUpdate=data=>{
- if(!data||data.version!==2||!Number.isInteger(data.coordinateRemaining)||!Number.isInteger(data.singleRemaining))return;
- coordinateRemaining=data.coordinateRemaining;coordinateLimit=Number.isInteger(data.coordinateLimit)?data.coordinateLimit:null;
+ if(!data||data.version!==2)return;
+ const nextUnlimited=data.unlimited===true;
+ if(!nextUnlimited&&(!Number.isInteger(data.coordinateRemaining)||!Number.isInteger(data.singleRemaining)))return;
+ quotaKnown=true;unlimited=nextUnlimited;
+ coordinateRemaining=unlimited?null:data.coordinateRemaining;coordinateLimit=unlimited?null:(Number.isInteger(data.coordinateLimit)?data.coordinateLimit:null);
  coordinateLots=Array.isArray(data.coordinateLots)?data.coordinateLots:[];daily=data.daily||{};
  registeredCoordinates=new Set((Array.isArray(data.registeredCoordinateIds)?data.registeredCoordinateIds:[]).map(String));
  registered=new Set((Array.isArray(data.registeredIds)?data.registeredIds:[]).filter(Number.isSafeInteger));
