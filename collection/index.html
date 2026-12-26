@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'none'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HINA COLLECTION — ひなコレクション</title>
 <style>
@@ -89,7 +89,7 @@
     perspective:1400px; -webkit-perspective:1400px; pointer-events:none;
   }
   .model{
-    height:82%; margin-bottom:6.5%; max-width:88%; object-fit:contain;
+    height:78%; margin-bottom:6.5%; max-width:88%; object-fit:contain;
     transform-origin:50% 100%;
     transform:rotateX(78deg) translateY(4%) scale(.92) translateZ(0);
     -webkit-backface-visibility:hidden; backface-visibility:hidden;
@@ -152,33 +152,9 @@
     animation:pulse 1.8s ease-in-out infinite}
   @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
 
-  /* my-model placeholder */
-  .mymodel{
-    height:82%; margin-bottom:6.5%; aspect-ratio:.62; max-width:88%;
-    border:2.5px dashed #c3aee8; border-radius:22px; background:rgba(255,255,255,.55);
-    display:none; flex-direction:column; align-items:center; justify-content:center; gap:10px;
-    text-align:center; padding:20px; color:#8a76b8;
-    transform-origin:50% 100%; transform:rotateX(78deg) translateZ(0); opacity:0; -webkit-backface-visibility:hidden; backface-visibility:hidden;
-    transition:transform 2.1s cubic-bezier(.25,.9,.3,1) .45s, opacity .35s ease .45s;
-  }
-  .book.risen .mymodel{transform:rotateX(0) translateZ(0);opacity:1}
-  .book.settled .mymodel{transition:none;transform:none;opacity:1}
-  .mymodel .sil{font-size:64px;opacity:.5;line-height:1}
-  .mymodel b{font-size:15px}
-  .mymodel p{font-size:11.5px;line-height:1.7;opacity:.85}
-  .mymodel label{background:linear-gradient(90deg,#8fcdf5,#c3aee8);color:#fff;font-weight:800;font-size:13px;
-    padding:10px 20px;border-radius:999px;cursor:pointer;pointer-events:auto}
-  .mymodel input{display:none}
-  .mymodel img{max-height:100%;max-width:100%;object-fit:contain;border-radius:16px;display:none}
-
   /* ---------- controls ---------- */
   .controls{z-index:5;padding:2px 12px calc(14px + env(safe-area-inset-bottom));width:100%;
     display:flex;flex-direction:column;align-items:center;gap:10px}
-  .modes{display:flex;background:rgba(255,255,255,.75);border:1px solid rgba(160,140,210,.35);
-    border-radius:999px;padding:4px;gap:2px;box-shadow:0 6px 18px rgba(90,70,140,.15)}
-  .modes button{border:0;background:transparent;font:inherit;font-size:13px;font-weight:700;color:#7a6aa8;
-    padding:8px 18px;border-radius:999px;cursor:pointer;transition:.25s}
-  .modes button.on{background:linear-gradient(90deg,#8fcdf5,#c3aee8);color:#fff;box-shadow:0 4px 12px rgba(140,150,230,.45)}
   .nav{display:flex;align-items:center;gap:18px}
   .nav button{border:0;font:inherit;cursor:pointer;background:rgba(255,255,255,.85);color:#8a6fc9;
     width:44px;height:44px;border-radius:50%;font-size:18px;font-weight:800;
@@ -192,20 +168,15 @@
   body{height:100vh;height:100dvh;overflow:auto;}
   .stage{flex:1;min-height:0;container-type:size}
   header,.controls{flex-shrink:0}
-  .book{width:min(92vw,calc((100vh - 245px)*.72),520px);width:min(92vw,calc((100dvh - 245px)*.72),520px)}
+  .book{width:min(92vw,calc((100vh - 185px)*.72),520px);width:min(92vw,calc((100dvh - 185px)*.72),520px)}
   .cover .tap{border:0;cursor:pointer;font-family:inherit;min-height:44px}
   .cover .masthead h2{font-size:clamp(25px,8vw,44px)}
-  .nav button:disabled,.modes button:disabled{opacity:.38;cursor:default}
+  .nav button:disabled{opacity:.38;cursor:default}
   .status{font-size:12px;color:#665282;text-align:center}
   .status:empty{display:none}
   #counter{font-size:12px;color:#6d5a91;min-width:40px;text-align:center}
-  #choosePhotos{font:inherit;font-size:13px;font-weight:700;padding:8px 20px;min-height:44px;border:0;border-radius:999px;background:#fff;color:#775d9f;cursor:pointer}
-  .mymodel.has-photo{border:0;background:transparent;padding:0;aspect-ratio:auto;width:88%;position:relative}
-  .mymodel.has-photo label{position:absolute;bottom:0;right:0;font-size:11px;padding:8px 12px}
-  .mymodel.has-photo img{height:100%;width:100%;border-radius:0;object-fit:contain}
-  .modes button{min-height:44px;padding:8px 16px}
   .nav{gap:10px}
-  @media(max-height:590px){.controls{gap:4px}.hint{display:none}header{padding:5px 10px}.book{width:min(89vw,calc((100vh - 190px)*.72),520px);width:min(89vw,calc((100dvh - 190px)*.72),520px)}}
+  @media(max-height:590px){.controls{gap:4px}.hint{display:none}header{padding:5px 10px}.book{width:min(89vw,calc((100vh - 145px)*.72),520px);width:min(89vw,calc((100dvh - 145px)*.72),520px)}}
   @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important}}
   @supports (width: 1cqh){
     .book{width:min(92vw,calc(100cqh * .72),520px)}
@@ -232,13 +203,6 @@
       <div class="tilt" id="tilt">
         <div class="model-wrap">
           <img class="model" id="modelImg" alt="" decoding="async">
-          <div class="mymodel" id="myModel">
-            <div class="sil">👗</div>
-            <b>マイモデル</b>
-            <p>自分のコーデ写真を選んで<br>誌面に飾ってみよう</p>
-            <span>下の「写真を選ぶ」から追加できます。</span>
-            
-          </div>
         </div>
       </div>
       <span class="sparkle" style="left:14%;top:30%">✦</span>
@@ -262,12 +226,6 @@
 </div>
 
 <div class="controls">
-  <div class="modes" id="modes" aria-label="鑑賞モード">
-    <button data-mode="model" class="on">モデル</button>
-    <button data-mode="outfit">衣装</button>
-    <button data-mode="mymodel">マイコーデ</button>
-  </div>
-  <div id="photoTools" hidden><button type="button" id="choosePhotos">写真を選ぶ</button><input id="myFile" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden></div>
   <div class="nav">
     <button id="prev" aria-label="前のページ">‹</button>
     <div class="dots" id="dots" aria-label="ページ"></div><span id="counter" aria-live="polite"></span>
