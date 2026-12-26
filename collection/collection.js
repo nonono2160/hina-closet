@@ -16,7 +16,7 @@ function shuffle(rows, random = Math.random) {
   }
   return a;
 }
-const looks = shuffle(PAGES);
+let looks = [], catalogReady = false;
 let page = 0;
 let opened = false, busy = false, settleTimer = null;
 const wait = ms => new Promise(resolve => setTimeout(resolve, reducedMotion.matches ? 0 : ms));
@@ -28,7 +28,7 @@ function controls() {
   const count = looks.length, pos = page;
   $('prev').disabled = busy || !opened || count < 2 || pos <= 0;
   $('next').disabled = busy || !opened || count < 2 || pos >= count - 1;
-  $('openBtn').disabled = busy;
+  $('openBtn').disabled = busy || !catalogReady;
   $('counter').textContent = count ? (pos + 1) + ' / ' + count : '0 / 0';
   dots.replaceChildren();
   if(count <= 10) for(let i = 0; i < count; i++) {
@@ -74,6 +74,7 @@ async function render() {
   $('coordDesc').textContent = p ? p.desc : '';
   img.style.display = 'none';
   if(!p) { status('コーデを準備中です。'); return; }
+  book.classList.toggle('photo-page', !p.cutout);
   img.alt = p.name;
   status('読み込み中…');
   try {
@@ -85,7 +86,7 @@ async function render() {
   }
 }
 async function openBook() {
-  if(opened || busy) return;
+  if(opened || busy || !catalogReady || !looks.length) return;
   setBusy(true); opened = true;
   cover.classList.add('open');
   const rendered = render();
@@ -133,10 +134,37 @@ function restore() {
 }
 document.addEventListener('visibilitychange', () => { if(!document.hidden) restore(); });
 addEventListener('pageshow', restore);
-controls();
-cover.classList.add('loading');
-$('openBtn').textContent = '読み込み中…';
-loadElement($('coverImg'), looks[0].model).catch(() => status('表紙画像を読み込めませんでした。')).finally(() => {
-  cover.classList.remove('loading');
+async function initializeCollection() {
+  controls();
+  cover.classList.add('loading');
+  $('openBtn').textContent = '読み込み中…';
+  let rows = [];
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 12000);
+  try {
+    const response = await fetch('../coordinates.json', {signal:controller.signal, cache:'no-cache'});
+    if (!response.ok) throw new Error('catalog_unavailable');
+    rows = await response.json();
+    if (!Array.isArray(rows)) throw new Error('catalog_invalid');
+  } catch {
+    rows = [];
+    $('catalogStatus').textContent = 'コーデ一覧を取得できませんでした。再読み込みすると再試行できます。';
+  } finally {
+    clearTimeout(timeout);
+  }
+  looks = shuffle(mergeLooks(rows));
+  catalogReady = true;
+  controls();
+  const first = current();
+  cover.classList.toggle('photo-cover', !first.cutout);
+  $('coverImg').alt = first.name;
   $('openBtn').textContent = 'タップで開く ▶';
-});
+  try {
+    await loadElement($('coverImg'), first.model);
+  } catch {
+    if (!opened) status('表紙画像を読み込めませんでした。');
+  } finally {
+    cover.classList.remove('loading');
+  }
+}
+initializeCollection();

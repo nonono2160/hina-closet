@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'none'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HINA COLLECTION — ひなコレクション</title>
 <style>
@@ -106,6 +106,10 @@
   /* settled: hard final state, guarantees the model stays visible even if
      a transition is interrupted (backgrounding, rapid taps) */
   .book.settled .model{transition:none; transform:none; opacity:1}
+  /* Uncut closet photos retain their original background and aspect ratio. */
+  .photo-page .model{height:71%;margin-bottom:7%;max-width:86%;border-radius:10px;box-shadow:0 5px 18px #55437029}
+  .photo-page .shadow,.photo-page .glow{display:none}
+  .page-head .name,.page-head .desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere}
   /* gentle idle sway + limited tilt (front photo only) */
   .tilt{position:absolute;inset:0;transition:transform .35s ease-out}
   /* sparkles */
@@ -144,6 +148,7 @@
   .cover .masthead h2 .three{color:#ffe3f1}
   .cover img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:74%;object-fit:contain;
     filter:drop-shadow(0 10px 22px rgba(80,60,140,.4))}
+  .cover.photo-cover img{height:69%;bottom:5%;max-width:82%;border-radius:10px;filter:none;box-shadow:0 6px 22px #55437038}
   .cover .coverline{position:absolute;left:6%;bottom:6%;z-index:2;color:#fff;font-weight:800;
     font-size:clamp(13px,3.8vw,17px);line-height:1.5;text-shadow:0 2px 10px rgba(90,70,160,.55)}
   .cover.loading .tap{animation:none;opacity:.55}
@@ -232,10 +237,11 @@
     <button id="next" aria-label="次のページ">›</button>
   </div>
   <p class="status" id="status" role="status" aria-live="polite"></p>
+  <p class="status" id="catalogStatus" role="status"></p>
   <div class="hint">左右にスワイプしてページをめくる</div>
 </div>
 
-<script src="looks.js"></script>
-<script src="collection.js"></script>
+<script src="looks.js?v=2"></script>
+<script src="collection.js?v=2"></script>
 </body>
 </html>
