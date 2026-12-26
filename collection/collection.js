@@ -1,4 +1,9 @@
 'use strict';
+// Preserve the HINA OSHI WebView mode when returning to the closet.
+if (new URLSearchParams(location.search).get('mode') === 'hinaoshi' && /HinaOshiApp\//.test(navigator.userAgent)) {
+  const back = document.querySelector('.back');
+  if (back) back.setAttribute('href', '../?mode=hinaoshi');
+}
 const $ = id => document.getElementById(id);
 const book = $('book'), cover = $('cover'), img = $('modelImg'), flip = $('flip');
 const dots = $('dots'), stage = $('stage');

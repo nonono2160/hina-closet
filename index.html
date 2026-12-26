@@ -14,7 +14,7 @@
 (()=>{
 const app=new URLSearchParams(location.search).get('mode')==='hinaoshi'&&/HinaOshiApp\//.test(navigator.userAgent);
 if(!app)return;
-const collectionEntry=document.getElementById("collectionEntry");if(collectionEntry)collectionEntry.hidden=true;
+const collectionLink=document.querySelector("#collectionEntry a");if(collectionLink)collectionLink.href="collection/?mode=hinaoshi";
 // 単品取り込みUIは一時停止。商品情報・管理/API・既存登録データは変更しない。
 const MAX_ITEMS=30; // 既存アプリの hinaMaxItemsPerImport と同じ
 const byId=id=>availableItems.find(x=>x.id===id);
