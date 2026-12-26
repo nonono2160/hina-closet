@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; connect-src 'none'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HINA COLLECTION — ひなコレクション</title>
+<style>
+  [hidden]{display:none!important}
+  button:focus-visible,a:focus-visible,label:focus-within{outline:3px solid #477fb6;outline-offset:3px}
+
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  :root{
+    --sky:#bfe9ff; --lav:#e1defb; --ink:#3a3350; --accent:#7fb8e8;
+  }
+  body{
+    font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;
+    background:linear-gradient(160deg,#dff3ff 0%,#e9e6ff 55%,#ffe9f3 100%);
+    min-height:100vh; min-height:100dvh; color:var(--ink); overflow:hidden;
+    display:flex; flex-direction:column; align-items:center;
+  }
+  header{padding:14px 16px 4px;text-align:center;z-index:5;width:100%;position:relative}
+  .back{display:inline-block;color:#675297;text-decoration:none;font-size:12px;margin:0 0 5px}
+  header h1{font-size:clamp(18px,4.5vw,26px);letter-spacing:.14em;font-weight:800}
+  header h1 .three{color:#e88bb8}
+  header p{font-size:12px;opacity:.65;margin-top:2px;letter-spacing:.08em}
+
+  /* ---------- stage ---------- */
+  .stage{
+    flex:1; width:100%; display:flex; align-items:center; justify-content:center;
+    perspective:1600px; perspective-origin:50% 42%; padding:8px 12px;
+    touch-action:pan-y; user-select:none;
+  }
+  .book{
+    position:relative;
+    width:min(92vw, calc((100dvh - 210px) * 0.72), 520px);
+    aspect-ratio: 0.72;
+    transform-style:preserve-3d;
+  }
+  /* open spread (right page is the stage, left page peeks) */
+  .spread{
+    position:absolute; inset:0; border-radius:6px 14px 14px 6px;
+    background:
+      radial-gradient(120% 90% at 50% 0%, #ffffff 0%, #fdf7ff 55%, #f3ecff 100%);
+    box-shadow:0 30px 60px rgba(90,70,140,.35), 0 4px 14px rgba(90,70,140,.25),
+               inset 14px 0 24px -12px rgba(120,100,170,.35);
+    overflow:hidden;
+  }
+  .spread::before{ /* page lines / spine shading */
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(90deg, rgba(120,100,170,.20), transparent 9%),
+               repeating-linear-gradient(0deg, transparent 0 34px, rgba(150,140,200,.05) 34px 35px);
+    pointer-events:none;
+  }
+  .page-head{
+    position:absolute; top:4.5%; left:0; right:0; text-align:center; z-index:2;
+    transition:opacity .5s;
+  }
+  .page-head .no{font-size:11px;letter-spacing:.35em;color:#b08fd0;font-weight:700}
+  .page-head .name{font-size:clamp(16px,4.6vw,22px);font-weight:800;margin-top:3px;letter-spacing:.04em}
+  .page-head .desc{font-size:11px;opacity:.6;margin-top:3px;padding:0 12%}
+  .page-foot{
+    position:absolute; bottom:3%; left:0; right:0; text-align:center; z-index:2;
+    font-size:10px;letter-spacing:.3em;opacity:.45;
+  }
+  /* glow behind model */
+  .glow{
+    position:absolute; left:50%; top:52%; width:78%; aspect-ratio:1;
+    transform:translate(-50%,-50%) scale(.6); border-radius:50%;
+    background:radial-gradient(circle, rgba(255,214,235,.95) 0%, rgba(191,233,255,.55) 45%, transparent 70%);
+    opacity:0; transition:opacity 1.2s ease .3s, transform 1.6s ease .3s; z-index:1;
+  }
+  .book.risen .glow{opacity:1; transform:translate(-50%,-50%) scale(1)}
+  /* ground shadow */
+  .shadow{
+    position:absolute; left:50%; bottom:6.2%; width:46%; height:4.2%;
+    transform:translateX(-50%) scaleX(.35); border-radius:50%;
+    background:radial-gradient(ellipse, rgba(60,45,95,.5) 0%, rgba(60,45,95,.18) 55%, transparent 75%);
+    filter:blur(3px); opacity:0; z-index:1;
+    transition:opacity 1s ease .5s, transform 1.8s cubic-bezier(.22,1,.36,1) .5s;
+  }
+  .book.risen .shadow{opacity:1; transform:translateX(-50%) scaleX(1)}
+  /* the model: lies flat on the page, then rises */
+  .model-wrap{
+    position:absolute; inset:0; z-index:3; display:flex; align-items:flex-end; justify-content:center;
+    /* iOS Safari: overflow:hidden on .spread flattens preserve-3d, so give
+       the model its own perspective instead of relying on the ancestor chain */
+    perspective:1400px; -webkit-perspective:1400px; pointer-events:none;
+  }
+  .model{
+    height:82%; margin-bottom:6.5%; max-width:88%; object-fit:contain;
+    transform-origin:50% 100%;
+    transform:rotateX(78deg) translateY(4%) scale(.92) translateZ(0);
+    -webkit-backface-visibility:hidden; backface-visibility:hidden;
+    opacity:0;
+    /* no filter transition: animating filter+drop-shadow on a large image
+       causes repaint flicker/disappearance on iOS Safari */
+    transition:transform 2.1s cubic-bezier(.25,.9,.3,1) .45s, opacity .35s ease .45s;
+    will-change:transform,opacity; -webkit-user-drag:none; user-select:none;
+  }
+  .book.risen .model{
+    transform:rotateX(0deg) translateY(0) scale(1) translateZ(0);
+    opacity:1;
+  }
+  /* settled: hard final state, guarantees the model stays visible even if
+     a transition is interrupted (backgrounding, rapid taps) */
+  .book.settled .model{transition:none; transform:none; opacity:1}
+  /* gentle idle sway + limited tilt (front photo only) */
+  .tilt{position:absolute;inset:0;transition:transform .35s ease-out}
+  /* sparkles */
+  .sparkle{position:absolute;z-index:4;pointer-events:none;opacity:0;color:#f2b8d8;font-size:18px}
+  .book.risen .sparkle{animation:spark 2.6s ease-in-out infinite}
+  @keyframes spark{0%,100%{opacity:0;transform:translateY(6px) scale(.6) rotate(0)}50%{opacity:.95;transform:translateY(-8px) scale(1.15) rotate(25deg)}}
+  /* flipping page overlay */
+  .flip{
+    position:absolute; inset:0; z-index:6; border-radius:6px 14px 14px 6px;
+    background:linear-gradient(100deg,#fff 0%,#f6efff 60%,#e9defc 100%);
+    box-shadow:inset 14px 0 24px -12px rgba(120,100,170,.4);
+    transform-origin:0% 50%; transform:rotateY(0deg) translateZ(0); opacity:0; pointer-events:none;
+    visibility:hidden; -webkit-backface-visibility:hidden; backface-visibility:hidden;
+    display:flex;align-items:center;justify-content:center;
+    font-size:12px;letter-spacing:.4em;color:#b08fd0;font-weight:700;
+  }
+  .flip.go-next{visibility:visible;animation:flipNext .85s cubic-bezier(.4,.1,.3,1) forwards}
+  .flip.go-prev{visibility:visible;animation:flipPrev .85s cubic-bezier(.4,.1,.3,1) forwards}
+  @keyframes flipNext{0%{opacity:1;transform:rotateY(0)}80%{opacity:1}100%{opacity:0;transform:rotateY(-178deg)}}
+  @keyframes flipPrev{0%{opacity:0;transform:rotateY(-178deg)}20%{opacity:1}100%{opacity:1;transform:rotateY(0)}}
+
+  /* ---------- cover ---------- */
+  .cover{
+    position:absolute; inset:0; z-index:10; border-radius:6px 16px 16px 6px;
+    transform-origin:0% 50%; transform:rotateY(0deg);
+    transition:transform 1.5s cubic-bezier(.35,.05,.25,1), opacity .4s ease 1.25s;
+    background:linear-gradient(165deg,#a8dcff 0%,#c9c2f7 52%,#f6c6e0 100%);
+    box-shadow:0 30px 60px rgba(90,70,140,.4), inset 16px 0 26px -14px rgba(70,50,120,.45);
+    overflow:hidden; cursor:pointer; -webkit-backface-visibility:hidden; backface-visibility:hidden; will-change:transform;
+  }
+  .cover.open{transform:rotateY(-168deg); opacity:0; pointer-events:none}
+  .cover .masthead{position:absolute;top:5%;left:0;right:0;text-align:center;z-index:2;color:#fff;
+    text-shadow:0 2px 14px rgba(90,70,160,.45)}
+  .cover .masthead .vol{font-size:11px;letter-spacing:.5em;font-weight:700}
+  .cover .masthead h2{font-size:clamp(30px,9vw,46px);letter-spacing:.06em;line-height:1.08;font-weight:900}
+  .cover .masthead h2 .three{color:#ffe3f1}
+  .cover img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:74%;object-fit:contain;
+    filter:drop-shadow(0 10px 22px rgba(80,60,140,.4))}
+  .cover .coverline{position:absolute;left:6%;bottom:6%;z-index:2;color:#fff;font-weight:800;
+    font-size:clamp(13px,3.8vw,17px);line-height:1.5;text-shadow:0 2px 10px rgba(90,70,160,.55)}
+  .cover.loading .tap{animation:none;opacity:.55}
+  .cover .tap{position:absolute;right:6%;bottom:6%;z-index:2;background:rgba(255,255,255,.92);color:#8a6fc9;
+    font-size:12px;font-weight:800;padding:9px 16px;border-radius:999px;letter-spacing:.1em;
+    animation:pulse 1.8s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+
+  /* my-model placeholder */
+  .mymodel{
+    height:82%; margin-bottom:6.5%; aspect-ratio:.62; max-width:88%;
+    border:2.5px dashed #c3aee8; border-radius:22px; background:rgba(255,255,255,.55);
+    display:none; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    text-align:center; padding:20px; color:#8a76b8;
+    transform-origin:50% 100%; transform:rotateX(78deg) translateZ(0); opacity:0; -webkit-backface-visibility:hidden; backface-visibility:hidden;
+    transition:transform 2.1s cubic-bezier(.25,.9,.3,1) .45s, opacity .35s ease .45s;
+  }
+  .book.risen .mymodel{transform:rotateX(0) translateZ(0);opacity:1}
+  .book.settled .mymodel{transition:none;transform:none;opacity:1}
+  .mymodel .sil{font-size:64px;opacity:.5;line-height:1}
+  .mymodel b{font-size:15px}
+  .mymodel p{font-size:11.5px;line-height:1.7;opacity:.85}
+  .mymodel label{background:linear-gradient(90deg,#8fcdf5,#c3aee8);color:#fff;font-weight:800;font-size:13px;
+    padding:10px 20px;border-radius:999px;cursor:pointer;pointer-events:auto}
+  .mymodel input{display:none}
+  .mymodel img{max-height:100%;max-width:100%;object-fit:contain;border-radius:16px;display:none}
+
+  /* ---------- controls ---------- */
+  .controls{z-index:5;padding:2px 12px calc(14px + env(safe-area-inset-bottom));width:100%;
+    display:flex;flex-direction:column;align-items:center;gap:10px}
+  .modes{display:flex;background:rgba(255,255,255,.75);border:1px solid rgba(160,140,210,.35);
+    border-radius:999px;padding:4px;gap:2px;box-shadow:0 6px 18px rgba(90,70,140,.15)}
+  .modes button{border:0;background:transparent;font:inherit;font-size:13px;font-weight:700;color:#7a6aa8;
+    padding:8px 18px;border-radius:999px;cursor:pointer;transition:.25s}
+  .modes button.on{background:linear-gradient(90deg,#8fcdf5,#c3aee8);color:#fff;box-shadow:0 4px 12px rgba(140,150,230,.45)}
+  .nav{display:flex;align-items:center;gap:18px}
+  .nav button{border:0;font:inherit;cursor:pointer;background:rgba(255,255,255,.85);color:#8a6fc9;
+    width:44px;height:44px;border-radius:50%;font-size:18px;font-weight:800;
+    box-shadow:0 6px 16px rgba(90,70,140,.2);transition:.2s}
+  .nav button:active{transform:scale(.92)}
+  .dots{display:flex;gap:7px}
+  .dots i{width:8px;height:8px;border-radius:50%;background:#cbbde9;transition:.3s}
+  .dots i.on{background:#e88bb8;transform:scale(1.3)}
+  .hint{font-size:11px;opacity:.55;letter-spacing:.06em}
+
+  body{height:100vh;height:100dvh;overflow:auto;}
+  .stage{flex:1;min-height:0;container-type:size}
+  header,.controls{flex-shrink:0}
+  .book{width:min(92vw,calc((100vh - 245px)*.72),520px);width:min(92vw,calc((100dvh - 245px)*.72),520px)}
+  .cover .tap{border:0;cursor:pointer;font-family:inherit;min-height:44px}
+  .cover .masthead h2{font-size:clamp(25px,8vw,44px)}
+  .nav button:disabled,.modes button:disabled{opacity:.38;cursor:default}
+  .status{font-size:12px;color:#665282;text-align:center}
+  .status:empty{display:none}
+  #counter{font-size:12px;color:#6d5a91;min-width:40px;text-align:center}
+  #choosePhotos{font:inherit;font-size:13px;font-weight:700;padding:8px 20px;min-height:44px;border:0;border-radius:999px;background:#fff;color:#775d9f;cursor:pointer}
+  .mymodel.has-photo{border:0;background:transparent;padding:0;aspect-ratio:auto;width:88%;position:relative}
+  .mymodel.has-photo label{position:absolute;bottom:0;right:0;font-size:11px;padding:8px 12px}
+  .mymodel.has-photo img{height:100%;width:100%;border-radius:0;object-fit:contain}
+  .modes button{min-height:44px;padding:8px 16px}
+  .nav{gap:10px}
+  @media(max-height:590px){.controls{gap:4px}.hint{display:none}header{padding:5px 10px}.book{width:min(89vw,calc((100vh - 190px)*.72),520px);width:min(89vw,calc((100dvh - 190px)*.72),520px)}}
+  @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important;transition-duration:.01ms!important;transition-delay:0ms!important}}
+  @supports (width: 1cqh){
+    .book{width:min(92vw,calc(100cqh * .72),520px)}
+  }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="../">‹ HINA CLOSET</a>
+  <h1>HINA COLLECTION</h1>
+  <p>ひなコレクション</p>
+</header>
+
+<div class="stage" id="stage">
+  <div class="book" id="book">
+    <div class="spread">
+      <div class="glow"></div>
+      <div class="page-head">
+        <div class="no" id="pageNo">No.001</div>
+        <div class="name" id="coordName"></div>
+        <div class="desc" id="coordDesc"></div>
+      </div>
+      <div class="shadow"></div>
+      <div class="tilt" id="tilt">
+        <div class="model-wrap">
+          <img class="model" id="modelImg" alt="" decoding="async">
+          <div class="mymodel" id="myModel">
+            <div class="sil">👗</div>
+            <b>マイモデル</b>
+            <p>自分のコーデ写真を選んで<br>誌面に飾ってみよう</p>
+            <span>下の「写真を選ぶ」から追加できます。</span>
+            
+          </div>
+        </div>
+      </div>
+      <span class="sparkle" style="left:14%;top:30%">✦</span>
+      <span class="sparkle" style="right:13%;top:24%;animation-delay:.7s">✦</span>
+      <span class="sparkle" style="left:20%;top:58%;animation-delay:1.3s;font-size:13px">✦</span>
+      <span class="sparkle" style="right:18%;top:64%;animation-delay:1.9s;font-size:14px">✦</span>
+      <div class="page-foot">HINA COLLECTION</div>
+      <div class="flip" id="flip">HINA COLLECTION</div>
+    </div>
+
+    <div class="cover" id="cover">
+      <div class="masthead">
+        <div class="vol">FASHION &nbsp;•&nbsp; COORDINATE BOOK</div>
+        <h2>HINA<br>COLLECTION</h2>
+      </div>
+      <img id="coverImg" alt="">
+      <div class="coverline">誌面から、<br>モデルが飛び出す。</div>
+      <button class="tap" id="openBtn" type="button">タップで開く ▶</button>
+    </div>
+  </div>
+</div>
+
+<div class="controls">
+  <div class="modes" id="modes" aria-label="鑑賞モード">
+    <button data-mode="model" class="on">モデル</button>
+    <button data-mode="outfit">衣装</button>
+    <button data-mode="mymodel">マイコーデ</button>
+  </div>
+  <div id="photoTools" hidden><button type="button" id="choosePhotos">写真を選ぶ</button><input id="myFile" type="file" accept="image/png,image/jpeg,image/webp" multiple hidden></div>
+  <div class="nav">
+    <button id="prev" aria-label="前のページ">‹</button>
+    <div class="dots" id="dots" aria-label="ページ"></div><span id="counter" aria-live="polite"></span>
+    <button id="next" aria-label="次のページ">›</button>
+  </div>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <div class="hint">左右にスワイプしてページをめくる</div>
+</div>
+
+<script src="looks.js"></script>
+<script src="collection.js"></script>
+</body>
+</html>
